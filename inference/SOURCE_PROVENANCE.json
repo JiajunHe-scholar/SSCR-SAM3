@@ -1,0 +1,479 @@
+{
+  "source": "Original experiment source archives and the implementation embedded in the successful E20 FIX1 feedback archive.",
+  "scope": "Source/configuration provenance; no new GPU experiment is claimed.",
+  "e20_source_successful_run_matches": [
+    "implementation/scripts/abcd_geometry.py",
+    "implementation/scripts/abcd_sam3_adapter.py",
+    "implementation/scripts/prepare_aifloodsense.py",
+    "implementation/scripts/roadwater_geometry.py",
+    "implementation/scripts/run_e20.py",
+    "implementation/scripts/summarize_e20.py",
+    "implementation/scripts/test_e20_cpu.py"
+  ],
+  "files": [
+    {
+      "source_package": "SAM3_AIFloodSense_E20_FIX1",
+      "source_relative_path": "scripts/abcd_geometry.py",
+      "path": "aerial/scripts/abcd_geometry.py",
+      "source_sha256": "b7fafc79c694a85023e8e41140b75356af931041884876c562a33a2fd15ccc6b",
+      "release_sha256": "b7fafc79c694a85023e8e41140b75356af931041884876c562a33a2fd15ccc6b",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_AIFloodSense_E20_FIX1",
+      "source_relative_path": "scripts/abcd_sam3_adapter.py",
+      "path": "aerial/scripts/abcd_sam3_adapter.py",
+      "source_sha256": "3b6b61bfa9284c5820e5f68cb6e8b3ba8df524984e53bae804a69a759de10c94",
+      "release_sha256": "3b6b61bfa9284c5820e5f68cb6e8b3ba8df524984e53bae804a69a759de10c94",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_AIFloodSense_E20_FIX1",
+      "source_relative_path": "scripts/prepare_aifloodsense.py",
+      "path": "aerial/scripts/prepare_aifloodsense.py",
+      "source_sha256": "9f60dd6b92bd7f3dad735b20e15f935f7e1e71ad457d815310d956bb15f829f5",
+      "release_sha256": "9f60dd6b92bd7f3dad735b20e15f935f7e1e71ad457d815310d956bb15f829f5",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_AIFloodSense_E20_FIX1",
+      "source_relative_path": "scripts/roadwater_geometry.py",
+      "path": "aerial/scripts/roadwater_geometry.py",
+      "source_sha256": "6bc97582c9bbf78a13f8ed9ea54bc52fae7a2c91c9dafcf2b45991d504115efb",
+      "release_sha256": "6bc97582c9bbf78a13f8ed9ea54bc52fae7a2c91c9dafcf2b45991d504115efb",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_AIFloodSense_E20_FIX1",
+      "source_relative_path": "scripts/run_e20.py",
+      "path": "aerial/scripts/run_e20.py",
+      "source_sha256": "6c64c50157446726441b0d6d22bc3e14cfe33203eff06bc6eec3bdad1a66b232",
+      "release_sha256": "29ad990c331051161ce97710483bdb9160c340b6fccd3eb67357307017a6faf0",
+      "changes": [
+        "Replace machine-specific default project directory with Path.cwd(); explicit CLI paths remain authoritative."
+      ],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_AIFloodSense_E20_FIX1",
+      "source_relative_path": "scripts/summarize_e20.py",
+      "path": "aerial/scripts/summarize_e20.py",
+      "source_sha256": "768fc0436a3fcf6c2f2067400a0a3696ec519e28ee046331f31ef33b64758e4f",
+      "release_sha256": "768fc0436a3fcf6c2f2067400a0a3696ec519e28ee046331f31ef33b64758e4f",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_AIFloodSense_E20_FIX1",
+      "source_relative_path": "scripts/test_e20_cpu.py",
+      "path": "aerial/scripts/test_e20_cpu.py",
+      "source_sha256": "2fec8f11328e6a06b9e7eaf348a8b686bfff22dd8bd2866991dd5f88fdae0fa9",
+      "release_sha256": "2fec8f11328e6a06b9e7eaf348a8b686bfff22dd8bd2866991dd5f88fdae0fa9",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_AIFloodSense_E20_FIX1",
+      "source_relative_path": "tests/test_device_fix1.py",
+      "path": "aerial/tests/test_device_fix1.py",
+      "source_sha256": "d57d02b61b3660d45d17410f797829872c9a4f24e5c1783971aa41e92602f704",
+      "release_sha256": "d57d02b61b3660d45d17410f797829872c9a4f24e5c1783971aa41e92602f704",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_AIFloodSense_E20_FIX1",
+      "source_relative_path": "tests/test_summary_cpu.py",
+      "path": "aerial/tests/test_summary_cpu.py",
+      "source_sha256": "0ad47e41f5dbac0895af45e19d0984c44f21b03248ccaa547386a5357fe3132a",
+      "release_sha256": "0ad47e41f5dbac0895af45e19d0984c44f21b03248ccaa547386a5357fe3132a",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_AIFloodSense_E20_FIX1",
+      "source_relative_path": "configs/fixed_methods.json",
+      "path": "aerial/configs/fixed_methods.json",
+      "source_sha256": "1d33b45d239e426cc0c0de95793e491f7c346f2d2d7bf6bbd2f149fbc81b2ae8",
+      "release_sha256": "1d33b45d239e426cc0c0de95793e491f7c346f2d2d7bf6bbd2f149fbc81b2ae8",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": false
+    },
+    {
+      "source_package": "SAM3_AIFloodSense_E20_FIX1",
+      "source_relative_path": "docs/pinned_api_provenance.json",
+      "path": "aerial/docs/pinned_api_provenance.json",
+      "source_sha256": "cc5c2bb476050f1e36db402afdb63d78b4a26ea204ba5fd29a83f8d1cc2d26e4",
+      "release_sha256": "cc5c2bb476050f1e36db402afdb63d78b4a26ea204ba5fd29a83f8d1cc2d26e4",
+      "changes": []
+    },
+    {
+      "source_package": "SAM3_RoadWater_E14_Flood_V1",
+      "source_relative_path": "scripts/abcd_geometry.py",
+      "path": "near_ground/e14/scripts/abcd_geometry.py",
+      "source_sha256": "b7fafc79c694a85023e8e41140b75356af931041884876c562a33a2fd15ccc6b",
+      "release_sha256": "b7fafc79c694a85023e8e41140b75356af931041884876c562a33a2fd15ccc6b",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E14_Flood_V1",
+      "source_relative_path": "scripts/abcd_sam3_adapter.py",
+      "path": "near_ground/e14/scripts/abcd_sam3_adapter.py",
+      "source_sha256": "3b6b61bfa9284c5820e5f68cb6e8b3ba8df524984e53bae804a69a759de10c94",
+      "release_sha256": "3b6b61bfa9284c5820e5f68cb6e8b3ba8df524984e53bae804a69a759de10c94",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E14_Flood_V1",
+      "source_relative_path": "scripts/e14_evaluation.py",
+      "path": "near_ground/e14/scripts/e14_evaluation.py",
+      "source_sha256": "8672ccc0657748cd3a215ed766115c5f57383a1ee0bdc8794ed33d5225abe2b0",
+      "release_sha256": "8672ccc0657748cd3a215ed766115c5f57383a1ee0bdc8794ed33d5225abe2b0",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E14_Flood_V1",
+      "source_relative_path": "scripts/e14_io.py",
+      "path": "near_ground/e14/scripts/e14_io.py",
+      "source_sha256": "a9c62883f5ce5d157e20f4a21ef679ebaee95c08c42196ae8a16f3247116f050",
+      "release_sha256": "a9c62883f5ce5d157e20f4a21ef679ebaee95c08c42196ae8a16f3247116f050",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E14_Flood_V1",
+      "source_relative_path": "scripts/import_flood_data.py",
+      "path": "near_ground/e14/scripts/import_flood_data.py",
+      "source_sha256": "434872aecc19a33ac6ad633424335bd986bdecb195fd8d217a18f6140fdca66f",
+      "release_sha256": "434872aecc19a33ac6ad633424335bd986bdecb195fd8d217a18f6140fdca66f",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E14_Flood_V1",
+      "source_relative_path": "scripts/roadwater_geometry.py",
+      "path": "near_ground/e14/scripts/roadwater_geometry.py",
+      "source_sha256": "6bc97582c9bbf78a13f8ed9ea54bc52fae7a2c91c9dafcf2b45991d504115efb",
+      "release_sha256": "6bc97582c9bbf78a13f8ed9ea54bc52fae7a2c91c9dafcf2b45991d504115efb",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E14_Flood_V1",
+      "source_relative_path": "scripts/roadwater_runtime.py",
+      "path": "near_ground/e14/scripts/roadwater_runtime.py",
+      "source_sha256": "d6e5ffec49ebd5b97728bb03a28549c29f715aa3f00a5cd544cee99daf1de584",
+      "release_sha256": "d6e5ffec49ebd5b97728bb03a28549c29f715aa3f00a5cd544cee99daf1de584",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E14_Flood_V1",
+      "source_relative_path": "scripts/run_experiment.py",
+      "path": "near_ground/e14/scripts/run_experiment.py",
+      "source_sha256": "d26f43c173d4a946491a4181130d02410a900d2d489f38fa1464df38f83514fa",
+      "release_sha256": "ac4387568dff708bfcc3afab216a9f0aebd1992d8deab26e50fa0fe9a43ce63d",
+      "changes": [
+        "Replace machine-specific default project directory with Path.cwd(); explicit CLI paths remain authoritative."
+      ],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E14_Flood_V1",
+      "source_relative_path": "tests/test_import_e14.py",
+      "path": "near_ground/e14/tests/test_import_e14.py",
+      "source_sha256": "4aeeb9069d0ebcce074d867711bafcd16b156b11aaa840aea1c3e44126b09a39",
+      "release_sha256": "4aeeb9069d0ebcce074d867711bafcd16b156b11aaa840aea1c3e44126b09a39",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E14_Flood_V1",
+      "source_relative_path": "tests/test_run_e14.py",
+      "path": "near_ground/e14/tests/test_run_e14.py",
+      "source_sha256": "5a3f768753c9e5ccd4b1e38e19eaf8e1c7f5b1dea15924bae3de1bb39af2df3e",
+      "release_sha256": "5a3f768753c9e5ccd4b1e38e19eaf8e1c7f5b1dea15924bae3de1bb39af2df3e",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E14_Flood_V1",
+      "source_relative_path": "configs/experiment.json",
+      "path": "near_ground/e14/configs/experiment.json",
+      "source_sha256": "741200190e494b915f66add9d5a192b941abe5d2345423092163d1f42720fe82",
+      "release_sha256": "741200190e494b915f66add9d5a192b941abe5d2345423092163d1f42720fe82",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": false
+    },
+    {
+      "source_package": "SAM3_RoadWater_E15_SeedDiag_V1",
+      "source_relative_path": "scripts/abcd_sam3_adapter.py",
+      "path": "near_ground/e15/scripts/abcd_sam3_adapter.py",
+      "source_sha256": "3b6b61bfa9284c5820e5f68cb6e8b3ba8df524984e53bae804a69a759de10c94",
+      "release_sha256": "3b6b61bfa9284c5820e5f68cb6e8b3ba8df524984e53bae804a69a759de10c94",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E15_SeedDiag_V1",
+      "source_relative_path": "scripts/e14_io.py",
+      "path": "near_ground/e15/scripts/e14_io.py",
+      "source_sha256": "a9c62883f5ce5d157e20f4a21ef679ebaee95c08c42196ae8a16f3247116f050",
+      "release_sha256": "a9c62883f5ce5d157e20f4a21ef679ebaee95c08c42196ae8a16f3247116f050",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E15_SeedDiag_V1",
+      "source_relative_path": "scripts/roadwater_runtime.py",
+      "path": "near_ground/e15/scripts/roadwater_runtime.py",
+      "source_sha256": "d6e5ffec49ebd5b97728bb03a28549c29f715aa3f00a5cd544cee99daf1de584",
+      "release_sha256": "d6e5ffec49ebd5b97728bb03a28549c29f715aa3f00a5cd544cee99daf1de584",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E15_SeedDiag_V1",
+      "source_relative_path": "scripts/run_e15_diagnostic.py",
+      "path": "near_ground/e15/scripts/run_e15_diagnostic.py",
+      "source_sha256": "d902ca20cbf0cb4e9bc62578d4d58436ed728e7d601476dbca03567cca74fdf3",
+      "release_sha256": "f9f6a977cb9d9b327115413d5ecdbe90beb7bfbae43d655a3423c8ab565caefc",
+      "changes": [
+        "Replace machine-specific default project directory with Path.cwd(); explicit CLI paths remain authoritative."
+      ],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E15_SeedDiag_V1",
+      "source_relative_path": "tests/test_e15.py",
+      "path": "near_ground/e15/tests/test_e15.py",
+      "source_sha256": "3e95030950c8a3056bac55715ea08734c17674479f48356199b767f1d77b1a79",
+      "release_sha256": "3e95030950c8a3056bac55715ea08734c17674479f48356199b767f1d77b1a79",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E15_SeedDiag_V1",
+      "source_relative_path": "configs/experiment.json",
+      "path": "near_ground/e15/configs/experiment.json",
+      "source_sha256": "f13eefd72b54755eaa1ed01a40e88f26e719350783f89c78c3443c72b11108fd",
+      "release_sha256": "f13eefd72b54755eaa1ed01a40e88f26e719350783f89c78c3443c72b11108fd",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": false
+    },
+    {
+      "source_package": "SAM3_RoadWater_E16_FairPrompts_V1",
+      "source_relative_path": "scripts/abcd_sam3_adapter.py",
+      "path": "near_ground/e16/scripts/abcd_sam3_adapter.py",
+      "source_sha256": "3b6b61bfa9284c5820e5f68cb6e8b3ba8df524984e53bae804a69a759de10c94",
+      "release_sha256": "3b6b61bfa9284c5820e5f68cb6e8b3ba8df524984e53bae804a69a759de10c94",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E16_FairPrompts_V1",
+      "source_relative_path": "scripts/e14_io.py",
+      "path": "near_ground/e16/scripts/e14_io.py",
+      "source_sha256": "a9c62883f5ce5d157e20f4a21ef679ebaee95c08c42196ae8a16f3247116f050",
+      "release_sha256": "a9c62883f5ce5d157e20f4a21ef679ebaee95c08c42196ae8a16f3247116f050",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E16_FairPrompts_V1",
+      "source_relative_path": "scripts/e16_evaluation.py",
+      "path": "near_ground/e16/scripts/e16_evaluation.py",
+      "source_sha256": "d7c9c1a5240024174eabfab1a3251f9b66a37bc74dedfc866dc858fc2ca9d8f7",
+      "release_sha256": "d7c9c1a5240024174eabfab1a3251f9b66a37bc74dedfc866dc858fc2ca9d8f7",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E16_FairPrompts_V1",
+      "source_relative_path": "scripts/e16_protocol.py",
+      "path": "near_ground/e16/scripts/e16_protocol.py",
+      "source_sha256": "0b5256658d543d3716789eca7366495fe0179e8a4bd89d9f074a999f6b63e7d9",
+      "release_sha256": "0b5256658d543d3716789eca7366495fe0179e8a4bd89d9f074a999f6b63e7d9",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E16_FairPrompts_V1",
+      "source_relative_path": "scripts/roadwater_runtime.py",
+      "path": "near_ground/e16/scripts/roadwater_runtime.py",
+      "source_sha256": "d6e5ffec49ebd5b97728bb03a28549c29f715aa3f00a5cd544cee99daf1de584",
+      "release_sha256": "d6e5ffec49ebd5b97728bb03a28549c29f715aa3f00a5cd544cee99daf1de584",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E16_FairPrompts_V1",
+      "source_relative_path": "scripts/run_e16.py",
+      "path": "near_ground/e16/scripts/run_e16.py",
+      "source_sha256": "65bc4e2b26d031b720ae14f3f250861ded2acb4727caeed481102c6fa65a1141",
+      "release_sha256": "e0daba1798be6ea35400ccf9b9412d89b3bb60ce78ea897dd2eea8941e27e111",
+      "changes": [
+        "Replace machine-specific default project directory with Path.cwd(); explicit CLI paths remain authoritative."
+      ],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E16_FairPrompts_V1",
+      "source_relative_path": "tests/test_e16.py",
+      "path": "near_ground/e16/tests/test_e16.py",
+      "source_sha256": "c22fdd2aa07840fa1cfdbcce7ad4fb28241fc4419639691cafadb96bf972205d",
+      "release_sha256": "c22fdd2aa07840fa1cfdbcce7ad4fb28241fc4419639691cafadb96bf972205d",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E16_FairPrompts_V1",
+      "source_relative_path": "configs/deepflood_author_subset_ids.txt",
+      "path": "near_ground/e16/configs/deepflood_author_subset_ids.txt",
+      "source_sha256": "05bc790e2b7e0de5ff9659bfdaf586cff7332b9c50242be85533964ca92a863e",
+      "release_sha256": "05bc790e2b7e0de5ff9659bfdaf586cff7332b9c50242be85533964ca92a863e",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": false
+    },
+    {
+      "source_package": "SAM3_RoadWater_E16_FairPrompts_V1",
+      "source_relative_path": "configs/experiment.json",
+      "path": "near_ground/e16/configs/experiment.json",
+      "source_sha256": "3b2a714754046ac9680324acdfacfa534ec5ecf132deafe0095ea5762f48e786",
+      "release_sha256": "3b2a714754046ac9680324acdfacfa534ec5ecf132deafe0095ea5762f48e786",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": false
+    },
+    {
+      "source_package": "SAM3_RoadWater_E16_FairPrompts_V1",
+      "source_relative_path": "configs/prompt_bank.json",
+      "path": "near_ground/e16/configs/prompt_bank.json",
+      "source_sha256": "02ff351d0d890c3bcb2e42677ae031a47d106e9d2f932c16beec121412b994eb",
+      "release_sha256": "02ff351d0d890c3bcb2e42677ae031a47d106e9d2f932c16beec121412b994eb",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": false
+    },
+    {
+      "source_package": "SAM3_RoadWater_E16_FairPrompts_V1",
+      "source_relative_path": "docs/pinned_api_provenance.json",
+      "path": "near_ground/e16/docs/pinned_api_provenance.json",
+      "source_sha256": "4b9642dd9d44e34a6361b40362c00c838d63483609a48757624bf9e4e16d3af5",
+      "release_sha256": "4b9642dd9d44e34a6361b40362c00c838d63483609a48757624bf9e4e16d3af5",
+      "changes": []
+    },
+    {
+      "source_package": "SAM3_RoadWater_E19_V1",
+      "source_relative_path": "scripts/abcd_geometry.py",
+      "path": "near_ground/e19/scripts/abcd_geometry.py",
+      "source_sha256": "b7fafc79c694a85023e8e41140b75356af931041884876c562a33a2fd15ccc6b",
+      "release_sha256": "b7fafc79c694a85023e8e41140b75356af931041884876c562a33a2fd15ccc6b",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E19_V1",
+      "source_relative_path": "scripts/abcd_sam3_adapter.py",
+      "path": "near_ground/e19/scripts/abcd_sam3_adapter.py",
+      "source_sha256": "3b6b61bfa9284c5820e5f68cb6e8b3ba8df524984e53bae804a69a759de10c94",
+      "release_sha256": "3b6b61bfa9284c5820e5f68cb6e8b3ba8df524984e53bae804a69a759de10c94",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E19_V1",
+      "source_relative_path": "scripts/compare_to_e18.py",
+      "path": "near_ground/e19/scripts/compare_to_e18.py",
+      "source_sha256": "08ef2b7d2853ee1f91ecc93b7ee6cce4d7d9ef077247c3232c8602b2054c5f41",
+      "release_sha256": "08ef2b7d2853ee1f91ecc93b7ee6cce4d7d9ef077247c3232c8602b2054c5f41",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E19_V1",
+      "source_relative_path": "scripts/roadwater_geometry.py",
+      "path": "near_ground/e19/scripts/roadwater_geometry.py",
+      "source_sha256": "6bc97582c9bbf78a13f8ed9ea54bc52fae7a2c91c9dafcf2b45991d504115efb",
+      "release_sha256": "6bc97582c9bbf78a13f8ed9ea54bc52fae7a2c91c9dafcf2b45991d504115efb",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E19_V1",
+      "source_relative_path": "scripts/roadwater_runtime.py",
+      "path": "near_ground/e19/scripts/roadwater_runtime.py",
+      "source_sha256": "d6e5ffec49ebd5b97728bb03a28549c29f715aa3f00a5cd544cee99daf1de584",
+      "release_sha256": "d6e5ffec49ebd5b97728bb03a28549c29f715aa3f00a5cd544cee99daf1de584",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E19_V1",
+      "source_relative_path": "scripts/run_e19.py",
+      "path": "near_ground/e19/scripts/run_e19.py",
+      "source_sha256": "c8f2a8121489664d273b8df7bb490c80f12e77c0bece04a817eef32c0a0c67a2",
+      "release_sha256": "9bdee6b1bd534d0d37a81dc035fd2e54576713520043d50c87463ac6ba651b09",
+      "changes": [
+        "Replace machine-specific default project directory with Path.cwd(); explicit CLI paths remain authoritative."
+      ],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E19_V1",
+      "source_relative_path": "tests/test_e19_cpu.py",
+      "path": "near_ground/e19/tests/test_e19_cpu.py",
+      "source_sha256": "f9b3842cfee99f6f5dbbb0d676cb5cae98220c2c6beff4acc42bca27f19707b9",
+      "release_sha256": "f9b3842cfee99f6f5dbbb0d676cb5cae98220c2c6beff4acc42bca27f19707b9",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": true
+    },
+    {
+      "source_package": "SAM3_RoadWater_E19_V1",
+      "source_relative_path": "configs/fixed48.json",
+      "path": "near_ground/e19/configs/fixed48.json",
+      "source_sha256": "f42d333b82f44be12d2a43623c9b42aedc08e95ce93a85466873f30be8120a2e",
+      "release_sha256": "f42d333b82f44be12d2a43623c9b42aedc08e95ce93a85466873f30be8120a2e",
+      "changes": [],
+      "python_ast_unchanged_except_project_default": false
+    },
+    {
+      "source_package": "SAM3_AIFloodSense_E20_FIX1",
+      "source_relative_path": "docs/pinned_model_builder.py",
+      "path": "aerial/docs/pinned_model_builder.py",
+      "source_sha256": "9e52e4c65a9ff9cf39c747aedcd61f04c82260ef991263158cbec43ebb72027a",
+      "release_sha256": "9e52e4c65a9ff9cf39c747aedcd61f04c82260ef991263158cbec43ebb72027a",
+      "changes": []
+    },
+    {
+      "source_package": "SAM3_AIFloodSense_E20_FIX1",
+      "source_relative_path": "docs/device_bug_source.json",
+      "path": "aerial/docs/device_bug_source.json",
+      "source_sha256": "160bcdc1cd62cb421321c066edabd744021654e36f5487efaa842c5f27c87a65",
+      "release_sha256": "160bcdc1cd62cb421321c066edabd744021654e36f5487efaa842c5f27c87a65",
+      "changes": []
+    }
+  ],
+  "release_entrypoints": [
+    {
+      "path": "run_aerial.py",
+      "sha256": "debbe999e8f3db999eb6ca647831e3294efddb2f60c48255c05994d160580d25",
+      "purpose": "Portable orchestration of existing stage scripts"
+    },
+    {
+      "path": "run_near_ground.py",
+      "sha256": "b435872662682c3be230e45fef5170e07b3201de00cbf8ad84846acfc5d1623a",
+      "purpose": "Portable orchestration of existing stage scripts"
+    },
+    {
+      "path": "check_cpu.py",
+      "sha256": "ad5ccf9d5843abf54f4d764bcd5145d8ae23daa617ee677f369f522b62f63a44",
+      "purpose": "Portable orchestration of existing stage scripts"
+    }
+  ]
+}

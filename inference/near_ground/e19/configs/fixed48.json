@@ -1,0 +1,248 @@
+{
+  "selection_rule": "first48_sorted_by_sha256(E19_cvfd_fixed48_20261116:<sample_id>)",
+  "n_total": 458,
+  "n_selected": 48,
+  "source_manifest": "E17 public_cvfd/manifest_screened458.json",
+  "selected": [
+    {
+      "sample_id": "cvfd_test_0327",
+      "image_sha256": "9175161a10675bd9700fa8b50f9259782c73423c2c2c571a70e64a3bf6e7ac6a",
+      "gt_sha256": "802ca09dd102a3eba0671de01a4a86b01dbedea343ae583a5f3aa464f8b13694"
+    },
+    {
+      "sample_id": "cvfd_test_2324",
+      "image_sha256": "496bf0b3c02dbfda20b40bb3a54a359fcaeb6373769311e2c4f52e46d50c3034",
+      "gt_sha256": "fc4a373cfd56bafc50e1c573d1ab268020c4e6c1000a988483d4c6f703c2031a"
+    },
+    {
+      "sample_id": "cvfd_test_2634",
+      "image_sha256": "0d9fd6e2de600b4d1689c5e2cabb236d6aefd09c759548382c5f0a322dbfc54a",
+      "gt_sha256": "ec5115fa83596adf59278ff91c4a34a8c1e4dde2e22d3225ceb0168e53f5cb34"
+    },
+    {
+      "sample_id": "cvfd_test_0033",
+      "image_sha256": "12bd4dfa3192f921302383a528bd7a1e998860368e858934052f9ea3aeff95ab",
+      "gt_sha256": "7088159565e16cc08e175d7a9281082cc72e0bcece3c11f4dd6ce19258f9b3fc"
+    },
+    {
+      "sample_id": "cvfd_test_2891",
+      "image_sha256": "186c76d10dfb83310596e1e319f978ff670b6394b3150c537bacc2fb274339e0",
+      "gt_sha256": "4c7ff9698b2d20f7b509e3abee907066d53ad70ebb966bae24e2df3add00beca"
+    },
+    {
+      "sample_id": "cvfd_test_0701",
+      "image_sha256": "22b4aac2a06bf76a43422a0645a51d66a03da4d6f29dbbef0bdcf686f4fd971e",
+      "gt_sha256": "1b68d1afd5257aa607ad7d12dc6381430e73b30f74849293306772e03201cd78"
+    },
+    {
+      "sample_id": "cvfd_test_1390",
+      "image_sha256": "2a0c04cf3957997723a397306a266accdd94b9dc12e7052729ebe0ed8dea8d11",
+      "gt_sha256": "dffcf0d136245346b98e7327c030e23812b6a9f44579cfaf7ea29985017bee57"
+    },
+    {
+      "sample_id": "cvfd_test_1097",
+      "image_sha256": "173b18b4411c43e68d8bf53694d06e191f5bf8dfe09cf3fed5b0a3feff632ca9",
+      "gt_sha256": "b61b41140e30bd4d0ed56362e2ff3773b2e4fd8046f6098d12d51ffc4ec42ae2"
+    },
+    {
+      "sample_id": "cvfd_test_1251",
+      "image_sha256": "1245a24da850cd28ac22f0e7796d3ed9f94bcddcc4e71953335094e99bb2af95",
+      "gt_sha256": "40820efe73a7c7999335ed27c3c54afdc8dfb55646bd0b743cc035ccfc11dcd5"
+    },
+    {
+      "sample_id": "cvfd_test_0647",
+      "image_sha256": "4bf0f1ce4bdd510b713d2eb235c596c1f2fc64d39f8c6ac4fc0dedad7079f7f2",
+      "gt_sha256": "db20f96f6fff5448d113947ba60ab1569253ff33ef54a17550a94c5e02dc64b0"
+    },
+    {
+      "sample_id": "cvfd_test_0662",
+      "image_sha256": "b82fb1085d77e98bc6f73b655f3fe3fe1ee3feefbde5bb27e03d07b556f46185",
+      "gt_sha256": "8aa4e44512ee14c2d039b6f1776451153fb0a9301cd91836b9b727a86adc0545"
+    },
+    {
+      "sample_id": "cvfd_test_3070",
+      "image_sha256": "e5054fb9e6a7702163107392e712ec23148f0626432fcf87a4a9c4680278e753",
+      "gt_sha256": "036ae21dd38d86a41973cf59b22e662fccae99e1f0aaa0c12be23895b4c1e9c1"
+    },
+    {
+      "sample_id": "cvfd_test_1530",
+      "image_sha256": "920779670edbf85ae1f7136f1f68b0651318d4d91e98a7ac1a9fbcceea9b8db9",
+      "gt_sha256": "b34caf3c250f4a99eb174b2a0c22d2e45acc269b87cebe8a1003e691197dd409"
+    },
+    {
+      "sample_id": "cvfd_test_0586",
+      "image_sha256": "e150e61a7536aac95d6e580225d01fe013a413af3a4162e9e42009512861a111",
+      "gt_sha256": "5f7524c5d5518015bfdaf6f8b907c35c2ccb2781c2e6e1f82b20ab0365672088"
+    },
+    {
+      "sample_id": "cvfd_test_3453",
+      "image_sha256": "4ff863ac9b59f4cf2860040dd84b3b51f652eac51fa806064fd5629a562db0b3",
+      "gt_sha256": "815a8d1b202b23a78dbf8d387eec30bc21a9e56baaa12890dc6d14e20cef1854"
+    },
+    {
+      "sample_id": "cvfd_test_3490",
+      "image_sha256": "a38e2460cbcb8514772f607e894673920781f1fa0df8c21d8c0ecb51df427470",
+      "gt_sha256": "d85eee2f895252c8fc7aeea49107446e11919a901be4b6009af672274f579708"
+    },
+    {
+      "sample_id": "cvfd_test_0132",
+      "image_sha256": "7f27ec97dc4b0ebe3dffbc411f40c367edf3a2119018944244dae3b88d84187f",
+      "gt_sha256": "dcc935184ba9fcc293fe412e07171e9f2c7779ceb1ba027a8f0b2786d3225d8f"
+    },
+    {
+      "sample_id": "cvfd_test_2210",
+      "image_sha256": "b5a01bdf3f2354e053c1c6664ee28218744cbc0420c52bfaf71b9ae35a3f31ed",
+      "gt_sha256": "bceb2a948cacd551d281a035ef81b3fa9067a8d3674c8803f886fc5740cccf93"
+    },
+    {
+      "sample_id": "cvfd_test_0896",
+      "image_sha256": "8fde897357832792a3ec775162a3eb512b7529e4c8ef4945ea7325b25c3e8098",
+      "gt_sha256": "665a3b0e1bfae629924887cf3d2d9a15f31cdbbd6b9ead1571db7c68d96bcb17"
+    },
+    {
+      "sample_id": "cvfd_test_0309",
+      "image_sha256": "be9d4c2868e524c5275a63cc54e237850ef4f95b415a2f9b2a5a16e77dd79980",
+      "gt_sha256": "601a6c4f84cf31167997bd796d3ea9c7d2510a4537679f2a9e62415e09b0cc04"
+    },
+    {
+      "sample_id": "cvfd_test_1329",
+      "image_sha256": "e976ae61c2c854b940e24c5d62000c14fdfa1da3b2eea384457cc7f459acff1b",
+      "gt_sha256": "bae0ccbb0ce9f784866076ea7d50a92e963d16f3399556d3fb656c08c95f96d1"
+    },
+    {
+      "sample_id": "cvfd_test_0301",
+      "image_sha256": "6d458248a036f46b8a2918b1f8bb1fd4cf54186c1d5c272fe576c877cd33c1e3",
+      "gt_sha256": "eedbebaf0e2d8a8faaea3cb5601575f0157c0bd2659ecdfa73b9058c85836a5e"
+    },
+    {
+      "sample_id": "cvfd_test_0648",
+      "image_sha256": "9e28ef51e36aee490f33813923934dcec96292285a0c1b4e997f95b2b5258943",
+      "gt_sha256": "9e9a589b120d696bcdde5007694217f5132f8e6750d425204e6d5221dac407a2"
+    },
+    {
+      "sample_id": "cvfd_test_1859",
+      "image_sha256": "0044ae8c65f33c2bd0d9be672af5e572eb68db8f2b6de0ae76fbc01f36f18c0e",
+      "gt_sha256": "ccb9c5c2080aafea3c54a630f1bc24bdaabce970845467d9e9d316bd10bcd1f3"
+    },
+    {
+      "sample_id": "cvfd_test_0163",
+      "image_sha256": "83c2395d6fbcff80128444d302bfcbceb4525e84b4305f919d01528ad06d17f5",
+      "gt_sha256": "75da3210b20605d6b5c8bc5ab73c071568c6195421d42bb1d354a59a7bf41d33"
+    },
+    {
+      "sample_id": "cvfd_test_3124",
+      "image_sha256": "0bacbb7c5ae0ab1b528897eaae93648625ad6df94bb2ee2ca344dd77b26630a5",
+      "gt_sha256": "a3e8bd6be4d5723ecb3fa31893d1c8d55a3faaf7f43014da06e01bb92ad2fa36"
+    },
+    {
+      "sample_id": "cvfd_test_1029",
+      "image_sha256": "24f164e39c5381723bd1915ff8eccbbdf78d4bb0920866f64f7e193a5ae842d9",
+      "gt_sha256": "7a75c16a5b02d9b72d2778343f14ef38e274e8d0b4427a8804991d229532c5d6"
+    },
+    {
+      "sample_id": "cvfd_test_3212",
+      "image_sha256": "5bf20427e5d201975ed2ba6686be7b1a9d2487cff4c870a3d07ee5f180701f58",
+      "gt_sha256": "c25276e3e14fd5c7e628f12e4b00eb6e5cb319d761ba8399a0e5eab74cb94c96"
+    },
+    {
+      "sample_id": "cvfd_test_2173",
+      "image_sha256": "de1637b52a302fb74a5edc244e1493325637dfc1df2b3ff7040b2d1d08b2f14b",
+      "gt_sha256": "d56c0e252583d264fb7bcccd2a4e3c26c9761b7449de5ab26f0da9739a2abc64"
+    },
+    {
+      "sample_id": "cvfd_test_1840",
+      "image_sha256": "c9ff9e5bb2bcfa9f45d968d415178211d0f7bd1c3bee0b76ec53a9feaa40e02a",
+      "gt_sha256": "f4ffda24146c2330b14f6e039c976b8382df957dcf6bbab22a4114467d30356d"
+    },
+    {
+      "sample_id": "cvfd_test_0206",
+      "image_sha256": "c7a9ba11b3909c2a4666442f4e709c94709bcb37fa078e44d533186190688b60",
+      "gt_sha256": "4ffc9de9db8fbfa9cb8f6b9098111fedd3d2fc332b4ffbae018e22e4f332c8bd"
+    },
+    {
+      "sample_id": "cvfd_test_0567",
+      "image_sha256": "14d7c89331461dcfd5b45ee6e01d8e8d77abf37a6607c8ffcf642a006ef6a1b1",
+      "gt_sha256": "ab5aa22843ef53f9adc2e68bea831c602acc8e2783939df29c823b34fdb4361c"
+    },
+    {
+      "sample_id": "cvfd_test_3310",
+      "image_sha256": "0305e55cfc7b666bb5edcbf83ecc7f5358fe4c5ab0ce494dcc797bab94c84679",
+      "gt_sha256": "777ba7e89888e6c5c6a8736f32883c2ae926dc56541302f67b25efc2e54599fc"
+    },
+    {
+      "sample_id": "cvfd_test_0607",
+      "image_sha256": "50f624fcbc10b9980e2960542763707792f1b5c52cdc983d1b28e5d9dffa4c26",
+      "gt_sha256": "5c9208e0b1a396f104065d4fdfb22c7f8d762e310062dfa7b484d8af39fbf754"
+    },
+    {
+      "sample_id": "cvfd_test_0815",
+      "image_sha256": "77b3a9581c051b128288343c9227a7c327be3add1c0094eb9800e284387319cf",
+      "gt_sha256": "f39fec831794843fa236f90d4bce2c7a8c71b3bd420119d61ab32c0f7220829c"
+    },
+    {
+      "sample_id": "cvfd_test_2506",
+      "image_sha256": "bccfb5c91f8b39fab5dfccd2659980a6fe1df132542a9e6505041a5051c6d401",
+      "gt_sha256": "0a07be1d44b5417d784ed5f1461a04e5f3df709f82b0539dd888585f7b5860d3"
+    },
+    {
+      "sample_id": "cvfd_test_0876",
+      "image_sha256": "a26d4f4a93e7463d2d6f09912c5409fb9adfb7454e71588d68bfba526590e5e8",
+      "gt_sha256": "f4360d4742b5171dd54872a4586fc44b55b77c65a918afddd97873e5a30ff4a1"
+    },
+    {
+      "sample_id": "cvfd_test_2886",
+      "image_sha256": "8f06f092b19f356181ff25b557e00f70e6da7b075c5de63acc30e4e6abfb41a8",
+      "gt_sha256": "d177f18c3cfa718b963be956722ee8bdf14b7eb41c5d69f20888b483490ee0ee"
+    },
+    {
+      "sample_id": "cvfd_test_3366",
+      "image_sha256": "b73e2f7324c768503647e4ba920fd5bebb8ee88e5d8710da881cb0427e373bbb",
+      "gt_sha256": "f48d5c41ef2fcd00ba1265ab48ea8a0851eb0814e13771f9f7dbbf3fbc1267f8"
+    },
+    {
+      "sample_id": "cvfd_test_0732",
+      "image_sha256": "3b5954cd2e30f3f25a050f86b63014f5c0b2bc16d676bfe7deba5e1e047a7f0c",
+      "gt_sha256": "2e54809988d5ef43507b1708cc938299373ffc065ba23d2cab5518f901c6eb91"
+    },
+    {
+      "sample_id": "cvfd_test_1466",
+      "image_sha256": "7df95f2c568aba9be095a25fef32341c98fae292a95197a69aafe07f12237dac",
+      "gt_sha256": "1defa4759d0bbee3215aab7e407da37bfbfdeb7a21d8d69080690f7cc7739ce8"
+    },
+    {
+      "sample_id": "cvfd_test_1494",
+      "image_sha256": "ed4a085b12546c8a2c31b71149db7410363342124fc45dc4f744a06d824f3b05",
+      "gt_sha256": "5206d01219a53f1e7bdf15bac50547811a6cbca76f7f4ed42783ccff3260b310"
+    },
+    {
+      "sample_id": "cvfd_test_2365",
+      "image_sha256": "4ca8d6961ed0f14316422498a355763df626b92af49fa76a7f63e078b5680ab7",
+      "gt_sha256": "b373ecb9a7394d4bdac7f9244d713f3697578c6f83971f9540a68287f7bd2467"
+    },
+    {
+      "sample_id": "cvfd_test_2718",
+      "image_sha256": "6de9f2dbab30a6588fc67288102e0e9312e3b5260c31658157a4c6db0e3c588a",
+      "gt_sha256": "0d5a197dcd1d2582793f9ad3fb4bc5b487bf250e5c85aef226af47b548db02ac"
+    },
+    {
+      "sample_id": "cvfd_test_0048",
+      "image_sha256": "4d051cc797590626c34dfa81394f4ce7ac7a39a91da69ece1594efd015f5577a",
+      "gt_sha256": "580b1fc2929a71fb23854f0fbdd91b61eae43c972c7f678443f2e840e46a0cc3"
+    },
+    {
+      "sample_id": "cvfd_test_1684",
+      "image_sha256": "71c0b2600e73cce74d2904809e5e3406725b64a08257c8a566427d7ca5b2c533",
+      "gt_sha256": "ea4631b753e1c60abece34b9d188dc757adb218ca7df4c97b62b3f65961740c3"
+    },
+    {
+      "sample_id": "cvfd_test_1471",
+      "image_sha256": "e409bc06ac1f3d92be29a7a475e5e1bd32824dd8e5b51433b802c0a8f1d38b56",
+      "gt_sha256": "629b47517844b3eb38c37c2955ba8414a0ca54abaa08ea387a4b061aa740ec06"
+    },
+    {
+      "sample_id": "cvfd_test_3413",
+      "image_sha256": "256fb4db9d1e639e825c64d17fc987f9406b0c9e862e332fda8816e5c1016603",
+      "gt_sha256": "465b4ebaade566ee87b5863037000d214b8b6fa94a31c3f33619166c9e65b19f"
+    }
+  ]
+}

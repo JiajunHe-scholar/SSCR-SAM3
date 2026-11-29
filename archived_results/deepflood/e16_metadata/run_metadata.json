@@ -1,0 +1,89 @@
+{
+  "experiment_id": "P1_E16_FAIR_BASELINES_AND_PROMPT_SCREEN",
+  "phase": "retrospective_development_after_E14_E15",
+  "identity": {
+    "config_sha256": "9ef984ab9dee0def2f62eb84f34c5a34de55906c5ec7755929135824e5937288",
+    "prompt_bank_sha256": "42415ee20d94dbb639aa288b9007a1a3a52a60c1b7cf6b227ddbee48b37ec81c",
+    "baseline": {
+      "baseline_dir": "<PROJECT_ROOT>/outputs/roadwater_e14_flood_20261115_130056_3951410",
+      "config_sha256": "4bbdb7d3d03e046db5cfff8ce257b014003fa6834ec1be1508f9a82f99b2cbd4",
+      "samples_manifest_sha256": "0bdc3557c96f29357d10bc34c148978eade67df6ea126c00bc92fe5a797f857f",
+      "records_sha256": "369f6450fb3768cd3beee3f61d11c05abe202bb70c5ad4387e119fac268775f5",
+      "inputs_sha256": "4507550f54a7c6c5022cb9b9b049528510cfdf032f8ffb00c4d39dd92f637bab",
+      "source_inputs_sha256": "c2abb24ecd51fa2c17a74f40a8bf9533ae738d2a1a07428f86a98cb6dc3667fa",
+      "cached_masks_sha256": "5a97b7139efd6818f0824941d0c34269095b2da341a820b8d6cf39b2f75bb326"
+    },
+    "e15_cache": {
+      "cache_dir": "<PROJECT_ROOT>/outputs/roadwater_e15_seed_20261115_162401_3975188",
+      "config_sha256": "2f6ac811bc63bf7bacdb9cdca1862d9cc5c4e73678ba1f5c71c66e059c679e47",
+      "selected_cache_sha256": "9a4aac05a25bbbc4caa8318473d12526c42be2f7ce0d8aaa5f30fd715fc1a54a"
+    },
+    "author_ids_sha256": "64471dc174cb25cd1706e0648b0809e5bac890b702ca4cf3a034f98be6df77b9",
+    "development_ids_sha256": "0510479cc53e7453e51c5958673b93fb247fe5c5bd9023b6163a9603594d3b86",
+    "scripts_sha256": {
+      "abcd_sam3_adapter.py": "3b6b61bfa9284c5820e5f68cb6e8b3ba8df524984e53bae804a69a759de10c94",
+      "e14_io.py": "a9c62883f5ce5d157e20f4a21ef679ebaee95c08c42196ae8a16f3247116f050",
+      "e16_evaluation.py": "d7c9c1a5240024174eabfab1a3251f9b66a37bc74dedfc866dc858fc2ca9d8f7",
+      "e16_protocol.py": "0b5256658d543d3716789eca7366495fe0179e8a4bd89d9f074a999f6b63e7d9",
+      "roadwater_runtime.py": "d6e5ffec49ebd5b97728bb03a28549c29f715aa3f00a5cd544cee99daf1de584",
+      "run_e16.py": "65bc4e2b26d031b720ae14f3f250861ded2acb4727caeed481102c6fa65a1141"
+    },
+    "project_root": "<PROJECT_ROOT>"
+  },
+  "baseline_dir": "<PROJECT_ROOT>/outputs/roadwater_e14_flood_20261115_130056_3951410",
+  "e15_cache_dir": "<PROJECT_ROOT>/outputs/roadwater_e15_seed_20261115_162401_3975188",
+  "project_root": "<PROJECT_ROOT>",
+  "started_at": "2026-11-15T17:04:45.694082+08:00",
+  "run_status": "completed",
+  "model_executed": true,
+  "planned_images": 1040,
+  "planned_prediction_records": 4000,
+  "planned_new_text_forwards": 3948,
+  "planned_reused_E15_masks": 52,
+  "cached_E14_mask_files": 4160,
+  "planned_development_prompt_scores": 2160,
+  "automatic_winner_selection": false,
+  "joint_forward_calls": 0,
+  "sessions": [
+    {
+      "started_at": "2026-11-15T17:04:45.694100+08:00",
+      "mode": "infer",
+      "restored_predictions": 0,
+      "finished_at": "2026-11-15T17:19:11.781866+08:00",
+      "wall_seconds": 866.0873454129323,
+      "new_calls": {
+        "image_encode_attempts": 3948,
+        "image_encode_calls": 3948,
+        "text_forward_attempts": 3948,
+        "text_forward_calls": 3948
+      }
+    }
+  ],
+  "inflight_call": null,
+  "image_encode_attempts": 3948,
+  "image_encode_calls": 3948,
+  "text_forward_attempts": 3948,
+  "text_forward_calls": 3948,
+  "saved_prediction_masks": 4000,
+  "reused_E15_prediction_masks": 52,
+  "new_committed_prediction_masks": 3948,
+  "sam3_commit": "f92a5efc4001ebfe9d050d43e61f6fb10e02d73c",
+  "source_dirty": false,
+  "checkpoint_sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e",
+  "source_file_sha256": {
+    "sam3/model/sam3_image_processor.py": "d8738a0efb6138b01c0dc5deceffd29de9e675860a9a1ed3822b08766373333b",
+    "sam3/model/geometry_encoders.py": "7deb3ea1323cd8377fe5017fe9d1767598d583e0a4c989111c89a30679d10ec4",
+    "sam3/model_builder.py": "60cef72b1f7e4a2162d1c3f1ad2c0451bbbdc10e3484433a9aa2d016fed6b448"
+  },
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executable": "<PROJECT_ROOT>/.venv_sam3/bin/python",
+  "torch": "2.10.0+cu128",
+  "cuda_wheel": "12.8",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "gpu_memory_bytes": 25260720128,
+  "nvidia_smi_before": "NVIDIA GeForce RTX 3090, 4443 MiB, 24576 MiB, 34 %",
+  "checkpoint_verified_in_this_session": true,
+  "image_encode_ms": 619686.558537418,
+  "text_forward_ms": 183322.61612219736,
+  "finished_at": "2026-11-15T17:19:11.781853+08:00"
+}

@@ -1,0 +1,61 @@
+{
+  "model_family": "SAM3",
+  "sam3_commit": "f92a5efc4001ebfe9d050d43e61f6fb10e02d73c",
+  "checkpoint": "checkpoints/sam3/sam3.pt",
+  "checkpoint_bytes": 3450062241,
+  "checkpoint_sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e",
+  "resolution": 1008,
+  "precision": "bfloat16",
+  "seed": 20261112,
+  "compile": false,
+  "schema_version": 3,
+  "experiment_id": "P1_E14_FIXED_FLOOD_VALIDATION",
+  "prompts": [
+    {
+      "prompt_id": "water",
+      "text": "water"
+    },
+    {
+      "prompt_id": "flood_water",
+      "text": "flood water"
+    }
+  ],
+  "proposal": {
+    "min_area_px": 64,
+    "min_area_fraction": 0.0001,
+    "area_reference": "original_image",
+    "connectivity": 8,
+    "max_boxes_per_view": 5
+  },
+  "phase": "fixed_workflow_external_dataset_evaluation",
+  "evaluation_scope": "full_original_image_all_pixels",
+  "timing_note": "Two independent image encodes and text forwards per image, one optional joint box forward per prompt. U and OR masks are CPU Boolean derivations. Counters include interrupted and retried real calls.",
+  "view_strategy": "full_image",
+  "report_preview_max_images": 12,
+  "pixel_threshold": 0.5,
+  "postprocessing": "binary_union_only",
+  "methods": [
+    "water_T",
+    "water_B",
+    "water_U",
+    "flood_water_T",
+    "flood_water_B",
+    "flood_water_U",
+    "Text_OR",
+    "Union_OR"
+  ],
+  "confidence_threshold": 0.3,
+  "stopping_rule": "No prompt, threshold, crop or GT-dependent per-image method selection on the new dataset.",
+  "main_methods": [
+    "water_T",
+    "flood_water_T",
+    "flood_water_U",
+    "Text_OR",
+    "Union_OR"
+  ],
+  "report_preview_max_images_per_dataset": 12,
+  "expected_source_counts": {
+    "hydroshare_deepflood_2024": 1040,
+    "hydroshare_webcoos_2024": 35
+  }
+}

@@ -1,0 +1,471 @@
+﻿sample_id,split,fallback_triggered,fallback_recovered,fallback_forward_ms,final_iou,final_gt_pixels,final_predicted_pixels,water_boxes,flood_water_boxes,environment,sky,continent,country,year,flood_name,event_key
+aiflood_001,train,False,False,0.0,0.9620752536934231,469854,452237,1,1,Urban/Peri-urban,With Sky,Asia,Vietnam,2024,Typhoon Yagi Floods,Vietnam | 2024 | Typhoon Yagi Floods
+aiflood_002,train,False,False,0.0,0.7688649006348616,232548,195137,5,5,Urban/Peri-urban,With Sky,Asia,Vietnam,2024,Typhoon Yagi Floods,Vietnam | 2024 | Typhoon Yagi Floods
+aiflood_003,train,False,False,0.0,0.9112614296263207,438629,399979,5,3,Urban/Peri-urban,No Sky,Asia,Vietnam,2023,Typhoon Yagi Floods,Vietnam | 2023 | Typhoon Yagi Floods
+aiflood_004,train,False,False,0.0,0.8617684789764192,229832,211355,5,5,Urban/Peri-urban,With Sky,Asia,Myanmar,2023,Cyclone Mocha Floods,Myanmar | 2023 | Cyclone Mocha Floods
+aiflood_005,train,False,False,0.0,0.9323525367798707,454782,430620,5,5,Urban/Peri-urban,With Sky,Asia,Pakistan,2023,Pakistan Monsoon Floods,Pakistan | 2023 | Pakistan Monsoon Floods
+aiflood_006,train,True,False,222.6287128869444,0.0,318543,0,0,0,Rural,With Sky,Asia,Pakistan,2023,Pakistan Monsoon Floods,Pakistan | 2023 | Pakistan Monsoon Floods
+aiflood_007,train,False,False,0.0,0.8288834049385285,402499,335642,2,1,Rural,No Sky,Asia,India,2023,Himachal Pradesh Floods,India | 2023 | Himachal Pradesh Floods
+aiflood_008,train,False,False,0.0,0.8836652638495596,185067,176139,5,5,Urban/Peri-urban,No Sky,Asia,Philippines,2023,Typhoon Saola Floods,Philippines | 2023 | Typhoon Saola Floods
+aiflood_009,train,False,False,0.0,0.9695462091714602,366535,358323,4,5,Urban/Peri-urban,With Sky,Asia,Philippines,2023,Typhoon Saola Floods,Philippines | 2023 | Typhoon Saola Floods
+aiflood_010,train,False,False,0.0,0.896164311773124,241728,228644,5,5,Rural,With Sky,Asia,China,2023,Typhoon Doksuri Floods,China | 2023 | Typhoon Doksuri Floods
+aiflood_011,train,False,False,0.0,0.42220602825359754,569339,240586,1,0,Rural,No Sky,Asia,China,2023,Typhoon Doksuri Floods,China | 2023 | Typhoon Doksuri Floods
+aiflood_012,train,False,False,0.0,0.9613509700105166,489118,482549,4,4,Urban/Peri-urban,No Sky,Asia,Vietnam,2024,Hoang Long River Floods,Vietnam | 2024 | Hoang Long River Floods
+aiflood_013,train,False,False,0.0,0.9574486398510155,510228,490408,5,4,Urban/Peri-urban,No Sky,Asia,Vietnam,2024,Hoang Long River Floods,Vietnam | 2024 | Hoang Long River Floods
+aiflood_014,test,False,False,0.0,0.806985753880549,185873,168139,5,5,Rural,No Sky,Asia,Vietnam,2023,Central Vietnam Floods,Vietnam | 2023 | Central Vietnam Floods
+aiflood_015,train,False,False,0.0,0.9407163287371024,476945,454659,5,3,Rural,With Sky,Asia,Afghanistan,2023,Kabul River Floods,Afghanistan | 2023 | Kabul River Floods
+aiflood_016,train,False,False,0.0,0.8928977471123092,354516,323113,5,5,Rural,With Sky,Asia,Nepal,2023,Nepal Monsoon Floods,Nepal | 2023 | Nepal Monsoon Floods
+aiflood_017,train,True,True,225.2637876663357,0.8241308793456033,146754,133334,0,0,Urban/Peri-urban,With Sky,Asia,Nepal,2024,Nepal Heavy Rain Floods,Nepal | 2024 | Nepal Heavy Rain Floods
+aiflood_018,train,False,False,0.0,0.8564306070542089,326045,279764,2,3,Rural,With Sky,Asia,China,2023,Heavy Rains Floods,China | 2023 | Heavy Rains Floods
+aiflood_019,train,False,False,0.0,0.8181227360434478,191216,169665,5,5,Rural,With Sky,Asia,China,2023,Heavy Rains Floods,China | 2023 | Heavy Rains Floods
+aiflood_020,train,False,False,0.0,0.9268021932758626,335108,324473,5,5,Urban/Peri-urban,No Sky,Asia,China,2024,Yangtze River Floods,China | 2024 | Yangtze River Floods
+aiflood_021,train,False,False,0.0,0.9220121159097537,297145,282826,5,5,Urban/Peri-urban,No Sky,Asia,China,2023,Typhoon Doksuri Floods,China | 2023 | Typhoon Doksuri Floods
+aiflood_022,train,False,False,0.0,0.9062645056165748,624185,566769,5,5,Rural,No Sky,Asia,Bangladesh,2024,Heavy Rains Floods,Bangladesh | 2024 | Heavy Rains Floods
+aiflood_023,train,False,False,0.0,0.8971314894436244,341248,338701,5,5,Urban/Peri-urban,No Sky,Asia,Bangladesh,2024,Monsoon Floods,Bangladesh | 2024 | Monsoon Floods
+aiflood_024,train,False,False,0.0,0.9300018752498859,564667,526282,4,4,Rural,No Sky,Asia,India,2024,Assam Floods,India | 2024 | Assam Floods
+aiflood_025,train,False,False,0.0,0.8591238170003053,455915,396642,5,5,Rural,No Sky,Asia,India,2023,Brahmaputra Floods,India | 2023 | Brahmaputra Floods
+aiflood_026,train,False,False,0.0,0.9183329684137439,503858,468662,5,5,Urban/Peri-urban,No Sky,Asia,China,2022,Heavy Rains Floods,China | 2022 | Heavy Rains Floods
+aiflood_027,train,False,False,0.0,0.39366049455588953,220157,86780,2,2,Urban/Peri-urban,With Sky,Asia,China,2023,Heavy Rains Floods,China | 2023 | Heavy Rains Floods
+aiflood_028,train,False,False,0.0,0.8057579422435917,233174,195345,5,5,Urban/Peri-urban,With Sky,Asia,Indonesia,2024,Jakarta Floods,Indonesia | 2024 | Jakarta Floods
+aiflood_029,test,False,False,0.0,0.7729420838229129,184505,158015,5,5,Urban/Peri-urban,No Sky,Asia,Indonesia,2023,Jakarta Floods,Indonesia | 2023 | Jakarta Floods
+aiflood_030,train,False,False,0.0,0.8888498952655649,182363,162099,1,1,Urban/Peri-urban,With Sky,Asia,Thailand,2024,Mekong River Floods,Thailand | 2024 | Mekong River Floods
+aiflood_031,test,False,False,0.0,0.8880860939294226,405235,377422,5,5,Urban/Peri-urban,No Sky,Asia,"Korea, South",2023,Typhoon Khanun Floods,"Korea, South | 2023 | Typhoon Khanun Floods"
+aiflood_032,train,False,False,0.0,0.9376300942366523,638965,621444,5,4,Urban/Peri-urban,No Sky,Asia,"Korea, South",2023,Typhoon Khanun Floods,"Korea, South | 2023 | Typhoon Khanun Floods"
+aiflood_033,train,False,False,0.0,0.9280022258916296,521364,538829,5,3,Rural,No Sky,Asia,Philippines,2024,Mindanao Floods,Philippines | 2024 | Mindanao Floods
+aiflood_034,train,False,False,0.0,0.8839048918779403,455953,445471,5,5,Rural,With Sky,Asia,Philippines,2024,Mindanao Floods,Philippines | 2024 | Mindanao Floods
+aiflood_035,train,False,False,0.0,0.7295925418035314,187581,137828,3,3,Urban/Peri-urban,With Sky,Asia,Bangladesh,2024,Cox's Bazar Floods,Bangladesh | 2024 | Cox's Bazar Floods
+aiflood_036,test,False,False,0.0,0.8804069085688611,354017,332324,5,5,Rural,With Sky,Asia,Bangladesh,2023,Floods in Char Shildaha,Bangladesh | 2023 | Floods in Char Shildaha
+aiflood_037,test,False,False,0.0,0.7519419743382462,338802,287512,5,5,Urban/Peri-urban,No Sky,Asia,Pakistan,2022,Heavy Rains Floods,Pakistan | 2022 | Heavy Rains Floods
+aiflood_038,test,False,False,0.0,0.7922689583041308,454067,377035,5,5,Urban/Peri-urban,No Sky,Asia,China,2024,Typhoon Gaemi Floods,China | 2024 | Typhoon Gaemi Floods
+aiflood_039,train,False,False,0.0,0.8918167631924951,217193,198634,5,5,Urban/Peri-urban,With Sky,Asia,China,2024,Typhoon Gaemi Floods,China | 2024 | Typhoon Gaemi Floods
+aiflood_040,train,False,False,0.0,0.9087620224124239,377541,357947,5,5,Rural,With Sky,Asia,Japan,2023,Typhoon Lan Floods,Japan | 2023 | Typhoon Lan Floods
+aiflood_041,train,False,False,0.0,0.9154820572937414,525497,484303,5,5,Urban/Peri-urban,No Sky,Asia,Japan,2024,Heavy Rains Floods,Japan | 2024 | Heavy Rains Floods
+aiflood_042,train,False,False,0.0,0.8481824537885048,335988,303716,5,5,Rural,No Sky,Asia,Japan,2024,Typhoon Shanshan,Japan | 2024 | Typhoon Shanshan
+aiflood_043,train,False,False,0.0,0.8476538466367826,313525,275071,5,5,Urban/Peri-urban,No Sky,Asia,Vietnam,2024,Heavy Rains Floods,Vietnam | 2024 | Heavy Rains Floods
+aiflood_044,train,False,False,0.0,0.8301854332305196,315832,279908,5,5,Urban/Peri-urban,No Sky,Asia,Vietnam,2024,Heavy Rains Floods,Vietnam | 2024 | Heavy Rains Floods
+aiflood_045,train,False,False,0.0,0.8452057298211144,249669,234930,5,5,Urban/Peri-urban,No Sky,Asia,Thailand,2023,Southern Thailand Floods,Thailand | 2023 | Southern Thailand Floods
+aiflood_046,train,False,False,0.0,0.8799762382119255,330421,302520,5,5,Urban/Peri-urban,No Sky,Asia,Thailand,2023,Southern Thailand Floods,Thailand | 2023 | Southern Thailand Floods
+aiflood_047,train,False,False,0.0,0.8131981181019613,198291,210616,5,5,Urban/Peri-urban,No Sky,Asia,Thailand,2023,Central Thailand Floods,Thailand | 2023 | Central Thailand Floods
+aiflood_048,train,False,False,0.0,0.8643884025379488,245553,218717,5,5,Rural,No Sky,Asia,Thailand,2024,Tropical Rainstorms Floods,Thailand | 2024 | Tropical Rainstorms Floods
+aiflood_049,test,False,False,0.0,0.8585278871263203,201516,179958,4,5,Rural,With Sky,Asia,Thailand,2024,Tropical Rainstorms Floods,Thailand | 2024 | Tropical Rainstorms Floods
+aiflood_050,test,False,False,0.0,0.7214756851271575,271909,225279,0,5,Urban/Peri-urban,With Sky,Asia,Indonesia,2024,Sumatra Floods,Indonesia | 2024 | Sumatra Floods
+aiflood_051,train,False,False,0.0,0.3208265497183917,391389,138380,5,4,Rural,No Sky,Asia,Malaysia,2024,Malaysia Floods,Malaysia | 2024 | Malaysia Floods
+aiflood_052,test,False,False,0.0,0.9023520668195391,364683,354583,5,5,Rural,No Sky,Asia,Malaysia,2024,Malaysia Floods,Malaysia | 2024 | Malaysia Floods
+aiflood_053,train,False,False,0.0,0.9495763867229261,508489,485368,5,5,Rural,With Sky,Asia,India,2023,Tamil Nadu Heavy Rains,India | 2023 | Tamil Nadu Heavy Rains
+aiflood_054,train,False,False,0.0,0.8694166855433048,377334,332405,5,5,Rural,No Sky,Asia,India,2023,Tamil Nadu Heavy Rains,India | 2023 | Tamil Nadu Heavy Rains
+aiflood_055,train,False,False,0.0,0.8815305754758835,479441,423895,2,2,Urban/Peri-urban,No Sky,Asia,India,2024,Kerala Floods,India | 2024 | Kerala Floods
+aiflood_056,train,False,False,0.0,0.8706052606566776,324254,285857,5,4,Urban/Peri-urban,With Sky,Asia,India,2024,Kerala Floods,India | 2024 | Kerala Floods
+aiflood_057,train,False,False,0.0,0.884296203934608,279083,264951,5,5,Urban/Peri-urban,No Sky,Asia,India,2024,Kerala Floods,India | 2024 | Kerala Floods
+aiflood_058,train,False,False,0.0,0.8785557577721822,151990,149413,5,5,Urban/Peri-urban,No Sky,Asia,Vietnam,2024,Hanoi Floods,Vietnam | 2024 | Hanoi Floods
+aiflood_059,train,False,False,0.0,0.772874999312609,171878,150514,5,5,Urban/Peri-urban,With Sky,Asia,Myanmar,2023,Myanmar floods,Myanmar | 2023 | Myanmar floods
+aiflood_060,train,False,False,0.0,0.8903260229614366,432729,389215,5,5,Urban/Peri-urban,No Sky,Asia,Myanmar,2024,Myanmar floods,Myanmar | 2024 | Myanmar floods
+aiflood_061,train,False,False,0.0,0.8054658938157658,107365,103508,2,5,Urban/Peri-urban,With Sky,Asia,India,2024,India Floods,India | 2024 | India Floods
+aiflood_062,test,False,False,0.0,0.8272760950580013,351817,309138,5,5,Urban/Peri-urban,No Sky,Asia,India,2024,Floodwater of the Ghataprabha River,India | 2024 | Floodwater of the Ghataprabha River
+aiflood_063,train,False,False,0.0,0.9299642226161438,334587,319750,5,5,Urban/Peri-urban,No Sky,Asia,India,2024,Floodwater of the Ghataprabha River,India | 2024 | Floodwater of the Ghataprabha River
+aiflood_064,train,False,False,0.0,0.8835362355790681,467545,418979,5,5,Urban/Peri-urban,No Sky,Asia,India,2024,Krishna River Floods,India | 2024 | Krishna River Floods
+aiflood_065,train,False,False,0.0,0.9576676287317691,441884,424288,3,3,Urban/Peri-urban,No Sky,Asia,India,2024,Vijayawada Floods,India | 2024 | Vijayawada Floods
+aiflood_066,test,False,False,0.0,0.8587817389180304,475109,422835,5,5,Urban/Peri-urban,No Sky,Asia,India,2024,Vijayawada Floods,India | 2024 | Vijayawada Floods
+aiflood_067,train,False,False,0.0,0.9301225148558433,350656,333391,5,5,Rural,With Sky,Asia,China,2024,Fujian Heavy Rains Floods,China | 2024 | Fujian Heavy Rains Floods
+aiflood_068,train,False,False,0.0,0.868965421269549,421062,384763,3,5,Urban/Peri-urban,With Sky,Asia,China,2022,Southern China Floods,China | 2022 | Southern China Floods
+aiflood_069,train,False,False,0.0,0.9277431916807097,226865,214700,5,5,Urban/Peri-urban,No Sky,Asia,Malaysia,2024,Malaysia Floods,Malaysia | 2024 | Malaysia Floods
+aiflood_070,train,False,False,0.0,0.838548515592755,200101,182990,1,5,Urban/Peri-urban,With Sky,Asia,Malaysia,2024,Malaysia Floods,Malaysia | 2024 | Malaysia Floods
+aiflood_071,train,False,False,0.0,0.9420745793897378,483633,462101,5,4,Urban/Peri-urban,No Sky,Asia,Vietnam,2024,Vietnam Floods,Vietnam | 2024 | Vietnam Floods
+aiflood_072,train,False,False,0.0,0.9068836726490029,391748,357745,5,4,Urban/Peri-urban,With Sky,Asia,Vietnam,2024,Vietnam Floods,Vietnam | 2024 | Vietnam Floods
+aiflood_073,train,False,False,0.0,0.9718882973648558,628071,612018,2,1,Urban/Peri-urban,No Sky,Asia,China,2024,Sichuan Floods,China | 2024 | Sichuan Floods
+aiflood_074,train,False,False,0.0,0.8640378588758593,313957,276093,5,5,Urban/Peri-urban,No Sky,Asia,China,2023,Jian Jiangxi China Floods,China | 2023 | Jian Jiangxi China Floods
+aiflood_075,train,False,False,0.0,0.8489296419476041,301837,272435,5,5,Urban/Peri-urban,No Sky,Asia,Bangladesh,2023,Heavy Rains Floods,Bangladesh | 2023 | Heavy Rains Floods
+aiflood_076,train,False,False,0.0,0.8875045978238945,497954,456508,5,5,Urban/Peri-urban,With Sky,Asia,Philippines,2024,Tropical Storm Kristine,Philippines | 2024 | Tropical Storm Kristine
+aiflood_077,train,False,False,0.0,0.9262754570043918,319852,299016,1,2,Urban/Peri-urban,With Sky,Asia,Philippines,2024,Tropical Storm Kristine,Philippines | 2024 | Tropical Storm Kristine
+aiflood_078,train,False,False,0.0,0.9088006247424022,228860,211109,5,5,Urban/Peri-urban,With Sky,Asia,Philippines,2024,Tropical Storm Kristine,Philippines | 2024 | Tropical Storm Kristine
+aiflood_079,train,False,False,0.0,0.7405179654963787,157673,138638,5,5,Urban/Peri-urban,No Sky,Asia,Philippines,2024,Tropical Storm Kristine,Philippines | 2024 | Tropical Storm Kristine
+aiflood_080,test,False,False,0.0,0.7596551495708297,207436,164446,5,5,Urban/Peri-urban,With Sky,Asia,Philippines,2024,Tropical Storm Kristine,Philippines | 2024 | Tropical Storm Kristine
+aiflood_081,train,False,False,0.0,0.8177076852129739,257287,239358,5,5,Urban/Peri-urban,No Sky,Asia,Philippines,2024,Tropical Storm Kristine,Philippines | 2024 | Tropical Storm Kristine
+aiflood_082,test,False,False,0.0,0.8550231538760649,223237,196577,5,5,Urban/Peri-urban,No Sky,Asia,Philippines,2024,Tropical Storm Kristine,Philippines | 2024 | Tropical Storm Kristine
+aiflood_083,train,False,False,0.0,0.7893656967095539,270057,222686,5,5,Urban/Peri-urban,With Sky,Asia,Philippines,2024,Tropical Storm Kristine,Philippines | 2024 | Tropical Storm Kristine
+aiflood_084,train,False,False,0.0,0.7629494402478666,603035,462132,5,5,Rural,No Sky,Asia,"Korea, North",2024,North Korea Floods,"Korea, North | 2024 | North Korea Floods"
+aiflood_085,train,True,True,227.7836767025292,0.9698359560415086,430875,418209,0,0,Urban/Peri-urban,With Sky,Asia,Philippines,2024,Tropical Storm Kristine,Philippines | 2024 | Tropical Storm Kristine
+aiflood_086,train,False,False,0.0,0.8606331002779817,324861,293606,5,5,Urban/Peri-urban,With Sky,Asia,Vietnam,2024,Tropical Storm Trami,Vietnam | 2024 | Tropical Storm Trami
+aiflood_087,train,False,False,0.0,0.8313950917532611,203034,169719,5,5,Urban/Peri-urban,No Sky,Asia,China,2024,Tropical Storm Trami,China | 2024 | Tropical Storm Trami
+aiflood_088,train,False,False,0.0,0.8825613154850175,243234,230281,5,5,Urban/Peri-urban,With Sky,Asia,Vietnam,2024,Tropical Storm Trami,Vietnam | 2024 | Tropical Storm Trami
+aiflood_089,test,False,False,0.0,0.8467795633523273,306480,270417,5,5,Urban/Peri-urban,With Sky,Asia,Vietnam,2024,Tropical Storm Trami,Vietnam | 2024 | Tropical Storm Trami
+aiflood_090,train,False,False,0.0,0.8843823452082308,497954,455274,5,5,Urban/Peri-urban,With Sky,Asia,Philippines,2024,Tropical Storm Trami,Philippines | 2024 | Tropical Storm Trami
+aiflood_091,test,False,False,0.0,0.7959053283083444,328438,309631,5,5,Urban/Peri-urban,No Sky,Asia,Vietnam,2024,Tropical Storm Trami,Vietnam | 2024 | Tropical Storm Trami
+aiflood_092,test,False,False,0.0,0.8454006234683088,362462,312986,5,5,Urban/Peri-urban,With Sky,Asia,Vietnam,2024,Tropical Storm Trami,Vietnam | 2024 | Tropical Storm Trami
+aiflood_093,train,False,False,0.0,0.7968174846625767,359107,296947,5,5,Urban/Peri-urban,With Sky,Asia,Cambodia,2024,Mekong River Floods,Cambodia | 2024 | Mekong River Floods
+aiflood_094,train,False,False,0.0,0.8697569372164287,445956,389371,5,5,Urban/Peri-urban,No Sky,Asia,Vietnam,2024,Tropical Storm Trami,Vietnam | 2024 | Tropical Storm Trami
+aiflood_095,test,False,False,0.0,0.7455711227217766,175886,138830,0,1,Urban/Peri-urban,With Sky,Asia,Vietnam,2024,Typhoon Yagi Floods,Vietnam | 2024 | Typhoon Yagi Floods
+aiflood_096,train,False,False,0.0,0.8310749444794325,296646,255771,5,5,Urban/Peri-urban,With Sky,Asia,Vietnam,2024,Tropical Storm Trami,Vietnam | 2024 | Tropical Storm Trami
+aiflood_097,train,False,False,0.0,0.948443454491699,550007,524203,3,3,Urban/Peri-urban,No Sky,Asia,Thailand,2024,Chao Phraya River Floods,Thailand | 2024 | Chao Phraya River Floods
+aiflood_098,test,False,False,0.0,0.8667438631663239,345562,302508,5,5,Urban/Peri-urban,No Sky,Asia,Vietnam,2024,Tropical Storm Trami,Vietnam | 2024 | Tropical Storm Trami
+aiflood_099,test,False,False,0.0,0.7587020242077313,135049,119954,5,5,Urban/Peri-urban,With Sky,Asia,Nepal,2024,Nepal Floods,Nepal | 2024 | Nepal Floods
+aiflood_100,train,False,False,0.0,0.8879684323073688,452664,409035,5,4,Urban/Peri-urban,No Sky,Asia,Nepal,2024,Nepal Floods,Nepal | 2024 | Nepal Floods
+aiflood_101,train,False,False,0.0,0.8414281852120741,317061,289139,5,5,Urban/Peri-urban,No Sky,Europe,Italy,2024,Boris System Floods,Italy | 2024 | Boris System Floods
+aiflood_102,train,False,False,0.0,0.8554892980228551,251736,239271,5,5,Rural,With Sky,Europe,Italy,2024,Boris System Floods,Italy | 2024 | Boris System Floods
+aiflood_103,train,False,False,0.0,0.8252644176826988,319211,290838,5,5,Urban/Peri-urban,No Sky,Europe,Italy,2023,Storm Minerva Floods,Italy | 2023 | Storm Minerva Floods
+aiflood_104,train,False,False,0.0,0.9352746677739698,712703,666844,0,5,Rural,No Sky,Europe,Italy,2023,Storm Minerva Floods,Italy | 2023 | Storm Minerva Floods
+aiflood_105,train,False,False,0.0,0.9458032552884178,643506,618793,5,5,Rural,No Sky,Europe,Italy,2023,Storm Minerva Floods,Italy | 2023 | Storm Minerva Floods
+aiflood_106,test,False,False,0.0,0.9046816488575549,610789,555499,5,5,Rural,No Sky,Europe,Italy,2023,Storm Minerva Floods,Italy | 2023 | Storm Minerva Floods
+aiflood_107,train,False,False,0.0,0.8947481856168903,454293,407249,2,1,Rural,No Sky,Europe,Italy,2023,Storm Minerva Floods,Italy | 2023 | Storm Minerva Floods
+aiflood_108,train,False,False,0.0,0.8935191003704568,328962,303818,5,5,Urban/Peri-urban,No Sky,Europe,Italy,2023,Storm Minerva Floods,Italy | 2023 | Storm Minerva Floods
+aiflood_109,train,False,False,0.0,0.9189988036970523,355170,329784,5,5,Urban/Peri-urban,With Sky,Europe,Italy,2023,Storm Minerva Floods,Italy | 2023 | Storm Minerva Floods
+aiflood_110,train,False,False,0.0,0.884919606980849,329514,296268,5,5,Rural,With Sky,Europe,Italy,2023,Storm Minerva Floods,Italy | 2023 | Storm Minerva Floods
+aiflood_111,train,False,False,0.0,0.9146231936217054,307361,283149,5,5,Urban/Peri-urban,No Sky,Europe,Slovenia,2023,Slovenia Floods,Slovenia | 2023 | Slovenia Floods
+aiflood_112,train,False,False,0.0,0.9028709468202768,317832,289494,5,4,Rural,With Sky,Europe,Slovenia,2023,Slovenia Floods,Slovenia | 2023 | Slovenia Floods
+aiflood_113,train,True,True,224.03777414001524,0.7791907200575584,292501,231750,0,0,Urban/Peri-urban,No Sky,Europe,Slovenia,2023,Slovenia Floods,Slovenia | 2023 | Slovenia Floods
+aiflood_114,test,False,False,0.0,0.7852057427131522,491646,388971,5,5,Urban/Peri-urban,No Sky,Europe,Slovenia,2023,Slovenia Floods,Slovenia | 2023 | Slovenia Floods
+aiflood_115,test,False,False,0.0,0.7999627553275168,354939,292657,5,5,Urban/Peri-urban,No Sky,Europe,Slovenia,2023,Slovenia Floods,Slovenia | 2023 | Slovenia Floods
+aiflood_116,train,True,True,221.55187977477908,0.8594743329597612,606778,523126,0,0,Urban/Peri-urban,No Sky,Europe,Slovenia,2023,Slovenia Floods,Slovenia | 2023 | Slovenia Floods
+aiflood_117,test,False,False,0.0,0.8283274083065985,344864,287719,5,5,Rural,No Sky,Europe,Hungary,2024,Danube River Floods,Hungary | 2024 | Danube River Floods
+aiflood_118,test,False,False,0.0,0.8645451295993415,459271,401431,5,5,Rural,No Sky,Europe,Hungary,2024,Danube River Floods,Hungary | 2024 | Danube River Floods
+aiflood_119,train,False,False,0.0,0.9382584620333388,255395,250756,5,4,Urban/Peri-urban,No Sky,Europe,Hungary,2024,Danube River Floods,Hungary | 2024 | Danube River Floods
+aiflood_120,train,False,False,0.0,0.948192226870127,354794,339606,2,2,Urban/Peri-urban,With Sky,Europe,Germany,2023,Rhine River Floods,Germany | 2023 | Rhine River Floods
+aiflood_121,train,False,False,0.0,0.8401996587216191,363162,314083,5,5,Urban/Peri-urban,With Sky,Europe,Germany,2023,Rhine River Floods,Germany | 2023 | Rhine River Floods
+aiflood_122,test,False,False,0.0,0.8482623570516635,435335,378259,5,5,Urban/Peri-urban,No Sky,Europe,Greece,2023,Daniel Flash Floods,Greece | 2023 | Daniel Flash Floods
+aiflood_123,train,False,False,0.0,0.9146618909533899,384019,351529,3,3,Urban/Peri-urban,No Sky,Europe,Greece,2024,Storm Elias Floods,Greece | 2024 | Storm Elias Floods
+aiflood_124,train,False,False,0.0,0.8643660083535296,386702,336411,0,5,Urban/Peri-urban,No Sky,Europe,Greece,2023,Daniel Flash Floods,Greece | 2023 | Daniel Flash Floods
+aiflood_125,train,True,False,222.9942991398275,0.0,551893,0,0,0,Urban/Peri-urban,No Sky,Europe,Greece,2023,Daniel Flash Floods,Greece | 2023 | Daniel Flash Floods
+aiflood_126,test,False,False,0.0,0.8258598625703608,423543,364038,5,5,Urban/Peri-urban,No Sky,Europe,Greece,2023,Daniel Flash Floods,Greece | 2023 | Daniel Flash Floods
+aiflood_127,train,False,False,0.0,0.9699830598673226,737551,717248,5,2,Urban/Peri-urban,No Sky,Europe,Greece,2023,Daniel Flash Floods,Greece | 2023 | Daniel Flash Floods
+aiflood_128,test,False,False,0.0,0.8002813148644872,325302,280093,5,5,Urban/Peri-urban,With Sky,Europe,Greece,2023,Daniel Flash Floods,Greece | 2023 | Daniel Flash Floods
+aiflood_129,train,False,False,0.0,0.9444233141108368,453863,430556,5,5,Urban/Peri-urban,With Sky,Europe,Greece,2023,Daniel Flash Floods,Greece | 2023 | Daniel Flash Floods
+aiflood_130,train,False,False,0.0,0.8783336324055797,528504,465914,5,5,Urban/Peri-urban,No Sky,Europe,Greece,2023,Daniel Flash Floods,Greece | 2023 | Daniel Flash Floods
+aiflood_131,test,False,False,0.0,0.796536639268577,309993,283430,5,5,Urban/Peri-urban,With Sky,Europe,Greece,2023,Daniel Flash Floods,Greece | 2023 | Daniel Flash Floods
+aiflood_132,train,False,False,0.0,0.7496852893187624,344291,265882,0,3,Urban/Peri-urban,No Sky,Europe,Greece,2023,Daniel Flash Floods,Greece | 2023 | Daniel Flash Floods
+aiflood_133,test,False,False,0.0,0.8956015590516548,636584,578798,5,5,Urban/Peri-urban,With Sky,Europe,Greece,2023,Daniel Flash Floods,Greece | 2023 | Daniel Flash Floods
+aiflood_134,test,False,False,0.0,0.820594632997949,540906,455926,5,5,Urban/Peri-urban,No Sky,Europe,Greece,2023,Daniel Flash Floods,Greece | 2023 | Daniel Flash Floods
+aiflood_135,train,False,False,0.0,0.8453203025858232,604209,515476,0,5,Urban/Peri-urban,No Sky,Europe,Greece,2023,Daniel Flash Floods,Greece | 2023 | Daniel Flash Floods
+aiflood_136,train,False,False,0.0,0.8768131145706572,492539,446714,0,5,Urban/Peri-urban,With Sky,Europe,Greece,2023,Daniel Flash Floods,Greece | 2023 | Daniel Flash Floods
+aiflood_137,train,False,False,0.0,0.8077446285149917,258479,226566,5,5,Urban/Peri-urban,With Sky,Europe,Greece,2023,Daniel Flash Floods,Greece | 2023 | Daniel Flash Floods
+aiflood_138,train,False,False,0.0,0.9633328325150609,412585,397600,1,1,Urban/Peri-urban,With Sky,Europe,Spain,2024,Valencia Floods,Spain | 2024 | Valencia Floods
+aiflood_139,train,False,False,0.0,0.9184360229813489,350019,327822,5,5,Urban/Peri-urban,With Sky,Europe,Italy,2023,Tuscany storm and floods,Italy | 2023 | Tuscany storm and floods
+aiflood_140,train,False,False,0.0,0.8318123144767177,192799,171913,5,5,Urban/Peri-urban,With Sky,Europe,Italy,2023,Tuscany storm and floods,Italy | 2023 | Tuscany storm and floods
+aiflood_141,train,False,False,0.0,0.8950588253736842,249327,234220,5,5,Urban/Peri-urban,With Sky,Europe,Italy,2023,Tuscany storm and floods,Italy | 2023 | Tuscany storm and floods
+aiflood_142,test,True,True,244.36979414895177,0.7007971304955102,483550,339612,0,0,Urban/Peri-urban,No Sky,Europe,Poland,2024,Poland Floods,Poland | 2024 | Poland Floods
+aiflood_143,train,False,False,0.0,0.7988729078392414,292078,261106,5,5,Urban/Peri-urban,No Sky,Europe,Poland,2024,Poland Floods,Poland | 2024 | Poland Floods
+aiflood_144,train,False,False,0.0,0.8597934844169383,240829,212332,5,5,Urban/Peri-urban,No Sky,Europe,Poland,2024,Poland Floods,Poland | 2024 | Poland Floods
+aiflood_145,train,False,False,0.0,0.9130115906677061,366549,337709,3,3,Urban/Peri-urban,No Sky,Europe,Norway,2023,Norway Floods,Norway | 2023 | Norway Floods
+aiflood_146,train,False,False,0.0,0.8126421878042641,202580,179070,3,5,Urban/Peri-urban,With Sky,Europe,United Kingdom,2024,Storm Henk Floods,United Kingdom | 2024 | Storm Henk Floods
+aiflood_147,train,False,False,0.0,0.8738552195441339,243364,214550,5,5,Urban/Peri-urban,No Sky,Europe,United Kingdom,2023,East Anglia Floods,United Kingdom | 2023 | East Anglia Floods
+aiflood_148,train,False,False,0.0,0.9037658919900663,534884,492350,5,5,Urban/Peri-urban,No Sky,Europe,United Kingdom,2024,Storm Henk Floods,United Kingdom | 2024 | Storm Henk Floods
+aiflood_149,train,False,False,0.0,0.9701851193806935,734229,712870,2,2,Urban/Peri-urban,No Sky,Europe,United Kingdom,2024,Storm Henk Floods,United Kingdom | 2024 | Storm Henk Floods
+aiflood_150,train,False,False,0.0,0.917390228870656,476181,438487,5,5,Urban/Peri-urban,No Sky,Europe,United Kingdom,2023,South West England Floods,United Kingdom | 2023 | South West England Floods
+aiflood_151,train,False,False,0.0,0.9042647396191787,435339,394730,5,5,Urban/Peri-urban,No Sky,Europe,United Kingdom,2023,South West England Floods,United Kingdom | 2023 | South West England Floods
+aiflood_152,train,False,False,0.0,0.9325287456361755,299831,299680,5,5,Urban/Peri-urban,With Sky,Europe,United Kingdom,2023,South West England Floods,United Kingdom | 2023 | South West England Floods
+aiflood_153,train,False,False,0.0,0.8192024660038426,428632,351573,1,1,Urban/Peri-urban,No Sky,Europe,United Kingdom,2023,South West England Floods,United Kingdom | 2023 | South West England Floods
+aiflood_154,train,False,False,0.0,0.9196883620632398,450080,417001,3,3,Rural,No Sky,Europe,United Kingdom,2023,Scotland Floods,United Kingdom | 2023 | Scotland Floods
+aiflood_155,train,False,False,0.0,0.8835118911144924,382877,340045,2,2,Rural,No Sky,Europe,United Kingdom,2023,Northern Ireland Floods,United Kingdom | 2023 | Northern Ireland Floods
+aiflood_156,train,False,False,0.0,0.8615345396277067,177756,180057,5,5,Rural,With Sky,Europe,Ireland,2023,River Shannon Floods,Ireland | 2023 | River Shannon Floods
+aiflood_157,train,False,False,0.0,0.9059239958387416,306676,285081,5,5,Urban/Peri-urban,With Sky,Europe,Hungary,2024,Central Europe Floods,Hungary | 2024 | Central Europe Floods
+aiflood_158,train,False,False,0.0,0.8738717429052183,180308,168264,5,5,Urban/Peri-urban,No Sky,Europe,Austria,2024,Danube River Floods,Austria | 2024 | Danube River Floods
+aiflood_159,test,False,False,0.0,0.7984772374955681,383698,311239,5,5,Urban/Peri-urban,No Sky,Europe,Czech Republic,2024,Central Europe Floods,Czech Republic | 2024 | Central Europe Floods
+aiflood_160,train,False,False,0.0,0.8953035575440073,308571,286198,5,5,Urban/Peri-urban,With Sky,Europe,Austria,2024,Central Europe Floods,Austria | 2024 | Central Europe Floods
+aiflood_161,train,False,False,0.0,0.8171292805608334,296182,246073,5,5,Urban/Peri-urban,No Sky,Europe,Bosnia and Herzegovina,2024,Severe Rainstorm Floods,Bosnia and Herzegovina | 2024 | Severe Rainstorm Floods
+aiflood_162,train,False,False,0.0,0.9208280222301535,389348,364116,5,5,Urban/Peri-urban,With Sky,Europe,Austria,2024,Severe Rainstorm Floods,Austria | 2024 | Severe Rainstorm Floods
+aiflood_163,train,False,False,0.0,0.9348380835998994,384894,368768,5,5,Urban/Peri-urban,No Sky,Europe,Switzerland,2024,Severe Rainstorm Floods,Switzerland | 2024 | Severe Rainstorm Floods
+aiflood_164,train,False,False,0.0,0.9413114863959254,298094,281271,4,4,Urban/Peri-urban,With Sky,Europe,Switzerland,2024,Severe Rainstorm Floods,Switzerland | 2024 | Severe Rainstorm Floods
+aiflood_165,train,False,False,0.0,0.8927389651572748,404293,364477,5,5,Rural,No Sky,Europe,Italy,2024,Secchia River Floods,Italy | 2024 | Secchia River Floods
+aiflood_166,train,False,False,0.0,0.7551862677482567,449369,352286,5,5,Urban/Peri-urban,No Sky,Europe,Austria,2024,Uttendorf Floods,Austria | 2024 | Uttendorf Floods
+aiflood_167,train,False,False,0.0,0.9442232847009897,291820,276667,5,5,Urban/Peri-urban,No Sky,Europe,Germany,2024,Passau Floods,Germany | 2024 | Passau Floods
+aiflood_168,train,False,False,0.0,0.9454310774344347,299021,282766,1,1,Urban/Peri-urban,With Sky,Europe,Netherlands,2024,Dutch Floods,Netherlands | 2024 | Dutch Floods
+aiflood_169,train,False,False,0.0,0.9338342720349138,369060,352324,3,3,Rural,No Sky,Europe,Germany,2022,Essen Floods,Germany | 2022 | Essen Floods
+aiflood_170,train,False,False,0.0,0.9051609634528749,144727,133537,5,5,Urban/Peri-urban,With Sky,Europe,Germany,2024,Saarbrücken Floods,Germany | 2024 | Saarbrücken Floods
+aiflood_171,train,False,False,0.0,0.9067573911021615,227561,207071,2,2,Rural,No Sky,Europe,Slovakia,2024,Bratislava Floods,Slovakia | 2024 | Bratislava Floods
+aiflood_172,train,False,False,0.0,0.9793889703462102,501278,490960,1,1,Urban/Peri-urban,With Sky,Europe,Hungary,2024,Esztergom Floods,Hungary | 2024 | Esztergom Floods
+aiflood_173,train,False,False,0.0,0.8730279981738376,334681,293025,4,4,Urban/Peri-urban,With Sky,Europe,Poland,2024,Wroclaw Floods,Poland | 2024 | Wroclaw Floods
+aiflood_174,test,False,False,0.0,0.7273863768333755,281255,224465,5,5,Urban/Peri-urban,With Sky,Europe,Czech Republic,2024,Ostrava-Koblov Floods,Czech Republic | 2024 | Ostrava-Koblov Floods
+aiflood_175,train,False,False,0.0,0.9225926884185183,465196,433941,5,5,Urban/Peri-urban,With Sky,Europe,Czech Republic,2024,Bohumin Floods,Czech Republic | 2024 | Bohumin Floods
+aiflood_176,train,True,False,228.00334636121988,0.0,442861,0,0,0,Urban/Peri-urban,No Sky,Europe,Hungary,2024,Venek Floods,Hungary | 2024 | Venek Floods
+aiflood_177,train,False,False,0.0,0.8894556189524779,309636,280475,5,5,Urban/Peri-urban,With Sky,Europe,Hungary,2024,Venek Floods,Hungary | 2024 | Venek Floods
+aiflood_178,train,False,False,0.0,0.9175763199938772,417534,384220,5,2,Rural,With Sky,Europe,Poland,2024,Nysa Floods,Poland | 2024 | Nysa Floods
+aiflood_179,train,False,False,0.0,0.9137636618199841,550278,507685,5,5,Rural,No Sky,Europe,Poland,2024,Nysa Floods,Poland | 2024 | Nysa Floods
+aiflood_180,test,False,False,0.0,0.8007257137312213,337794,274595,5,5,Urban/Peri-urban,With Sky,Europe,Czech Republic,2024,Ostrava Floods,Czech Republic | 2024 | Ostrava Floods
+aiflood_181,train,False,False,0.0,0.9731355945517101,762386,744766,1,1,Rural,No Sky,Europe,Spain,2024,Spain Floods,Spain | 2024 | Spain Floods
+aiflood_182,train,True,False,223.08704280294478,0.0,762430,0,0,0,Rural,No Sky,Europe,Spain,2024,Spain Floods,Spain | 2024 | Spain Floods
+aiflood_183,train,False,False,0.0,0.9385182186814919,549046,533283,2,3,Rural,No Sky,Europe,Spain,2024,Spain Floods,Spain | 2024 | Spain Floods
+aiflood_184,test,False,False,0.0,0.654961634204686,180928,125556,0,5,Rural,With Sky,Europe,Spain,2024,Spain Floods,Spain | 2024 | Spain Floods
+aiflood_185,train,False,False,0.0,0.94774746661849,354233,357322,5,5,Rural,With Sky,Europe,Spain,2024,Spain Floods,Spain | 2024 | Spain Floods
+aiflood_186,train,False,False,0.0,0.8785752632281248,316183,289186,5,5,Rural,With Sky,Europe,Spain,2024,Spain Floods,Spain | 2024 | Spain Floods
+aiflood_187,train,False,False,0.0,0.9237810234698678,350552,328308,5,5,Urban/Peri-urban,With Sky,Europe,Poland,2024,Poland Floods,Poland | 2024 | Poland Floods
+aiflood_188,test,False,False,0.0,0.8088921612166826,245626,218713,5,5,Urban/Peri-urban,No Sky,Europe,France,2024,Centre-Val de Loire Floods,France | 2024 | Centre-Val de Loire Floods
+aiflood_189,train,False,False,0.0,0.8407527978244953,149679,131912,5,5,Urban/Peri-urban,No Sky,Europe,United Kingdom,2023,"Londonderry, Weston","United Kingdom | 2023 | Londonderry, Weston"
+aiflood_190,train,False,False,0.0,0.8643705612469361,379266,332670,5,5,Urban/Peri-urban,No Sky,Europe,United Kingdom,2024,Worcester city Floods,United Kingdom | 2024 | Worcester city Floods
+aiflood_191,train,False,False,0.0,0.9317380447039665,293385,273640,2,2,Urban/Peri-urban,No Sky,Europe,Germany,2024,Saarbrücken Floods,Germany | 2024 | Saarbrücken Floods
+aiflood_192,train,False,False,0.0,0.7486857257297351,198583,150682,5,3,Urban/Peri-urban,No Sky,Europe,France,2023,France Floods,France | 2023 | France Floods
+aiflood_193,train,False,False,0.0,0.8657335748394533,268655,241222,5,5,Urban/Peri-urban,With Sky,Europe,France,2023,France Floods,France | 2023 | France Floods
+aiflood_194,train,False,False,0.0,0.9072395401357531,477978,434947,5,4,Rural,No Sky,Europe,United Kingdom,2024,West Midlands Floods,United Kingdom | 2024 | West Midlands Floods
+aiflood_195,test,False,False,0.0,0.8541458398105852,410148,365126,5,5,Rural,With Sky,Europe,United Kingdom,2024,Buckhurst Floods,United Kingdom | 2024 | Buckhurst Floods
+aiflood_196,train,False,False,0.0,0.9532239580191809,625397,605138,3,3,Rural,No Sky,Europe,United Kingdom,2024,West Midlands Floods,United Kingdom | 2024 | West Midlands Floods
+aiflood_197,train,False,False,0.0,0.9138970780138339,645716,593607,5,5,Rural,No Sky,Europe,United Kingdom,2024,West Midlands Floods,United Kingdom | 2024 | West Midlands Floods
+aiflood_198,test,False,False,0.0,0.8948015719849819,563991,516008,5,1,Rural,No Sky,Europe,Spain,2024,Valencia Floods,Spain | 2024 | Valencia Floods
+aiflood_199,train,False,False,0.0,0.8895693179257733,491541,447711,5,5,Urban/Peri-urban,No Sky,Europe,United Kingdom,2024,Worcestershire's New Road Floods,United Kingdom | 2024 | Worcestershire's New Road Floods
+aiflood_200,test,False,False,0.0,0.8174572489508575,242009,209262,5,5,Urban/Peri-urban,With Sky,Europe,Denmark,2023,Southern Denmark Floods,Denmark | 2023 | Southern Denmark Floods
+aiflood_201,test,False,False,0.0,0.8491447197228043,291196,248880,5,5,Urban/Peri-urban,With Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_202,train,False,False,0.0,0.8690738164858685,444478,423561,0,5,Urban/Peri-urban,No Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_203,train,False,False,0.0,0.9007633336189792,290732,285971,2,1,Urban/Peri-urban,With Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_204,train,False,False,0.0,0.8100865431766073,215788,193945,5,5,Urban/Peri-urban,With Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_205,train,False,False,0.0,0.8967302281382072,429815,386532,5,5,Urban/Peri-urban,No Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_206,test,False,False,0.0,0.8677078239836958,255759,244613,2,5,Rural,With Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_207,train,False,False,0.0,0.9168995699190678,356823,340708,3,3,Rural,With Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_208,train,False,False,0.0,0.8934515228659939,486050,439933,5,4,Rural,With Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_209,train,False,False,0.0,0.9121020157305718,495028,456977,5,5,Rural,No Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_210,train,False,False,0.0,0.8976006884800558,548602,549475,5,5,Rural,No Sky,North America,United States,2024,California Atmospheric Rivers Floods,United States | 2024 | California Atmospheric Rivers Floods
+aiflood_211,test,False,False,0.0,0.772226288524264,280388,218398,5,5,Rural,No Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_212,train,False,False,0.0,0.7988616100423944,422173,339474,5,5,Rural,No Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_213,train,False,False,0.0,0.8690235706239394,198741,194481,2,0,Rural,No Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_214,train,False,False,0.0,0.8589032628756486,228995,198062,5,5,Rural,With Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_215,train,False,False,0.0,0.7263270313021208,362974,278757,4,2,Rural,No Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_216,train,False,False,0.0,0.883901837257767,164971,149618,5,5,Rural,With Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_217,train,False,False,0.0,0.657208307815543,469289,312736,4,4,Rural,With Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_218,test,False,False,0.0,0.7917538299141517,360644,291162,0,5,Urban/Peri-urban,No Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_219,train,False,False,0.0,0.7759250763316511,229046,219986,5,5,Urban/Peri-urban,With Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_220,test,True,True,219.8191739153117,0.8284000718733976,453790,380615,0,0,Urban/Peri-urban,No Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_221,train,False,False,0.0,0.8912349279850859,328446,300522,3,5,Urban/Peri-urban,No Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_222,train,False,False,0.0,0.8898993200114305,611648,585401,4,4,Urban/Peri-urban,No Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_223,test,False,False,0.0,0.7820369697528761,483197,463405,5,4,Urban/Peri-urban,With Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_224,train,False,False,0.0,0.9220567330059447,487581,464283,5,5,Rural,No Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_225,train,False,False,0.0,0.8691311537523901,338134,298236,5,5,Urban/Peri-urban,No Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_226,train,False,False,0.0,0.9690193866736044,572572,555111,2,3,Urban/Peri-urban,With Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_227,test,False,False,0.0,0.877590036507486,458811,421161,5,5,Urban/Peri-urban,No Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_228,train,False,False,0.0,0.888093713605816,389726,359277,5,5,Urban/Peri-urban,With Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_229,train,False,False,0.0,0.8985284748182663,513740,475568,5,5,Urban/Peri-urban,No Sky,North America,United States,2024,California Atmospheric Rivers Floods,United States | 2024 | California Atmospheric Rivers Floods
+aiflood_230,test,False,False,0.0,0.895428253490517,264717,242873,5,5,Rural,No Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_231,train,False,False,0.0,0.9420697752330821,662210,624687,4,4,Urban/Peri-urban,No Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_232,train,False,False,0.0,0.9397981259660798,699247,657345,5,5,Urban/Peri-urban,No Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_233,train,False,False,0.0,0.9620491276749737,564644,544108,5,3,Urban/Peri-urban,With Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_234,train,False,False,0.0,0.9286553687040161,397354,401902,5,5,Rural,No Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_235,train,False,False,0.0,0.8973177768039732,544963,494160,5,5,Rural,No Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_236,test,False,False,0.0,0.9125294274548006,511186,478307,5,5,Rural,No Sky,North America,United States,2023,California Atmospheric Rivers Floods,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_237,train,False,False,0.0,0.8182757533263105,292655,249333,5,5,Rural,With Sky,North America,United States,2023,Potter County Floods,United States | 2023 | Potter County Floods
+aiflood_238,train,False,False,0.0,0.9368808536274182,662032,620770,5,3,Rural,With Sky,North America,United States,2023,Tulare Lake Floods,United States | 2023 | Tulare Lake Floods
+aiflood_239,train,False,False,0.0,0.923728687904763,605046,562640,5,5,Rural,With Sky,North America,United States,2023,Tulare Lake Floods,United States | 2023 | Tulare Lake Floods
+aiflood_240,train,False,False,0.0,0.8484094427787626,640042,545489,1,1,Rural,No Sky,North America,United States,2023,Tulare Lake Floods,United States | 2023 | Tulare Lake Floods
+aiflood_241,train,False,False,0.0,0.9074149159930057,544842,508917,5,5,Rural,With Sky,North America,United States,2023,Tulare Lake Floods,United States | 2023 | Tulare Lake Floods
+aiflood_242,train,False,False,0.0,0.9192413961885373,276994,264115,5,5,Urban/Peri-urban,With Sky,North America,United States,2023,Amarillo Floods,United States | 2023 | Amarillo Floods
+aiflood_243,train,False,False,0.0,0.8595162483957696,211622,185381,5,5,Urban/Peri-urban,With Sky,North America,United States,2023,Amarillo Floods,United States | 2023 | Amarillo Floods
+aiflood_244,train,False,False,0.0,0.9116883613539779,416204,383612,5,5,Urban/Peri-urban,With Sky,North America,United States,2023,Amarillo Floods,United States | 2023 | Amarillo Floods
+aiflood_245,train,False,False,0.0,0.8666074195248169,253324,221358,2,3,Urban/Peri-urban,With Sky,North America,United States,2023,Amarillo Floods,United States | 2023 | Amarillo Floods
+aiflood_246,train,False,False,0.0,0.9436467294390722,471603,446152,5,5,Urban/Peri-urban,With Sky,North America,United States,2023,Amarillo Floods,United States | 2023 | Amarillo Floods
+aiflood_247,train,False,False,0.0,0.9276865135409698,233539,233258,5,5,Rural,No Sky,North America,United States,2023,Canadian River Floods,United States | 2023 | Canadian River Floods
+aiflood_248,train,False,False,0.0,0.9115891455071399,215335,200990,5,5,Rural,No Sky,North America,United States,2024,Texas Floods,United States | 2024 | Texas Floods
+aiflood_249,train,False,False,0.0,0.8848864035743987,280099,261574,5,5,Urban/Peri-urban,No Sky,North America,United States,2023,Vermont Floods,United States | 2023 | Vermont Floods
+aiflood_250,train,False,False,0.0,0.9319672870918697,286427,270138,5,5,Urban/Peri-urban,With Sky,North America,United States,2023,Vermont Floods,United States | 2023 | Vermont Floods
+aiflood_251,train,False,False,0.0,0.6002671583383504,172294,252993,5,5,Urban/Peri-urban,With Sky,North America,United States,2023,Vermont Floods,United States | 2023 | Vermont Floods
+aiflood_252,train,False,False,0.0,0.8801313291247695,143754,130544,4,5,Urban/Peri-urban,No Sky,North America,United States,2023,Vermont Floods,United States | 2023 | Vermont Floods
+aiflood_253,train,False,False,0.0,0.8472828283345014,191814,169291,5,5,Urban/Peri-urban,With Sky,North America,United States,2023,Vermont Floods,United States | 2023 | Vermont Floods
+aiflood_254,train,False,False,0.0,0.9065886676416545,287845,271428,5,5,Urban/Peri-urban,No Sky,North America,United States,2023,Vermont Floods,United States | 2023 | Vermont Floods
+aiflood_255,test,False,False,0.0,0.7205492263906021,98627,114771,5,5,Urban/Peri-urban,With Sky,North America,United States,2023,Vermont Floods,United States | 2023 | Vermont Floods
+aiflood_256,test,False,False,0.0,0.8694759521932256,247126,231830,5,5,Urban/Peri-urban,With Sky,North America,United States,2023,Vermont Floods,United States | 2023 | Vermont Floods
+aiflood_257,train,False,False,0.0,0.90141713031112,397358,364749,4,5,Rural,No Sky,North America,United States,2023,Pennsylvania Floods,United States | 2023 | Pennsylvania Floods
+aiflood_258,train,False,False,0.0,0.863016107992437,340303,295237,5,5,Urban/Peri-urban,No Sky,North America,United States,2024,Southwestern Butler County Floods,United States | 2024 | Southwestern Butler County Floods
+aiflood_259,train,False,False,0.0,0.9488620117801796,418789,399125,5,4,Urban/Peri-urban,With Sky,North America,United States,2024,Southwestern Butler County Floods,United States | 2024 | Southwestern Butler County Floods
+aiflood_260,train,False,False,0.0,0.9203283731281876,362113,333332,4,1,Urban/Peri-urban,No Sky,North America,United States,2023,New York Floods,United States | 2023 | New York Floods
+aiflood_261,test,False,False,0.0,0.8688736482101318,538270,486867,5,5,Rural,With Sky,North America,United States,2024,Iowa Floods,United States | 2024 | Iowa Floods
+aiflood_262,train,False,False,0.0,0.9493564881019743,485904,461493,1,1,Urban/Peri-urban,No Sky,North America,Canada,2023,Nova Scotia Floods,Canada | 2023 | Nova Scotia Floods
+aiflood_263,train,False,False,0.0,0.9252231500143968,275451,259453,5,5,Urban/Peri-urban,No Sky,North America,Canada,2023,Nova Scotia Floods,Canada | 2023 | Nova Scotia Floods
+aiflood_264,train,False,False,0.0,0.9038627257345218,311859,293497,5,5,Urban/Peri-urban,With Sky,North America,Canada,2023,Nova Scotia Floods,Canada | 2023 | Nova Scotia Floods
+aiflood_265,test,False,False,0.0,0.8312596470035568,67642,68796,5,5,Rural,With Sky,North America,Canada,2023,Nova Scotia Floods,Canada | 2023 | Nova Scotia Floods
+aiflood_266,train,False,False,0.0,0.9175653705898736,292820,299282,5,5,Rural,No Sky,North America,Canada,2023,Nova Scotia Floods,Canada | 2023 | Nova Scotia Floods
+aiflood_267,train,False,False,0.0,0.9127044084023052,297154,275043,5,5,Rural,With Sky,North America,Canada,2023,Ottawa River Floods,Canada | 2023 | Ottawa River Floods
+aiflood_268,train,False,False,0.0,0.9078464941959326,502070,481919,5,3,Rural,With Sky,North America,United States,2023,Washington Floods,United States | 2023 | Washington Floods
+aiflood_269,test,False,False,0.0,0.8568077402725043,208471,192048,5,5,Rural,With Sky,North America,United States,2024,Mississippi River Floods,United States | 2024 | Mississippi River Floods
+aiflood_270,train,False,False,0.0,0.9273801837330111,362359,357053,5,5,Urban/Peri-urban,No Sky,North America,United States,2024,Western Alaska Floods,United States | 2024 | Western Alaska Floods
+aiflood_271,test,False,False,0.0,0.022119225017963373,308834,6962,1,0,Urban/Peri-urban,No Sky,North America,United States,2024,Western Alaska Floods,United States | 2024 | Western Alaska Floods
+aiflood_272,test,False,False,0.0,0.7633164042661249,187806,159391,5,5,Urban/Peri-urban,With Sky,North America,United States,2024,Ohio River Floods,United States | 2024 | Ohio River Floods
+aiflood_273,train,False,False,0.0,0.7030895691609977,220345,200250,5,5,Urban/Peri-urban,No Sky,North America,United States,2024,Western Alaska Floods,United States | 2024 | Western Alaska Floods
+aiflood_274,train,False,False,0.0,0.8990710634900729,313425,307444,5,5,Urban/Peri-urban,No Sky,North America,United States,2024,Western Alaska Floods,United States | 2024 | Western Alaska Floods
+aiflood_275,train,False,False,0.0,0.885374572072516,303322,270537,4,3,Urban/Peri-urban,With Sky,North America,United States,2024,Sioux Rapids Floods,United States | 2024 | Sioux Rapids Floods
+aiflood_276,train,False,False,0.0,0.9253651167787682,303318,288081,5,5,Urban/Peri-urban,With Sky,North America,United States,2024,Sioux Rapids Floods,United States | 2024 | Sioux Rapids Floods
+aiflood_277,train,False,False,0.0,0.9393718334539637,523989,494220,5,5,Rural,No Sky,North America,United States,2024,Monona County Floods,United States | 2024 | Monona County Floods
+aiflood_278,train,False,False,0.0,0.9009132482988512,140024,135981,5,5,Rural,No Sky,North America,United States,2024,Monona County Floods,United States | 2024 | Monona County Floods
+aiflood_279,train,False,False,0.0,0.9302868661045697,201395,191235,2,1,Urban/Peri-urban,No Sky,North America,United States,2024,Le Mars Iowa Floods,United States | 2024 | Le Mars Iowa Floods
+aiflood_280,train,False,False,0.0,0.8856979193972757,204406,184044,5,5,Urban/Peri-urban,With Sky,North America,United States,2024,Le Mars Iowa Floods,United States | 2024 | Le Mars Iowa Floods
+aiflood_281,train,False,False,0.0,0.7299518125244555,157660,165085,5,5,Urban/Peri-urban,No Sky,North America,United States,2024,Hawarden Iowa Floods,United States | 2024 | Hawarden Iowa Floods
+aiflood_282,train,False,False,0.0,0.9607784965994207,313412,301245,1,1,Rural,With Sky,North America,United States,2024,Hwy 75 Iowa Floods,United States | 2024 | Hwy 75 Iowa Floods
+aiflood_283,train,False,False,0.0,0.9784343381662668,304185,302767,3,3,Rural,With Sky,North America,United States,2024,Hwy 75 Iowa Floods,United States | 2024 | Hwy 75 Iowa Floods
+aiflood_284,train,False,False,0.0,0.9545306647497257,528357,504847,3,3,Rural,With Sky,North America,United States,2024,Hwy 75 Iowa Floods,United States | 2024 | Hwy 75 Iowa Floods
+aiflood_285,train,False,False,0.0,0.9647949571878822,333541,326636,5,3,Urban/Peri-urban,With Sky,North America,United States,2024,Alton Iowa Floods,United States | 2024 | Alton Iowa Floods
+aiflood_286,train,False,False,0.0,0.9325775327360442,287344,273490,5,5,Urban/Peri-urban,No Sky,North America,United States,2024,Alton Iowa Floods,United States | 2024 | Alton Iowa Floods
+aiflood_287,train,False,False,0.0,0.929651389639234,259252,255085,5,5,Urban/Peri-urban,With Sky,North America,United States,2024,Alton Iowa Floods,United States | 2024 | Alton Iowa Floods
+aiflood_288,train,False,False,0.0,0.9600908328823523,376779,362089,2,2,Urban/Peri-urban,No Sky,North America,United States,2024,Alton Iowa Floods,United States | 2024 | Alton Iowa Floods
+aiflood_289,train,False,False,0.0,0.911510835890771,270961,254110,5,5,Urban/Peri-urban,No Sky,North America,United States,2024,Alton Iowa Floods,United States | 2024 | Alton Iowa Floods
+aiflood_290,test,False,False,0.0,0.8527794815874963,84656,78459,5,5,Urban/Peri-urban,With Sky,North America,United States,2024,Cherokee Iowa Floods,United States | 2024 | Cherokee Iowa Floods
+aiflood_291,train,False,False,0.0,0.8733357171729734,642142,562825,1,5,Rural,No Sky,North America,United States,2024,Spencer Iowa Floods,United States | 2024 | Spencer Iowa Floods
+aiflood_292,train,False,False,0.0,0.9353708026202711,378664,366746,5,5,Rural,With Sky,North America,United States,2024,Spencer Iowa Floods,United States | 2024 | Spencer Iowa Floods
+aiflood_293,train,False,False,0.0,0.91374706862939,417947,394852,5,5,Rural,With Sky,North America,United States,2024,Spencer Iowa Floods,United States | 2024 | Spencer Iowa Floods
+aiflood_294,train,False,False,0.0,0.933658778296736,543161,510480,5,5,Rural,No Sky,North America,United States,2024,Spencer Iowa Floods,United States | 2024 | Spencer Iowa Floods
+aiflood_295,train,False,False,0.0,0.8573827473219463,272862,249213,5,3,Urban/Peri-urban,With Sky,North America,United States,2024,South Dakota Floods,United States | 2024 | South Dakota Floods
+aiflood_296,test,False,False,0.0,0.7167131524199264,291771,308955,5,5,Urban/Peri-urban,No Sky,North America,United States,2024,Iola Kansas Floods,United States | 2024 | Iola Kansas Floods
+aiflood_297,train,False,False,0.0,0.9296056602307835,500559,468159,5,4,Urban/Peri-urban,No Sky,North America,United States,2024,Rock Valley Iowa Floods,United States | 2024 | Rock Valley Iowa Floods
+aiflood_298,train,False,False,0.0,0.7362369968537347,457022,339284,5,5,Urban/Peri-urban,No Sky,North America,United States,2024,Colorado Floods,United States | 2024 | Colorado Floods
+aiflood_299,train,False,False,0.0,0.9214431569536677,573442,531261,2,1,Rural,With Sky,North America,United States,2024,Washington County Floods,United States | 2024 | Washington County Floods
+aiflood_300,test,False,False,0.0,0.8654789710709107,317667,293324,5,5,Rural,No Sky,North America,United States,2024,Missouri Floods,United States | 2024 | Missouri Floods
+aiflood_301,train,False,False,0.0,0.19595214529797209,276835,54250,1,0,Urban/Peri-urban,No Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_302,train,False,False,0.0,0.9082616650301121,565170,528949,5,5,Urban/Peri-urban,No Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_303,train,False,False,0.0,0.8598104161077519,281601,259124,5,5,Urban/Peri-urban,With Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_304,test,False,False,0.0,0.8993197121324438,255776,236163,5,5,Urban/Peri-urban,No Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_305,train,True,False,218.66216487251222,0.0,603002,0,0,0,Urban/Peri-urban,No Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_306,train,False,False,0.0,0.913559548724595,530627,485188,4,3,Urban/Peri-urban,No Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_307,train,True,True,223.58488896861672,0.9463300340594784,437455,414006,0,0,Urban/Peri-urban,No Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_308,train,False,False,0.0,0.9327148699709317,253103,243568,5,5,Urban/Peri-urban,No Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_309,train,False,False,0.0,0.9489386712040083,306320,293881,5,4,Urban/Peri-urban,With Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_310,train,False,False,0.0,0.9628944778960971,638866,615877,2,2,Urban/Peri-urban,No Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_311,train,False,False,0.0,0.9546169895914406,753457,725760,0,3,Urban/Peri-urban,No Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_312,train,False,False,0.0,0.9004057811691671,370191,335118,0,5,Urban/Peri-urban,No Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_313,test,True,False,224.80188589543104,0.0,343116,0,0,0,Urban/Peri-urban,No Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_314,train,False,False,0.0,0.9053165526384032,411339,374827,5,5,Urban/Peri-urban,No Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_315,train,True,False,222.8378930594772,0.0,325501,0,0,0,Urban/Peri-urban,No Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_316,train,False,False,0.0,0.853448138276649,372019,324770,5,5,Urban/Peri-urban,No Sky,South America,Brazil,2023,Rio Grande do Sul Floods,Brazil | 2023 | Rio Grande do Sul Floods
+aiflood_317,train,False,False,0.0,0.8186446293160569,258950,235103,5,5,Urban/Peri-urban,With Sky,South America,Brazil,2023,Rio Grande do Sul Floods,Brazil | 2023 | Rio Grande do Sul Floods
+aiflood_318,train,False,False,0.0,0.8493698045816042,148845,139039,5,5,Urban/Peri-urban,With Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_319,train,False,False,0.0,0.902698980093792,303393,276797,5,5,Urban/Peri-urban,With Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_320,train,False,False,0.0,0.9461711011715741,442199,421936,5,5,Urban/Peri-urban,No Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_321,test,False,False,0.0,0.8855642821689542,371716,338676,5,5,Urban/Peri-urban,No Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_322,train,False,False,0.0,0.7750409893342514,586603,454881,1,1,Urban/Peri-urban,No Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_323,train,False,False,0.0,0.9012904156791408,451086,418511,5,5,Urban/Peri-urban,With Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_324,train,False,False,0.0,0.7517112486859012,156201,143727,5,5,Urban/Peri-urban,With Sky,South America,Brazil,2023,Taió Santa Catarina Floods,Brazil | 2023 | Taió Santa Catarina Floods
+aiflood_325,train,False,False,0.0,0.9839310212295751,749332,737291,1,1,Rural,No Sky,South America,Paraguay,2023,Paraguay Floods,Paraguay | 2023 | Paraguay Floods
+aiflood_326,train,False,False,0.0,0.8602267499078314,317493,293039,5,5,Urban/Peri-urban,No Sky,South America,Chile,2023,Chile Floods,Chile | 2023 | Chile Floods
+aiflood_327,train,True,False,222.48772997409105,0.0,540469,0,0,0,Rural,No Sky,South America,Peru,2023,Peru Floods,Peru | 2023 | Peru Floods
+aiflood_328,test,False,False,0.0,0.8282408628911896,243752,220506,5,5,Urban/Peri-urban,With Sky,South America,Brazil,2023,Acre State Floods,Brazil | 2023 | Acre State Floods
+aiflood_329,test,False,False,0.0,0.8303810879713935,318745,289368,5,5,Urban/Peri-urban,With Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_330,test,False,False,0.0,0.8905418328465313,523155,496936,5,5,Rural,No Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_331,train,False,False,0.0,0.8301654257616954,388584,331641,5,5,Rural,No Sky,South America,Brazil,2023,Rio Grande do Sul Floods,Brazil | 2023 | Rio Grande do Sul Floods
+aiflood_332,test,False,False,0.0,0.8202762379558053,343604,302301,5,5,Rural,No Sky,South America,Brazil,2023,Rio Grande do Sul Floods,Brazil | 2023 | Rio Grande do Sul Floods
+aiflood_333,train,False,False,0.0,0.9014085032902412,534327,484210,5,5,Rural,No Sky,South America,Puerto Rico,2024,Hurricane Ernesto Floods,Puerto Rico | 2024 | Hurricane Ernesto Floods
+aiflood_334,train,False,False,0.0,0.8589736218243578,446019,394594,5,5,Rural,No Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_335,train,False,False,0.0,0.8585573931123002,483194,434846,3,4,Rural,With Sky,South America,Uruguay,2024,Florida Department Floods,Uruguay | 2024 | Florida Department Floods
+aiflood_336,train,False,False,0.0,0.5068895939488484,177190,250735,5,5,Rural,With Sky,South America,Ecuador,2023,Esmeraldas Province Floods,Ecuador | 2023 | Esmeraldas Province Floods
+aiflood_337,train,False,False,0.0,0.8785850985738255,142220,144407,4,3,Urban/Peri-urban,With Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_338,train,True,False,222.95429813675582,0.0,568420,0,0,0,Urban/Peri-urban,No Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_339,train,False,False,0.0,0.8965280165005156,296233,283052,5,5,Urban/Peri-urban,No Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_340,test,False,False,0.0,0.7793809404035091,391609,308750,5,5,Urban/Peri-urban,No Sky,South America,Brazil,2024,Rio Grande do Sul Floods,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_341,train,False,False,0.0,0.8058727049793787,310550,256485,5,5,Urban/Peri-urban,No Sky,South America,Bolivia,2024,Bolivia Floods,Bolivia | 2024 | Bolivia Floods
+aiflood_342,train,False,False,0.0,0.7893409861108022,402564,321330,5,5,Urban/Peri-urban,No Sky,South America,Brazil,2024,Brasiléia Floods,Brazil | 2024 | Brasiléia Floods
+aiflood_343,train,False,False,0.0,0.8733098590231018,532861,467863,0,2,Rural,No Sky,South America,Uruguay,2024,Paysandú Floods,Uruguay | 2024 | Paysandú Floods
+aiflood_344,test,False,False,0.0,0.8680455812510322,192561,180710,5,5,Urban/Peri-urban,With Sky,South America,Brazil,2024,Rio Branco Floods,Brazil | 2024 | Rio Branco Floods
+aiflood_345,train,False,False,0.0,0.7887140549628051,350309,300833,5,5,Urban/Peri-urban,No Sky,South America,Chile,2023,Hualqui Floods,Chile | 2023 | Hualqui Floods
+aiflood_346,train,False,False,0.0,0.8016088558541389,220652,233094,5,5,Urban/Peri-urban,No Sky,South America,Chile,2023,Hualqui Floods,Chile | 2023 | Hualqui Floods
+aiflood_347,train,False,False,0.0,0.8969908217860042,382483,348972,5,5,Rural,With Sky,South America,Chile,2023,Ramadillas Floods,Chile | 2023 | Ramadillas Floods
+aiflood_348,train,False,False,0.0,0.8274069503425969,246332,206790,5,5,Urban/Peri-urban,No Sky,South America,Bolivia,2024,Bolivia Floods,Bolivia | 2024 | Bolivia Floods
+aiflood_349,test,False,False,0.0,0.7848246177854098,300467,257678,5,5,Urban/Peri-urban,No Sky,South America,Brazil,2024,Brasiléia Floods,Brazil | 2024 | Brasiléia Floods
+aiflood_350,train,False,False,0.0,0.9454921036849471,384438,374658,5,5,Urban/Peri-urban,No Sky,South America,Peru,2023,Piuta Floods,Peru | 2023 | Piuta Floods
+aiflood_351,train,False,False,0.0,0.7877113079437816,167536,152366,5,5,Rural,No Sky,Africa,Kenya,2024,Maasai Mara national reserve Floods,Kenya | 2024 | Maasai Mara national reserve Floods
+aiflood_352,test,False,False,0.0,0.7844083329540109,123424,111786,5,5,Urban/Peri-urban,No Sky,Africa,Kenya,2024,Dadaab refugee camps Floods,Kenya | 2024 | Dadaab refugee camps Floods
+aiflood_353,train,False,False,0.0,0.7749238593474491,317746,291257,5,5,Urban/Peri-urban,No Sky,Africa,Burundi,2024,Bujumbura Floods,Burundi | 2024 | Bujumbura Floods
+aiflood_354,test,False,False,0.0,0.7873058446505361,139287,144589,5,5,Rural,No Sky,Africa,Kenya,2024,Maasai Mara national reserve Floods,Kenya | 2024 | Maasai Mara national reserve Floods
+aiflood_355,train,False,False,0.0,0.8084944993157297,180284,160657,5,5,Urban/Peri-urban,No Sky,Africa,Kenya,2024,Mandera County Floods,Kenya | 2024 | Mandera County Floods
+aiflood_356,train,False,False,0.0,0.902321505855465,465469,426813,5,5,Urban/Peri-urban,No Sky,Africa,Tanzania,2024,Rufiji Coast Floods,Tanzania | 2024 | Rufiji Coast Floods
+aiflood_357,train,True,True,222.71871310658753,0.8444382165272989,136255,146739,0,0,Rural,No Sky,Africa,Somalia,2023,Baidoa Floods,Somalia | 2023 | Baidoa Floods
+aiflood_358,train,False,False,0.0,0.0,334167,9371,2,0,Urban/Peri-urban,With Sky,Africa,Somalia,2023,Luuq Floods,Somalia | 2023 | Luuq Floods
+aiflood_359,test,False,False,0.0,0.7485466686521319,334563,264295,5,5,Urban/Peri-urban,With Sky,Africa,Somalia,2024,Beledweyne Floods,Somalia | 2024 | Beledweyne Floods
+aiflood_360,test,False,False,0.0,0.741018330282504,206226,206559,5,5,Urban/Peri-urban,No Sky,Africa,Somalia,2023,Beledweyne Floods,Somalia | 2023 | Beledweyne Floods
+aiflood_361,train,False,False,0.0,0.7286959436808582,252770,211333,5,5,Urban/Peri-urban,With Sky,Africa,Somalia,2023,Beledweyne Floods,Somalia | 2023 | Beledweyne Floods
+aiflood_362,train,False,False,0.0,0.8526419247730602,261814,241471,5,5,Urban/Peri-urban,With Sky,Africa,Somalia,2023,Beledweyne Floods,Somalia | 2023 | Beledweyne Floods
+aiflood_363,train,False,False,0.0,0.7749178915712159,290237,292875,5,5,Rural,No Sky,Africa,Kenya,2023,Garissa Floods,Kenya | 2023 | Garissa Floods
+aiflood_364,test,False,False,0.0,0.8841628355661176,386352,376359,5,5,Rural,With Sky,Africa,Ethiopia,2024,Silte Zone Floods,Ethiopia | 2024 | Silte Zone Floods
+aiflood_365,train,False,False,0.0,0.8719300239217023,313661,328791,5,5,Rural,With Sky,Africa,Ethiopia,2024,Silte Zone Floods,Ethiopia | 2024 | Silte Zone Floods
+aiflood_366,train,False,False,0.0,0.9465463407797304,510591,489381,5,5,Rural,With Sky,Africa,Ethiopia,2024,Silte Zone Floods,Ethiopia | 2024 | Silte Zone Floods
+aiflood_367,test,False,False,0.0,0.7760311711046733,250444,293343,1,5,Rural,With Sky,Africa,Somalia,2023,Luuq Floods,Somalia | 2023 | Luuq Floods
+aiflood_368,train,False,False,0.0,0.8974350604307271,360609,336909,5,5,Urban/Peri-urban,With Sky,Africa,Nigeria,2024,Maiduguri Floods,Nigeria | 2024 | Maiduguri Floods
+aiflood_369,train,False,False,0.0,0.8780191364922957,360036,330660,5,5,Urban/Peri-urban,No Sky,Africa,Nigeria,2024,Maiduguri Floods,Nigeria | 2024 | Maiduguri Floods
+aiflood_370,train,False,False,0.0,0.9466405364382193,259337,247247,3,3,Rural,With Sky,Africa,Nigeria,2022,Adamawa Floods,Nigeria | 2022 | Adamawa Floods
+aiflood_371,train,False,False,0.0,0.721581203191003,285196,215686,5,0,Urban/Peri-urban,No Sky,Africa,Nigeria,2024,Maiduguri Floods,Nigeria | 2024 | Maiduguri Floods
+aiflood_372,train,False,False,0.0,0.8696689382501855,356330,316117,5,5,Urban/Peri-urban,No Sky,Africa,Nigeria,2024,Maiduguri Floods,Nigeria | 2024 | Maiduguri Floods
+aiflood_373,train,False,False,0.0,0.8433173886030365,320759,290415,5,5,Urban/Peri-urban,With Sky,Africa,Nigeria,2024,Adonkolo Kogi Floods,Nigeria | 2024 | Adonkolo Kogi Floods
+aiflood_374,train,False,False,0.0,0.8489530363640473,349968,304517,5,0,Urban/Peri-urban,No Sky,Africa,Nigeria,2024,Maiduguri Floods,Nigeria | 2024 | Maiduguri Floods
+aiflood_375,train,False,False,0.0,0.8059829507509788,294508,257162,0,5,Urban/Peri-urban,With Sky,Africa,Nigeria,2024,Maiduguri Floods,Nigeria | 2024 | Maiduguri Floods
+aiflood_376,test,False,False,0.0,0.6898501067879422,299681,220149,5,5,Urban/Peri-urban,No Sky,Africa,Nigeria,2024,Maiduguri Floods,Nigeria | 2024 | Maiduguri Floods
+aiflood_377,train,False,False,0.0,0.854120248972196,363059,314329,5,5,Urban/Peri-urban,With Sky,Africa,Nigeria,2024,Maiduguri Floods,Nigeria | 2024 | Maiduguri Floods
+aiflood_378,train,False,False,0.0,0.7544383017346984,306512,246308,5,5,Urban/Peri-urban,No Sky,Africa,Nigeria,2024,Maiduguri Floods,Nigeria | 2024 | Maiduguri Floods
+aiflood_379,train,False,False,0.0,0.940788611646669,425409,404053,5,5,Urban/Peri-urban,With Sky,Africa,Nigeria,2024,Maiduguri Floods,Nigeria | 2024 | Maiduguri Floods
+aiflood_380,train,False,False,0.0,0.9510222577758871,429349,414513,5,4,Rural,No Sky,Africa,Morocco,2024,Sahara Floods,Morocco | 2024 | Sahara Floods
+aiflood_381,test,False,False,0.0,0.8342179060559083,392362,350665,5,5,Rural,No Sky,Africa,Cameroon,2023,Buea Floods,Cameroon | 2023 | Buea Floods
+aiflood_382,train,False,False,0.0,0.8801073429305335,388323,348006,5,5,Urban/Peri-urban,No Sky,Africa,"Congo, Democratic Republic of the",2024,Kinshasa Floods,"Congo, Democratic Republic of the | 2024 | Kinshasa Floods"
+aiflood_383,train,False,False,0.0,0.9040746941315192,580562,527202,5,5,Urban/Peri-urban,No Sky,Africa,Sudan,2024,Arbaat Dam Floods,Sudan | 2024 | Arbaat Dam Floods
+aiflood_384,train,False,False,0.0,0.9694898934964132,605704,592963,4,3,Rural,No Sky,Africa,Morocco,2024,Sahara Floods,Morocco | 2024 | Sahara Floods
+aiflood_385,train,False,False,0.0,0.9658132989244872,281377,273175,1,1,Rural,No Sky,Africa,Morocco,2024,Sahara Floods,Morocco | 2024 | Sahara Floods
+aiflood_386,train,False,False,0.0,0.9634063700022588,467894,479534,2,2,Rural,No Sky,Africa,Morocco,2024,Sahara Floods,Morocco | 2024 | Sahara Floods
+aiflood_387,train,False,False,0.0,0.9619110514174033,219123,220555,3,0,Rural,With Sky,Africa,Morocco,2024,Sahara Floods,Morocco | 2024 | Sahara Floods
+aiflood_388,train,False,False,0.0,0.9551295121652833,535190,519575,2,1,Rural,With Sky,Africa,Morocco,2024,Sahara Floods,Morocco | 2024 | Sahara Floods
+aiflood_389,train,False,False,0.0,0.8779469754174007,235883,211782,5,5,Rural,With Sky,Africa,Chad,2024,Koukou Angarana Floods,Chad | 2024 | Koukou Angarana Floods
+aiflood_390,train,False,False,0.0,0.8693614119366648,414528,388645,3,4,Rural,With Sky,Africa,Chad,2024,Koukou Angarana Floods,Chad | 2024 | Koukou Angarana Floods
+aiflood_391,test,False,False,0.0,0.6145501231876002,266243,183963,5,5,Rural,No Sky,Africa,Chad,2024,Koukou Angarana Floods,Chad | 2024 | Koukou Angarana Floods
+aiflood_392,train,False,False,0.0,0.7029070673625767,169644,234604,5,5,Rural,With Sky,Africa,Ethiopia,2023,Somali Region Floods,Ethiopia | 2023 | Somali Region Floods
+aiflood_393,train,False,False,0.0,0.8224055439242584,412982,432226,0,3,Rural,With Sky,Africa,South Africa,2023,Cape Agulhas Municipality Floods,South Africa | 2023 | Cape Agulhas Municipality Floods
+aiflood_394,train,False,False,0.0,0.9038701398742349,487931,466085,3,3,Rural,No Sky,Africa,South Africa,2024,Citrusdal Floods,South Africa | 2024 | Citrusdal Floods
+aiflood_395,train,False,False,0.0,0.8497027158693032,343640,305626,5,5,Urban/Peri-urban,With Sky,Africa,Nigeria,2024,Adaha Floods,Nigeria | 2024 | Adaha Floods
+aiflood_396,train,False,False,0.0,0.8233911455956184,522625,436187,5,5,Rural,No Sky,Africa,Somalia,2023,Doolow Floods,Somalia | 2023 | Doolow Floods
+aiflood_397,test,False,False,0.0,0.8449399790918157,329860,284291,5,5,Urban/Peri-urban,No Sky,Africa,"Congo, Democratic Republic of the",2024,Kinshasa Floods,"Congo, Democratic Republic of the | 2024 | Kinshasa Floods"
+aiflood_398,train,False,False,0.0,0.9292617268836163,411545,404743,5,5,Urban/Peri-urban,With Sky,Africa,Chad,2024,Ngueli Floods,Chad | 2024 | Ngueli Floods
+aiflood_399,train,False,False,0.0,0.8200885440961055,118302,104111,3,3,Urban/Peri-urban,With Sky,Africa,Angola,2023,Luanda Floods,Angola | 2023 | Luanda Floods
+aiflood_400,train,True,True,238.65521722473204,0.53290482798919,311458,213217,0,0,Rural,With Sky,Africa,Botswana,2024,Macatoo Camp Floods,Botswana | 2024 | Macatoo Camp Floods
+aiflood_401,train,False,False,0.0,0.8964176768964335,554077,524539,5,5,Rural,No Sky,Oceania,Australia,2023,Burketown Floods,Australia | 2023 | Burketown Floods
+aiflood_402,train,False,False,0.0,0.86956747046224,227618,205314,5,4,Urban/Peri-urban,With Sky,Oceania,Australia,2023,Lake Placid Floods,Australia | 2023 | Lake Placid Floods
+aiflood_403,train,False,False,0.0,0.9069920959930833,333954,318920,5,5,Urban/Peri-urban,No Sky,Oceania,Australia,2023,Cairns Floods,Australia | 2023 | Cairns Floods
+aiflood_404,test,False,False,0.0,0.6419746644851837,257311,183262,5,5,Rural,No Sky,Oceania,Australia,2023,Burketown Floods,Australia | 2023 | Burketown Floods
+aiflood_405,train,False,False,0.0,0.8905760130639347,443218,394984,5,4,Rural,No Sky,Oceania,Australia,2023,Mount Crosby Road Floods,Australia | 2023 | Mount Crosby Road Floods
+aiflood_406,test,True,True,230.045119067654,0.1321676317500624,324433,42952,0,0,Rural,No Sky,Oceania,Australia,2023,Burketown Floods,Australia | 2023 | Burketown Floods
+aiflood_407,test,False,False,0.0,0.7502652434899635,271251,220353,5,5,Urban/Peri-urban,No Sky,Oceania,Australia,2023,Brisbane Floods,Australia | 2023 | Brisbane Floods
+aiflood_408,train,False,False,0.0,0.9020972076413912,488878,449651,5,5,Rural,With Sky,Oceania,Australia,2023,Thompson's Creek Floods,Australia | 2023 | Thompson's Creek Floods
+aiflood_409,train,False,False,0.0,0.8338963157256687,353521,312088,5,5,Urban/Peri-urban,No Sky,Oceania,Australia,2023,Cairns Floods,Australia | 2023 | Cairns Floods
+aiflood_410,test,False,False,0.0,0.698600254499182,297272,328776,5,5,Rural,With Sky,Oceania,Australia,2023,Tirranna Roadhouse Floods,Australia | 2023 | Tirranna Roadhouse Floods
+aiflood_411,train,False,False,0.0,0.9099010805819827,629254,582880,5,5,Rural,No Sky,Oceania,Australia,2023,Gallipoli Station Floods,Australia | 2023 | Gallipoli Station Floods
+aiflood_412,train,False,False,0.0,0.8046010634533454,202820,179667,5,5,Rural,With Sky,Oceania,Australia,2023,Flinders Highway Floods,Australia | 2023 | Flinders Highway Floods
+aiflood_413,train,False,False,0.0,0.9145337942933608,460075,429852,5,5,Rural,No Sky,Oceania,Australia,2024,Bendigo Floods,Australia | 2024 | Bendigo Floods
+aiflood_414,train,False,False,0.0,0.8800560348320021,465474,416261,5,5,Rural,With Sky,Oceania,Australia,2023,Smithfield Floods,Australia | 2023 | Smithfield Floods
+aiflood_415,train,False,False,0.0,0.9185357728009184,655709,607760,5,5,Urban/Peri-urban,No Sky,Oceania,Australia,2023,Beaconsfield Floods,Australia | 2023 | Beaconsfield Floods
+aiflood_416,train,False,False,0.0,0.9192199239786478,504096,469887,5,5,Urban/Peri-urban,With Sky,Oceania,Australia,2023,Beaconsfield Floods,Australia | 2023 | Beaconsfield Floods
+aiflood_417,test,False,False,0.0,0.7330087848463904,344773,347259,5,5,Urban/Peri-urban,With Sky,Oceania,Australia,2024,Port Fairy Floods,Australia | 2024 | Port Fairy Floods
+aiflood_418,train,False,False,0.0,0.7503496531203322,239366,202410,4,4,Urban/Peri-urban,With Sky,Oceania,Australia,2024,Rochester Floods,Australia | 2024 | Rochester Floods
+aiflood_419,train,False,False,0.0,0.7502154591647224,370495,350438,5,5,Urban/Peri-urban,No Sky,Oceania,Australia,2024,Rochester Floods,Australia | 2024 | Rochester Floods
+aiflood_420,train,False,False,0.0,0.8419279966989891,189128,167985,3,2,Urban/Peri-urban,No Sky,Oceania,Australia,2024,Rochester Floods,Australia | 2024 | Rochester Floods
+aiflood_421,train,False,False,0.0,0.5878496010316757,162138,231871,5,5,Urban/Peri-urban,With Sky,Oceania,Australia,2024,Bendigo Floods,Australia | 2024 | Bendigo Floods
+aiflood_422,test,True,False,217.00741001404822,0.0,293915,0,0,0,Urban/Peri-urban,No Sky,Oceania,Australia,2023,Beringarra Floods,Australia | 2023 | Beringarra Floods
+aiflood_423,train,False,False,0.0,0.881528062682853,198894,192763,5,5,Urban/Peri-urban,With Sky,Oceania,Australia,2023,East Gippsland Floods,Australia | 2023 | East Gippsland Floods
+aiflood_424,test,False,False,0.0,0.7699481145990594,280508,229476,5,5,Rural,No Sky,Oceania,Australia,2023,Fitzroy Crossing Floods,Australia | 2023 | Fitzroy Crossing Floods
+aiflood_425,test,False,False,0.0,0.7402654516988733,334232,259336,5,5,Rural,With Sky,Oceania,Australia,2024,Lansdowne Floods,Australia | 2024 | Lansdowne Floods
+aiflood_426,train,False,False,0.0,0.8838387281301034,331135,304459,5,5,Urban/Peri-urban,No Sky,Oceania,Australia,2023,Murray Bridge Floods,Australia | 2023 | Murray Bridge Floods
+aiflood_427,train,False,False,0.0,0.9522655133672924,361266,354661,5,5,Urban/Peri-urban,With Sky,Oceania,Australia,2023,Wellington Floods,Australia | 2023 | Wellington Floods
+aiflood_428,train,False,False,0.0,0.915112490601685,256613,240081,4,4,Urban/Peri-urban,With Sky,Oceania,Australia,2023,Mypolonga Floods,Australia | 2023 | Mypolonga Floods
+aiflood_429,train,False,False,0.0,0.9049384139745089,177408,169487,5,5,Rural,With Sky,Oceania,Australia,2023,Toora Floods,Australia | 2023 | Toora Floods
+aiflood_430,train,False,False,0.0,0.9476561807335228,459279,463353,5,5,Rural,With Sky,Oceania,Australia,2024,Prenti Downs Station Floods,Australia | 2024 | Prenti Downs Station Floods
+aiflood_431,train,False,False,0.0,0.7710408358434225,275160,269304,5,5,Rural,No Sky,Oceania,Australia,2024,Rawlinna Station Homestead Floods,Australia | 2024 | Rawlinna Station Homestead Floods
+aiflood_432,train,False,False,0.0,0.7904441859463186,159548,172916,5,5,Urban/Peri-urban,With Sky,Oceania,Australia,2023,Fitzroy Crossing Floods,Australia | 2023 | Fitzroy Crossing Floods
+aiflood_433,test,False,False,0.0,0.7177955439316036,263158,257030,5,5,Rural,With Sky,Oceania,Australia,2023,Kimberley Floods,Australia | 2023 | Kimberley Floods
+aiflood_434,test,False,False,0.0,0.8795392090955194,336722,300735,5,5,Urban/Peri-urban,With Sky,Oceania,Australia,2023,Kalumburu Floods,Australia | 2023 | Kalumburu Floods
+aiflood_435,test,False,False,0.0,0.7115110418067457,341503,376315,5,5,Rural,With Sky,Oceania,Australia,2023,Fitzroy River Floods,Australia | 2023 | Fitzroy River Floods
+aiflood_436,train,False,False,0.0,0.8790664415190571,580286,510249,1,1,Rural,With Sky,Oceania,Australia,2023,Kalyeeda Station Floods,Australia | 2023 | Kalyeeda Station Floods
+aiflood_437,train,False,False,0.0,0.8628158001672124,204291,194536,5,5,Urban/Peri-urban,No Sky,Oceania,Australia,2023,Beachmere Floods,Australia | 2023 | Beachmere Floods
+aiflood_438,train,False,False,0.0,0.9412844315010315,390442,377468,0,5,Rural,With Sky,Oceania,Australia,2024,Cloncurry-Julia Creek Floods,Australia | 2024 | Cloncurry-Julia Creek Floods
+aiflood_439,test,True,True,218.3667137287557,0.6386621016592047,249640,266786,0,0,Urban/Peri-urban,With Sky,Oceania,Australia,2024,Jandowae Floods,Australia | 2024 | Jandowae Floods
+aiflood_440,train,False,False,0.0,0.5205350710709832,193641,222163,3,2,Urban/Peri-urban,With Sky,Oceania,Australia,2024,Sydney Floods,Australia | 2024 | Sydney Floods
+aiflood_441,train,False,False,0.0,0.8547931144041907,242040,213308,5,4,Rural,With Sky,Oceania,New Zealand,2023,Te Karaka Floods,New Zealand | 2023 | Te Karaka Floods
+aiflood_442,train,False,False,0.0,0.801227621483376,174272,213082,1,2,Rural,No Sky,Oceania,New Zealand,2023,Te Karaka Floods,New Zealand | 2023 | Te Karaka Floods
+aiflood_443,train,False,False,0.0,0.8545218411849863,490440,443436,5,5,Rural,With Sky,Oceania,New Zealand,2024,Pakowhai Floods,New Zealand | 2024 | Pakowhai Floods
+aiflood_444,train,False,False,0.0,0.9271169991806822,325138,312281,5,5,Rural,No Sky,Oceania,New Zealand,2023,Napier Floods,New Zealand | 2023 | Napier Floods
+aiflood_445,train,False,False,0.0,0.901674092659082,481464,441717,4,3,Urban/Peri-urban,No Sky,Oceania,New Zealand,2023,Awatoto Floods,New Zealand | 2023 | Awatoto Floods
+aiflood_446,train,False,False,0.0,0.7702897664751192,244500,189876,3,2,Urban/Peri-urban,No Sky,Oceania,New Zealand,2023,Hawke’s Bay Floods,New Zealand | 2023 | Hawke’s Bay Floods
+aiflood_447,train,False,False,0.0,0.8600605233843056,319962,304531,5,5,Urban/Peri-urban,No Sky,Oceania,New Zealand,2023,Awatoto Floods,New Zealand | 2023 | Awatoto Floods
+aiflood_448,train,False,False,0.0,0.8926264138740677,426388,381296,2,2,Rural,No Sky,Oceania,Australia,2023,Bowen River Floods,Australia | 2023 | Bowen River Floods
+aiflood_449,train,False,False,0.0,0.9569954295852938,443653,427709,3,3,Rural,No Sky,Oceania,Australia,2024,Rawlinna Station Homestead Floods,Australia | 2024 | Rawlinna Station Homestead Floods
+aiflood_450,train,False,False,0.0,0.8788236291803017,389216,364057,5,4,Rural,No Sky,Oceania,Australia,2024,Nagambie Lakes Caravan Park Floods,Australia | 2024 | Nagambie Lakes Caravan Park Floods
+aiflood_451,train,False,False,0.0,0.8498604647843092,545955,490766,5,5,Rural,No Sky,Oceania,Australia,2024,Nagambie Lakes Caravan Park Floods,Australia | 2024 | Nagambie Lakes Caravan Park Floods
+aiflood_452,train,False,False,0.0,0.8691915143958959,369633,323009,5,5,Rural,With Sky,Oceania,Australia,2023,Cairns Floods,Australia | 2023 | Cairns Floods
+aiflood_453,train,False,False,0.0,0.9009256031610331,513213,462918,5,5,Rural,No Sky,Oceania,Australia,2023,Cairns Floods,Australia | 2023 | Cairns Floods
+aiflood_454,train,False,False,0.0,0.7933274062442268,159822,150811,4,1,Rural,No Sky,Oceania,Australia,2023,Mt Molloy Road Floods,Australia | 2023 | Mt Molloy Road Floods
+aiflood_455,train,False,False,0.0,0.9486441122475741,566339,548188,5,5,Urban/Peri-urban,No Sky,Oceania,Australia,2023,Cairns Floods,Australia | 2023 | Cairns Floods
+aiflood_456,train,False,False,0.0,0.9348731972848995,484252,482935,5,5,Urban/Peri-urban,With Sky,Oceania,Australia,2023,Cairns Floods,Australia | 2023 | Cairns Floods
+aiflood_457,train,False,False,0.0,0.921437902732379,357271,339892,5,5,Urban/Peri-urban,With Sky,Oceania,Australia,2023,Cairns Floods,Australia | 2023 | Cairns Floods
+aiflood_458,train,False,False,0.0,0.9282391599336604,449250,420409,5,5,Urban/Peri-urban,No Sky,Oceania,Australia,2023,Cairns Floods,Australia | 2023 | Cairns Floods
+aiflood_459,train,False,False,0.0,0.8519747202217229,375921,329711,5,5,Rural,No Sky,Oceania,New Zealand,2023,Napier Floods,New Zealand | 2023 | Napier Floods
+aiflood_460,train,False,False,0.0,0.863506800513035,509122,555874,5,4,Rural,With Sky,Oceania,Australia,2023,Burketown Floods,Australia | 2023 | Burketown Floods
+aiflood_461,test,False,False,0.0,0.8114839975638463,494289,430729,5,5,Urban/Peri-urban,With Sky,North America,Mexico,2024,Acapulco Floods,Mexico | 2024 | Acapulco Floods
+aiflood_462,test,False,False,0.0,0.7536552817291274,337993,263865,5,5,Urban/Peri-urban,No Sky,North America,Honduras,2024,Potrerillos Floods,Honduras | 2024 | Potrerillos Floods
+aiflood_463,train,False,False,0.0,0.7533120968450838,200035,218826,5,5,Urban/Peri-urban,No Sky,North America,Canada,2024,Toronto Floods,Canada | 2024 | Toronto Floods
+aiflood_464,train,False,False,0.0,0.8760509210582887,250866,229116,5,5,Urban/Peri-urban,No Sky,North America,Canada,2024,Toronto Floods,Canada | 2024 | Toronto Floods
+aiflood_465,test,False,False,0.0,0.8317839253120075,487406,438885,5,5,Urban/Peri-urban,No Sky,Asia,Russia,2024,Orenburg Floods,Russia | 2024 | Orenburg Floods
+aiflood_466,train,False,False,0.0,0.880308983866858,294303,266533,5,5,Urban/Peri-urban,With Sky,Asia,Kazakhstan,2024,Petropavl Floods,Kazakhstan | 2024 | Petropavl Floods
+aiflood_467,train,False,False,0.0,0.8685130915046113,594423,532836,5,5,Urban/Peri-urban,No Sky,Asia,Russia,2024,Orsk Floods,Russia | 2024 | Orsk Floods
+aiflood_468,test,False,False,0.0,0.8043105092504291,363569,308091,5,5,Urban/Peri-urban,With Sky,Africa,Nigeria,2024,Adaha Floods,Nigeria | 2024 | Adaha Floods
+aiflood_469,train,False,False,0.0,0.7637036008929895,410969,338762,5,5,Urban/Peri-urban,With Sky,Asia,Kazakhstan,2024,Petropavl Floods,Kazakhstan | 2024 | Petropavl Floods
+aiflood_470,train,False,False,0.0,0.8905632063103377,365411,332532,5,5,Urban/Peri-urban,With Sky,Asia,Thailand,2024,Chiang Rai Floods,Thailand | 2024 | Chiang Rai Floods

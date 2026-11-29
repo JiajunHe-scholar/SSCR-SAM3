@@ -1,0 +1,112 @@
+{
+  "syntax": [
+    "collect_comparison.py",
+    "download_deeplab_checkpoint.py",
+    "download_unet_checkpoint.py",
+    "prepare_public_data.py",
+    "run_deeplab_official.py",
+    "run_pretrained_baselines.py",
+    "run_unet_published.py",
+    "unet_safe_checkpoint.py"
+  ],
+  "cli_help": [
+    {
+      "script": "collect_comparison.py",
+      "exit_code": 0
+    },
+    {
+      "script": "download_deeplab_checkpoint.py",
+      "exit_code": 0
+    },
+    {
+      "script": "download_unet_checkpoint.py",
+      "exit_code": 0
+    },
+    {
+      "script": "prepare_public_data.py",
+      "exit_code": 0
+    },
+    {
+      "script": "run_deeplab_official.py",
+      "exit_code": 0
+    },
+    {
+      "script": "run_pretrained_baselines.py",
+      "exit_code": 0
+    },
+    {
+      "script": "run_unet_published.py",
+      "exit_code": 0
+    }
+  ],
+  "third_party_unchanged": true,
+  "third_party_manifest_hashes_match": true,
+  "offline_case_validation": [
+    {
+      "sample_id": "deepflood_0484",
+      "original_image_sha256": "99c765498c14cd0d173340ae650095f0caba01befe097e79858eb6cc797e65da",
+      "canonical_GT_matches_archived_record": true,
+      "source_GT_bytes_verified": true,
+      "original_grid_preserved": true
+    },
+    {
+      "sample_id": "deepflood_0615",
+      "original_image_sha256": "c576ad7179c90eadead562fae90b0caa212f41e1c888baff4d442c7cee7be2a4",
+      "canonical_GT_matches_archived_record": true,
+      "source_GT_bytes_verified": true,
+      "original_grid_preserved": true
+    }
+  ],
+  "model_inference_executed": false,
+  "weights_downloaded": false,
+  "dependencies_installed": false,
+  "full_1040_image_rerun": false,
+  "upstream_source_files_verified": 11,
+  "validate_only_runs": [
+    {
+      "script": "run_deeplab_official.py",
+      "result": {
+        "images_validated": 2,
+        "labels_validated": 2,
+        "datasets": {
+          "Deepflood": 2
+        },
+        "model_executed": false,
+        "tensorflow_imported": false,
+        "gt_resampling": false,
+        "mappings": {
+          "water_related": [
+            22,
+            27,
+            61,
+            110,
+            114,
+            129
+          ],
+          "literal_water": [
+            22
+          ]
+        }
+      }
+    },
+    {
+      "script": "run_unet_published.py",
+      "result": {
+        "images_validated": 2,
+        "datasets": {
+          "Deepflood": 2
+        },
+        "model_executed": false,
+        "torch_imported": false,
+        "images_below_author_patch_size": [],
+        "small_images_policy": "error"
+      }
+    }
+  ],
+  "machine_path_defaults_removed": true,
+  "data_root_is_required": true,
+  "selected_source_pin_checks": {
+    "unet_checkpoint_matches_supplement": true,
+    "deeplab_checkpoint_matches_supplement": true
+  }
+}

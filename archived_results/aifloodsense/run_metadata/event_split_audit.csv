@@ -1,0 +1,231 @@
+﻿event_key,train_count,test_count,cross_split,image_ids
+Afghanistan | 2023 | Kabul River Floods,1,0,False,015
+Angola | 2023 | Luanda Floods,1,0,False,399
+Australia | 2023 | Beachmere Floods,1,0,False,437
+Australia | 2023 | Beaconsfield Floods,2,0,False,415;416
+Australia | 2023 | Beringarra Floods,0,1,False,422
+Australia | 2023 | Bowen River Floods,1,0,False,448
+Australia | 2023 | Brisbane Floods,0,1,False,407
+Australia | 2023 | Burketown Floods,2,2,True,401;404;406;460
+Australia | 2023 | Cairns Floods,8,0,False,403;409;452;453;455;456;457;458
+Australia | 2023 | East Gippsland Floods,1,0,False,423
+Australia | 2023 | Fitzroy Crossing Floods,1,1,True,424;432
+Australia | 2023 | Fitzroy River Floods,0,1,False,435
+Australia | 2023 | Flinders Highway Floods,1,0,False,412
+Australia | 2023 | Gallipoli Station Floods,1,0,False,411
+Australia | 2023 | Kalumburu Floods,0,1,False,434
+Australia | 2023 | Kalyeeda Station Floods,1,0,False,436
+Australia | 2023 | Kimberley Floods,0,1,False,433
+Australia | 2023 | Lake Placid Floods,1,0,False,402
+Australia | 2023 | Mount Crosby Road Floods,1,0,False,405
+Australia | 2023 | Mt Molloy Road Floods,1,0,False,454
+Australia | 2023 | Murray Bridge Floods,1,0,False,426
+Australia | 2023 | Mypolonga Floods,1,0,False,428
+Australia | 2023 | Smithfield Floods,1,0,False,414
+Australia | 2023 | Thompson's Creek Floods,1,0,False,408
+Australia | 2023 | Tirranna Roadhouse Floods,0,1,False,410
+Australia | 2023 | Toora Floods,1,0,False,429
+Australia | 2023 | Wellington Floods,1,0,False,427
+Australia | 2024 | Bendigo Floods,2,0,False,413;421
+Australia | 2024 | Cloncurry-Julia Creek Floods,1,0,False,438
+Australia | 2024 | Jandowae Floods,0,1,False,439
+Australia | 2024 | Lansdowne Floods,0,1,False,425
+Australia | 2024 | Nagambie Lakes Caravan Park Floods,2,0,False,450;451
+Australia | 2024 | Port Fairy Floods,0,1,False,417
+Australia | 2024 | Prenti Downs Station Floods,1,0,False,430
+Australia | 2024 | Rawlinna Station Homestead Floods,2,0,False,431;449
+Australia | 2024 | Rochester Floods,3,0,False,418;419;420
+Australia | 2024 | Sydney Floods,1,0,False,440
+Austria | 2024 | Central Europe Floods,1,0,False,160
+Austria | 2024 | Danube River Floods,1,0,False,158
+Austria | 2024 | Severe Rainstorm Floods,1,0,False,162
+Austria | 2024 | Uttendorf Floods,1,0,False,166
+Bangladesh | 2023 | Floods in Char Shildaha,0,1,False,036
+Bangladesh | 2023 | Heavy Rains Floods,1,0,False,075
+Bangladesh | 2024 | Cox's Bazar Floods,1,0,False,035
+Bangladesh | 2024 | Heavy Rains Floods,1,0,False,022
+Bangladesh | 2024 | Monsoon Floods,1,0,False,023
+Bolivia | 2024 | Bolivia Floods,2,0,False,341;348
+Bosnia and Herzegovina | 2024 | Severe Rainstorm Floods,1,0,False,161
+Botswana | 2024 | Macatoo Camp Floods,1,0,False,400
+Brazil | 2023 | Acre State Floods,0,1,False,328
+Brazil | 2023 | Rio Grande do Sul Floods,3,1,True,316;317;331;332
+Brazil | 2023 | Taió Santa Catarina Floods,1,0,False,324
+Brazil | 2024 | Brasiléia Floods,1,1,True,342;349
+Brazil | 2024 | Rio Branco Floods,0,1,False,344
+Brazil | 2024 | Rio Grande do Sul Floods,22,6,True,301;302;303;304;305;306;307;308;309;310;311;312;313;314;315;318;319;320;321;322;323;329;330;334;337;338;339;340
+Burundi | 2024 | Bujumbura Floods,1,0,False,353
+Cambodia | 2024 | Mekong River Floods,1,0,False,093
+Cameroon | 2023 | Buea Floods,0,1,False,381
+Canada | 2023 | Nova Scotia Floods,4,1,True,262;263;264;265;266
+Canada | 2023 | Ottawa River Floods,1,0,False,267
+Canada | 2024 | Toronto Floods,2,0,False,463;464
+Chad | 2024 | Koukou Angarana Floods,2,1,True,389;390;391
+Chad | 2024 | Ngueli Floods,1,0,False,398
+Chile | 2023 | Chile Floods,1,0,False,326
+Chile | 2023 | Hualqui Floods,2,0,False,345;346
+Chile | 2023 | Ramadillas Floods,1,0,False,347
+China | 2022 | Heavy Rains Floods,1,0,False,026
+China | 2022 | Southern China Floods,1,0,False,068
+China | 2023 | Heavy Rains Floods,3,0,False,018;019;027
+China | 2023 | Jian Jiangxi China Floods,1,0,False,074
+China | 2023 | Typhoon Doksuri Floods,3,0,False,010;011;021
+China | 2024 | Fujian Heavy Rains Floods,1,0,False,067
+China | 2024 | Sichuan Floods,1,0,False,073
+China | 2024 | Tropical Storm Trami,1,0,False,087
+China | 2024 | Typhoon Gaemi Floods,1,1,True,038;039
+China | 2024 | Yangtze River Floods,1,0,False,020
+"Congo, Democratic Republic of the | 2024 | Kinshasa Floods",1,1,True,382;397
+Czech Republic | 2024 | Bohumin Floods,1,0,False,175
+Czech Republic | 2024 | Central Europe Floods,0,1,False,159
+Czech Republic | 2024 | Ostrava Floods,0,1,False,180
+Czech Republic | 2024 | Ostrava-Koblov Floods,0,1,False,174
+Denmark | 2023 | Southern Denmark Floods,0,1,False,200
+Ecuador | 2023 | Esmeraldas Province Floods,1,0,False,336
+Ethiopia | 2023 | Somali Region Floods,1,0,False,392
+Ethiopia | 2024 | Silte Zone Floods,2,1,True,364;365;366
+France | 2023 | France Floods,2,0,False,192;193
+France | 2024 | Centre-Val de Loire Floods,0,1,False,188
+Germany | 2022 | Essen Floods,1,0,False,169
+Germany | 2023 | Rhine River Floods,2,0,False,120;121
+Germany | 2024 | Passau Floods,1,0,False,167
+Germany | 2024 | Saarbrücken Floods,2,0,False,170;191
+Greece | 2023 | Daniel Flash Floods,9,6,True,122;124;125;126;127;128;129;130;131;132;133;134;135;136;137
+Greece | 2024 | Storm Elias Floods,1,0,False,123
+Honduras | 2024 | Potrerillos Floods,0,1,False,462
+Hungary | 2024 | Central Europe Floods,1,0,False,157
+Hungary | 2024 | Danube River Floods,1,2,True,117;118;119
+Hungary | 2024 | Esztergom Floods,1,0,False,172
+Hungary | 2024 | Venek Floods,2,0,False,176;177
+India | 2023 | Brahmaputra Floods,1,0,False,025
+India | 2023 | Himachal Pradesh Floods,1,0,False,007
+India | 2023 | Tamil Nadu Heavy Rains,2,0,False,053;054
+India | 2024 | Assam Floods,1,0,False,024
+India | 2024 | Floodwater of the Ghataprabha River,1,1,True,062;063
+India | 2024 | India Floods,1,0,False,061
+India | 2024 | Kerala Floods,3,0,False,055;056;057
+India | 2024 | Krishna River Floods,1,0,False,064
+India | 2024 | Vijayawada Floods,1,1,True,065;066
+Indonesia | 2023 | Jakarta Floods,0,1,False,029
+Indonesia | 2024 | Jakarta Floods,1,0,False,028
+Indonesia | 2024 | Sumatra Floods,0,1,False,050
+Ireland | 2023 | River Shannon Floods,1,0,False,156
+Italy | 2023 | Storm Minerva Floods,7,1,True,103;104;105;106;107;108;109;110
+Italy | 2023 | Tuscany storm and floods,3,0,False,139;140;141
+Italy | 2024 | Boris System Floods,2,0,False,101;102
+Italy | 2024 | Secchia River Floods,1,0,False,165
+Japan | 2023 | Typhoon Lan Floods,1,0,False,040
+Japan | 2024 | Heavy Rains Floods,1,0,False,041
+Japan | 2024 | Typhoon Shanshan,1,0,False,042
+Kazakhstan | 2024 | Petropavl Floods,2,0,False,466;469
+Kenya | 2023 | Garissa Floods,1,0,False,363
+Kenya | 2024 | Dadaab refugee camps Floods,0,1,False,352
+Kenya | 2024 | Maasai Mara national reserve Floods,1,1,True,351;354
+Kenya | 2024 | Mandera County Floods,1,0,False,355
+"Korea, North | 2024 | North Korea Floods",1,0,False,084
+"Korea, South | 2023 | Typhoon Khanun Floods",1,1,True,031;032
+Malaysia | 2024 | Malaysia Floods,3,1,True,051;052;069;070
+Mexico | 2024 | Acapulco Floods,0,1,False,461
+Morocco | 2024 | Sahara Floods,6,0,False,380;384;385;386;387;388
+Myanmar | 2023 | Cyclone Mocha Floods,1,0,False,004
+Myanmar | 2023 | Myanmar floods,1,0,False,059
+Myanmar | 2024 | Myanmar floods,1,0,False,060
+Nepal | 2023 | Nepal Monsoon Floods,1,0,False,016
+Nepal | 2024 | Nepal Floods,1,1,True,099;100
+Nepal | 2024 | Nepal Heavy Rain Floods,1,0,False,017
+Netherlands | 2024 | Dutch Floods,1,0,False,168
+New Zealand | 2023 | Awatoto Floods,2,0,False,445;447
+New Zealand | 2023 | Hawke’s Bay Floods,1,0,False,446
+New Zealand | 2023 | Napier Floods,2,0,False,444;459
+New Zealand | 2023 | Te Karaka Floods,2,0,False,441;442
+New Zealand | 2024 | Pakowhai Floods,1,0,False,443
+Nigeria | 2022 | Adamawa Floods,1,0,False,370
+Nigeria | 2024 | Adaha Floods,1,1,True,395;468
+Nigeria | 2024 | Adonkolo Kogi Floods,1,0,False,373
+Nigeria | 2024 | Maiduguri Floods,9,1,True,368;369;371;372;374;375;376;377;378;379
+Norway | 2023 | Norway Floods,1,0,False,145
+Pakistan | 2022 | Heavy Rains Floods,0,1,False,037
+Pakistan | 2023 | Pakistan Monsoon Floods,2,0,False,005;006
+Paraguay | 2023 | Paraguay Floods,1,0,False,325
+Peru | 2023 | Peru Floods,1,0,False,327
+Peru | 2023 | Piuta Floods,1,0,False,350
+Philippines | 2023 | Typhoon Saola Floods,2,0,False,008;009
+Philippines | 2024 | Mindanao Floods,2,0,False,033;034
+Philippines | 2024 | Tropical Storm Kristine,7,2,True,076;077;078;079;080;081;082;083;085
+Philippines | 2024 | Tropical Storm Trami,1,0,False,090
+Poland | 2024 | Nysa Floods,2,0,False,178;179
+Poland | 2024 | Poland Floods,3,1,True,142;143;144;187
+Poland | 2024 | Wroclaw Floods,1,0,False,173
+Puerto Rico | 2024 | Hurricane Ernesto Floods,1,0,False,333
+Russia | 2024 | Orenburg Floods,0,1,False,465
+Russia | 2024 | Orsk Floods,1,0,False,467
+Slovakia | 2024 | Bratislava Floods,1,0,False,171
+Slovenia | 2023 | Slovenia Floods,4,2,True,111;112;113;114;115;116
+Somalia | 2023 | Baidoa Floods,1,0,False,357
+Somalia | 2023 | Beledweyne Floods,2,1,True,360;361;362
+Somalia | 2023 | Doolow Floods,1,0,False,396
+Somalia | 2023 | Luuq Floods,1,1,True,358;367
+Somalia | 2024 | Beledweyne Floods,0,1,False,359
+South Africa | 2023 | Cape Agulhas Municipality Floods,1,0,False,393
+South Africa | 2024 | Citrusdal Floods,1,0,False,394
+Spain | 2024 | Spain Floods,5,1,True,181;182;183;184;185;186
+Spain | 2024 | Valencia Floods,1,1,True,138;198
+Sudan | 2024 | Arbaat Dam Floods,1,0,False,383
+Switzerland | 2024 | Severe Rainstorm Floods,2,0,False,163;164
+Tanzania | 2024 | Rufiji Coast Floods,1,0,False,356
+Thailand | 2023 | Central Thailand Floods,1,0,False,047
+Thailand | 2023 | Southern Thailand Floods,2,0,False,045;046
+Thailand | 2024 | Chao Phraya River Floods,1,0,False,097
+Thailand | 2024 | Chiang Rai Floods,1,0,False,470
+Thailand | 2024 | Mekong River Floods,1,0,False,030
+Thailand | 2024 | Tropical Rainstorms Floods,1,1,True,048;049
+United Kingdom | 2023 | East Anglia Floods,1,0,False,147
+"United Kingdom | 2023 | Londonderry, Weston",1,0,False,189
+United Kingdom | 2023 | Northern Ireland Floods,1,0,False,155
+United Kingdom | 2023 | Scotland Floods,1,0,False,154
+United Kingdom | 2023 | South West England Floods,4,0,False,150;151;152;153
+United Kingdom | 2024 | Buckhurst Floods,0,1,False,195
+United Kingdom | 2024 | Storm Henk Floods,3,0,False,146;148;149
+United Kingdom | 2024 | West Midlands Floods,3,0,False,194;196;197
+United Kingdom | 2024 | Worcester city Floods,1,0,False,190
+United Kingdom | 2024 | Worcestershire's New Road Floods,1,0,False,199
+United States | 2023 | Amarillo Floods,5,0,False,242;243;244;245;246
+United States | 2023 | California Atmospheric Rivers Floods,25,9,True,201;202;203;204;205;206;207;208;209;211;212;213;214;215;216;217;218;219;220;221;222;223;224;225;226;227;228;230;231;232;233;234;235;236
+United States | 2023 | Canadian River Floods,1,0,False,247
+United States | 2023 | New York Floods,1,0,False,260
+United States | 2023 | Pennsylvania Floods,1,0,False,257
+United States | 2023 | Potter County Floods,1,0,False,237
+United States | 2023 | Tulare Lake Floods,4,0,False,238;239;240;241
+United States | 2023 | Vermont Floods,6,2,True,249;250;251;252;253;254;255;256
+United States | 2023 | Washington Floods,1,0,False,268
+United States | 2024 | Alton Iowa Floods,5,0,False,285;286;287;288;289
+United States | 2024 | California Atmospheric Rivers Floods,2,0,False,210;229
+United States | 2024 | Cherokee Iowa Floods,0,1,False,290
+United States | 2024 | Colorado Floods,1,0,False,298
+United States | 2024 | Hawarden Iowa Floods,1,0,False,281
+United States | 2024 | Hwy 75 Iowa Floods,3,0,False,282;283;284
+United States | 2024 | Iola Kansas Floods,0,1,False,296
+United States | 2024 | Iowa Floods,0,1,False,261
+United States | 2024 | Le Mars Iowa Floods,2,0,False,279;280
+United States | 2024 | Mississippi River Floods,0,1,False,269
+United States | 2024 | Missouri Floods,0,1,False,300
+United States | 2024 | Monona County Floods,2,0,False,277;278
+United States | 2024 | Ohio River Floods,0,1,False,272
+United States | 2024 | Rock Valley Iowa Floods,1,0,False,297
+United States | 2024 | Sioux Rapids Floods,2,0,False,275;276
+United States | 2024 | South Dakota Floods,1,0,False,295
+United States | 2024 | Southwestern Butler County Floods,2,0,False,258;259
+United States | 2024 | Spencer Iowa Floods,4,0,False,291;292;293;294
+United States | 2024 | Texas Floods,1,0,False,248
+United States | 2024 | Washington County Floods,1,0,False,299
+United States | 2024 | Western Alaska Floods,3,1,True,270;271;273;274
+Uruguay | 2024 | Florida Department Floods,1,0,False,335
+Uruguay | 2024 | Paysandú Floods,1,0,False,343
+Vietnam | 2023 | Central Vietnam Floods,0,1,False,014
+Vietnam | 2023 | Typhoon Yagi Floods,1,0,False,003
+Vietnam | 2024 | Hanoi Floods,1,0,False,058
+Vietnam | 2024 | Heavy Rains Floods,2,0,False,043;044
+Vietnam | 2024 | Hoang Long River Floods,2,0,False,012;013
+Vietnam | 2024 | Tropical Storm Trami,4,4,True,086;088;089;091;092;094;096;098
+Vietnam | 2024 | Typhoon Yagi Floods,2,1,True,001;002;095
+Vietnam | 2024 | Vietnam Floods,2,0,False,071;072

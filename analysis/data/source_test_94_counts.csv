@@ -1,0 +1,471 @@
+﻿sample_id,split,method,tp,fp,fn,tn,gt_pixels,predicted_pixels,total_pixels,iou,event_key
+aiflood_014,test,Meta_water_c050_default,74288,2063,111585,598496,185873,76351,786432,0.3952835007662182,Vietnam | 2023 | Central Vietnam Floods
+aiflood_014,test,water_T_c030,146501,5543,39372,595016,185873,152044,786432,0.7653539933965813,Vietnam | 2023 | Central Vietnam Floods
+aiflood_014,test,flood_water_T_c030,154016,8054,31857,592505,185873,162070,786432,0.7941957540724087,Vietnam | 2023 | Central Vietnam Floods
+aiflood_014,test,Text_OR_c030,154556,8187,31317,592372,185873,162743,786432,0.7964340925486962,Vietnam | 2023 | Central Vietnam Floods
+aiflood_014,test,Full_c030_empty_water_c010,158099,10040,27774,590519,185873,168139,786432,0.806985753880549,Vietnam | 2023 | Central Vietnam Floods
+aiflood_029,test,Meta_water_c050_default,117023,1091,67482,600836,184505,118114,786432,0.6305254423586715,Indonesia | 2023 | Jakarta Floods
+aiflood_029,test,water_T_c030,130394,3260,54111,598667,184505,133654,786432,0.6944531728490401,Indonesia | 2023 | Jakarta Floods
+aiflood_029,test,flood_water_T_c030,129970,3064,54535,598863,184505,133034,786432,0.6929183393844398,Indonesia | 2023 | Jakarta Floods
+aiflood_029,test,Text_OR_c030,133179,3524,51326,598403,184505,136703,786432,0.708289678719772,Indonesia | 2023 | Jakarta Floods
+aiflood_029,test,Full_c030_empty_water_c010,149327,8688,35178,593239,184505,158015,786432,0.7729420838229129,Indonesia | 2023 | Jakarta Floods
+aiflood_031,test,Meta_water_c050_default,346873,2827,58362,378370,405235,349700,786432,0.8500497473423156,"Korea, South | 2023 | Typhoon Khanun Floods"
+aiflood_031,test,water_T_c030,350001,3468,55234,377729,405235,353469,786432,0.8563700290920302,"Korea, South | 2023 | Typhoon Khanun Floods"
+aiflood_031,test,flood_water_T_c030,350688,3224,54547,377973,405235,353912,786432,0.8585635277959355,"Korea, South | 2023 | Typhoon Khanun Floods"
+aiflood_031,test,Text_OR_c030,353712,3797,51523,377400,405235,357509,786432,0.8647538578888694,"Korea, South | 2023 | Typhoon Khanun Floods"
+aiflood_031,test,Full_c030_empty_water_c010,368133,9289,37102,371908,405235,377422,786432,0.8880860939294226,"Korea, South | 2023 | Typhoon Khanun Floods"
+aiflood_036,test,Meta_water_c050_default,315000,4357,39017,428058,354017,319357,786432,0.8789700145657888,Bangladesh | 2023 | Floods in Char Shildaha
+aiflood_036,test,water_T_c030,315000,4357,39017,428058,354017,319357,786432,0.8789700145657888,Bangladesh | 2023 | Floods in Char Shildaha
+aiflood_036,test,flood_water_T_c030,316833,4662,37184,427753,354017,321495,786432,0.8833330080657078,Bangladesh | 2023 | Floods in Char Shildaha
+aiflood_036,test,Text_OR_c030,317396,4918,36621,427497,354017,322314,786432,0.8842715254851157,Bangladesh | 2023 | Floods in Char Shildaha
+aiflood_036,test,Full_c030_empty_water_c010,321345,10979,32672,421436,354017,332324,786432,0.8804069085688611,Bangladesh | 2023 | Floods in Char Shildaha
+aiflood_037,test,Meta_water_c050_default,190001,4306,148801,443324,338802,194307,786432,0.5537644123716148,Pakistan | 2022 | Heavy Rains Floods
+aiflood_037,test,water_T_c030,263418,16381,75384,431249,338802,279799,786432,0.7416402248981511,Pakistan | 2022 | Heavy Rains Floods
+aiflood_037,test,flood_water_T_c030,258845,16840,79957,430790,338802,275685,786432,0.7278246101416593,Pakistan | 2022 | Heavy Rains Floods
+aiflood_037,test,Text_OR_c030,265020,18427,73782,429203,338802,283447,786432,0.7418770592533082,Pakistan | 2022 | Heavy Rains Floods
+aiflood_037,test,Full_c030_empty_water_c010,268817,18695,69985,428935,338802,287512,786432,0.7519419743382462,Pakistan | 2022 | Heavy Rains Floods
+aiflood_038,test,Meta_water_c050_default,56318,3774,397749,328591,454067,60092,786432,0.1230077690726693,China | 2024 | Typhoon Gaemi Floods
+aiflood_038,test,water_T_c030,353884,7370,100183,324995,454067,361254,786432,0.766917260644465,China | 2024 | Typhoon Gaemi Floods
+aiflood_038,test,flood_water_T_c030,360184,6153,93883,326212,454067,366337,786432,0.7826343922471861,China | 2024 | Typhoon Gaemi Floods
+aiflood_038,test,Text_OR_c030,364039,8665,90028,323700,454067,372704,786432,0.7867167172358946,China | 2024 | Typhoon Gaemi Floods
+aiflood_038,test,Full_c030_empty_water_c010,367387,9648,86680,322717,454067,377035,786432,0.7922689583041308,China | 2024 | Typhoon Gaemi Floods
+aiflood_049,test,Meta_water_c050_default,0,0,201516,584916,201516,0,786432,0.0,Thailand | 2024 | Tropical Rainstorms Floods
+aiflood_049,test,water_T_c030,133406,331,68110,584585,201516,133737,786432,0.660926345202059,Thailand | 2024 | Tropical Rainstorms Floods
+aiflood_049,test,flood_water_T_c030,170621,1990,30895,582926,201516,172611,786432,0.8384077127947087,Thailand | 2024 | Tropical Rainstorms Floods
+aiflood_049,test,Text_OR_c030,170690,1991,30826,582925,201516,172681,786432,0.8387426476730531,Thailand | 2024 | Tropical Rainstorms Floods
+aiflood_049,test,Full_c030_empty_water_c010,176218,3740,25298,581176,201516,179958,786432,0.8585278871263203,Thailand | 2024 | Tropical Rainstorms Floods
+aiflood_050,test,Meta_water_c050_default,0,0,271909,514523,271909,0,786432,0.0,Indonesia | 2024 | Sumatra Floods
+aiflood_050,test,water_T_c030,0,0,271909,514523,271909,0,786432,0.0,Indonesia | 2024 | Sumatra Floods
+aiflood_050,test,flood_water_T_c030,193136,14120,78773,500403,271909,207256,786432,0.675232231696786,Indonesia | 2024 | Sumatra Floods
+aiflood_050,test,Text_OR_c030,193136,14120,78773,500403,271909,207256,786432,0.675232231696786,Indonesia | 2024 | Sumatra Floods
+aiflood_050,test,Full_c030_empty_water_c010,208373,16906,63536,497617,271909,225279,786432,0.7214756851271575,Indonesia | 2024 | Sumatra Floods
+aiflood_052,test,Meta_water_c050_default,322754,6398,41929,415351,364683,329152,786432,0.8697669780991212,Malaysia | 2024 | Malaysia Floods
+aiflood_052,test,water_T_c030,338165,10622,26518,411127,364683,348787,786432,0.901040487070516,Malaysia | 2024 | Malaysia Floods
+aiflood_052,test,flood_water_T_c030,338799,11686,25884,410063,364683,350485,786432,0.9001777510900207,Malaysia | 2024 | Malaysia Floods
+aiflood_052,test,Text_OR_c030,339353,11821,25330,409928,364683,351174,786432,0.9013264135307992,Malaysia | 2024 | Malaysia Floods
+aiflood_052,test,Full_c030_empty_water_c010,341173,13410,23510,408339,364683,354583,786432,0.9023520668195392,Malaysia | 2024 | Malaysia Floods
+aiflood_062,test,Meta_water_c050_default,274508,1295,77309,433320,351817,275803,786432,0.7773964068057727,India | 2024 | Floodwater of the Ghataprabha River
+aiflood_062,test,water_T_c030,281250,2985,70567,431630,351817,284235,786432,0.7926956443312044,India | 2024 | Floodwater of the Ghataprabha River
+aiflood_062,test,flood_water_T_c030,280093,2592,71724,432023,351817,282685,786432,0.7903100654893076,India | 2024 | Floodwater of the Ghataprabha River
+aiflood_062,test,Text_OR_c030,285481,4145,66336,430470,351817,289626,786432,0.8019985279327568,India | 2024 | Floodwater of the Ghataprabha River
+aiflood_062,test,Full_c030_empty_water_c010,299239,9899,52578,424716,351817,309138,786432,0.8272760950580013,India | 2024 | Floodwater of the Ghataprabha River
+aiflood_066,test,Meta_water_c050_default,395158,2752,79951,308571,475109,397910,786432,0.8269308439064916,India | 2024 | Vijayawada Floods
+aiflood_066,test,water_T_c030,395158,2752,79951,308571,475109,397910,786432,0.8269308439064916,India | 2024 | Vijayawada Floods
+aiflood_066,test,flood_water_T_c030,403539,3875,71570,307448,475109,407414,786432,0.8424895194829055,India | 2024 | Vijayawada Floods
+aiflood_066,test,Text_OR_c030,404210,3915,70899,307408,475109,408125,786432,0.8438199338655266,India | 2024 | Vijayawada Floods
+aiflood_066,test,Full_c030_empty_water_c010,414862,7973,60247,303350,475109,422835,786432,0.8587817389180304,India | 2024 | Vijayawada Floods
+aiflood_080,test,Meta_water_c050_default,135521,472,71915,578524,207436,135993,786432,0.6518315793524059,Philippines | 2024 | Tropical Storm Kristine
+aiflood_080,test,water_T_c030,146541,1363,60895,577633,207436,147904,786432,0.7018280738892427,Philippines | 2024 | Tropical Storm Kristine
+aiflood_080,test,flood_water_T_c030,146375,1414,61061,577582,207436,147789,786432,0.7008618625807996,Philippines | 2024 | Tropical Storm Kristine
+aiflood_080,test,Text_OR_c030,148920,1586,58516,577410,207436,150506,786432,0.7124608892843816,Philippines | 2024 | Tropical Storm Kristine
+aiflood_080,test,Full_c030_empty_water_c010,160544,3902,46892,575094,207436,164446,786432,0.7596551495708297,Philippines | 2024 | Tropical Storm Kristine
+aiflood_082,test,Meta_water_c050_default,184649,1627,38588,561568,223237,186276,786432,0.8211585669560267,Philippines | 2024 | Tropical Storm Kristine
+aiflood_082,test,water_T_c030,188184,2162,35053,561033,223237,190346,786432,0.8348927901188559,Philippines | 2024 | Tropical Storm Kristine
+aiflood_082,test,flood_water_T_c030,185881,1864,37356,561331,223237,187745,786432,0.8257671001017322,Philippines | 2024 | Tropical Storm Kristine
+aiflood_082,test,Text_OR_c030,188748,2349,34489,560846,223237,191097,786432,0.8367008590958659,Philippines | 2024 | Tropical Storm Kristine
+aiflood_082,test,Full_c030_empty_water_c010,193502,3075,29735,560120,223237,196577,786432,0.8550231538760649,Philippines | 2024 | Tropical Storm Kristine
+aiflood_089,test,Meta_water_c050_default,0,0,306480,479952,306480,0,786432,0.0,Vietnam | 2024 | Tropical Storm Trami
+aiflood_089,test,water_T_c030,246328,1094,60152,478858,306480,247422,786432,0.800873936028403,Vietnam | 2024 | Tropical Storm Trami
+aiflood_089,test,flood_water_T_c030,251883,2450,54597,477502,306480,254333,786432,0.8153400446703136,Vietnam | 2024 | Tropical Storm Trami
+aiflood_089,test,Text_OR_c030,257036,2721,49444,477231,306480,259757,786432,0.8312909725388986,Vietnam | 2024 | Tropical Storm Trami
+aiflood_089,test,Full_c030_empty_water_c010,264517,5900,41963,474052,306480,270417,786432,0.8467795633523273,Vietnam | 2024 | Tropical Storm Trami
+aiflood_091,test,Meta_water_c050_default,0,0,328438,457994,328438,0,786432,0.0,Vietnam | 2024 | Tropical Storm Trami
+aiflood_091,test,water_T_c030,254077,12972,74361,445022,328438,267049,786432,0.7441990568524648,Vietnam | 2024 | Tropical Storm Trami
+aiflood_091,test,flood_water_T_c030,262535,18065,65903,439929,328438,280600,786432,0.7576702077615489,Vietnam | 2024 | Tropical Storm Trami
+aiflood_091,test,Text_OR_c030,264198,18187,64240,439807,328438,282385,786432,0.7622012261089073,Vietnam | 2024 | Tropical Storm Trami
+aiflood_091,test,Full_c030_empty_water_c010,282778,26853,45660,431141,328438,309631,786432,0.7959053283083444,Vietnam | 2024 | Tropical Storm Trami
+aiflood_092,test,Meta_water_c050_default,0,0,362462,423970,362462,0,786432,0.0,Vietnam | 2024 | Tropical Storm Trami
+aiflood_092,test,water_T_c030,301739,2048,60723,421922,362462,303787,786432,0.8277934761734932,Vietnam | 2024 | Tropical Storm Trami
+aiflood_092,test,flood_water_T_c030,303513,2644,58949,421326,362462,306157,786432,0.8313010468192799,Vietnam | 2024 | Tropical Storm Trami
+aiflood_092,test,Text_OR_c030,304189,2683,58273,421287,362462,306872,786432,0.8330635774829177,Vietnam | 2024 | Tropical Storm Trami
+aiflood_092,test,Full_c030_empty_water_c010,309431,3555,53031,420415,362462,312986,786432,0.8454006234683088,Vietnam | 2024 | Tropical Storm Trami
+aiflood_095,test,Meta_water_c050_default,0,0,175886,610546,175886,0,786432,0.0,Vietnam | 2024 | Typhoon Yagi Floods
+aiflood_095,test,water_T_c030,0,0,175886,610546,175886,0,786432,0.0,Vietnam | 2024 | Typhoon Yagi Floods
+aiflood_095,test,flood_water_T_c030,17915,33,157971,610513,175886,17948,786432,0.101836640726698,Vietnam | 2024 | Typhoon Yagi Floods
+aiflood_095,test,Text_OR_c030,17915,33,157971,610513,175886,17948,786432,0.101836640726698,Vietnam | 2024 | Typhoon Yagi Floods
+aiflood_095,test,Full_c030_empty_water_c010,134422,4408,41464,606138,175886,138830,786432,0.7455711227217766,Vietnam | 2024 | Typhoon Yagi Floods
+aiflood_098,test,Meta_water_c050_default,276972,22,68590,440848,345562,276994,786432,0.8014607157738785,Vietnam | 2024 | Tropical Storm Trami
+aiflood_098,test,water_T_c030,285641,32,59921,440838,345562,285673,786432,0.8265218724862121,Vietnam | 2024 | Tropical Storm Trami
+aiflood_098,test,flood_water_T_c030,285049,35,60513,440835,345562,285084,786432,0.8248017199223373,Vietnam | 2024 | Tropical Storm Trami
+aiflood_098,test,Text_OR_c030,286558,39,59004,440831,345562,286597,786432,0.8291584804442117,Vietnam | 2024 | Tropical Storm Trami
+aiflood_098,test,Full_c030_empty_water_c010,300904,1604,44658,439266,345562,302508,786432,0.8667438631663239,Vietnam | 2024 | Tropical Storm Trami
+aiflood_099,test,Meta_water_c050_default,104253,7743,30796,643640,135049,111996,786432,0.7301039273908903,Nepal | 2024 | Nepal Floods
+aiflood_099,test,water_T_c030,105514,8034,29535,643349,135049,113548,786432,0.7374321198185668,Nepal | 2024 | Nepal Floods
+aiflood_099,test,flood_water_T_c030,103476,5498,31573,645885,135049,108974,786432,0.7362376998441802,Nepal | 2024 | Nepal Floods
+aiflood_099,test,Text_OR_c030,105902,8255,29147,643128,135049,114157,786432,0.7390024004912633,Nepal | 2024 | Nepal Floods
+aiflood_099,test,Full_c030_empty_water_c010,110008,9946,25041,641437,135049,119954,786432,0.7587020242077313,Nepal | 2024 | Nepal Floods
+aiflood_106,test,Meta_water_c050_default,533068,86,77721,175557,610789,533154,786432,0.8726302435031716,Italy | 2023 | Storm Minerva Floods
+aiflood_106,test,water_T_c030,533068,86,77721,175557,610789,533154,786432,0.8726302435031716,Italy | 2023 | Storm Minerva Floods
+aiflood_106,test,flood_water_T_c030,539534,140,71255,175503,610789,539674,786432,0.8831369930057339,Italy | 2023 | Storm Minerva Floods
+aiflood_106,test,Text_OR_c030,539786,140,71003,175503,610789,539926,786432,0.8835494795630916,Italy | 2023 | Storm Minerva Floods
+aiflood_106,test,Full_c030_empty_water_c010,553961,1538,56828,174105,610789,555499,786432,0.9046816488575548,Italy | 2023 | Storm Minerva Floods
+aiflood_114,test,Meta_water_c050_default,0,0,491646,294786,491646,0,786432,0.0,Slovenia | 2023 | Slovenia Floods
+aiflood_114,test,water_T_c030,367692,288,123954,294498,491646,367980,786432,0.7474417299881692,Slovenia | 2023 | Slovenia Floods
+aiflood_114,test,flood_water_T_c030,363580,333,128066,294453,491646,363913,786432,0.7390152831726557,Slovenia | 2023 | Slovenia Floods
+aiflood_114,test,Text_OR_c030,376411,379,115235,294407,491646,376790,786432,0.7650241349524922,Slovenia | 2023 | Slovenia Floods
+aiflood_114,test,Full_c030_empty_water_c010,387331,1640,104315,293146,491646,388971,786432,0.7852057427131522,Slovenia | 2023 | Slovenia Floods
+aiflood_115,test,Meta_water_c050_default,268346,2303,86593,429190,354939,270649,786432,0.751160277906853,Slovenia | 2023 | Slovenia Floods
+aiflood_115,test,water_T_c030,276348,2593,78591,428900,354939,278941,786432,0.7729322130606491,Slovenia | 2023 | Slovenia Floods
+aiflood_115,test,flood_water_T_c030,264322,407,90617,431086,354939,264729,786432,0.7438440280740461,Slovenia | 2023 | Slovenia Floods
+aiflood_115,test,Text_OR_c030,278334,2607,76605,428886,354939,280941,786432,0.7784564783272642,Slovenia | 2023 | Slovenia Floods
+aiflood_115,test,Full_c030_empty_water_c010,287813,4844,67126,426649,354939,292657,786432,0.7999627553275168,Slovenia | 2023 | Slovenia Floods
+aiflood_117,test,Meta_water_c050_default,272401,268,72463,441300,344864,272669,786432,0.789266135855267,Hungary | 2024 | Danube River Floods
+aiflood_117,test,water_T_c030,273310,288,71554,441280,344864,273598,786432,0.7918540237344706,Hungary | 2024 | Danube River Floods
+aiflood_117,test,flood_water_T_c030,277849,371,67015,441197,344864,278220,786432,0.8048112155488291,Hungary | 2024 | Danube River Floods
+aiflood_117,test,Text_OR_c030,278023,373,66841,441195,344864,278396,786432,0.8053105547783117,Hungary | 2024 | Danube River Floods
+aiflood_117,test,Full_c030_empty_water_c010,286593,1126,58271,440442,344864,287719,786432,0.8283274083065985,Hungary | 2024 | Danube River Floods
+aiflood_118,test,Meta_water_c050_default,0,0,459271,327161,459271,0,786432,0.0,Hungary | 2024 | Danube River Floods
+aiflood_118,test,water_T_c030,380951,1085,78320,326076,459271,382036,786432,0.8275139240066384,Hungary | 2024 | Danube River Floods
+aiflood_118,test,flood_water_T_c030,385144,1196,74127,325965,459271,386340,786432,0.8364204166639521,Hungary | 2024 | Danube River Floods
+aiflood_118,test,Text_OR_c030,386293,1213,72978,325948,459271,387506,786432,0.8388847386662729,Hungary | 2024 | Danube River Floods
+aiflood_118,test,Full_c030_empty_water_c010,399087,2344,60184,324817,459271,401431,786432,0.8645451295993415,Hungary | 2024 | Danube River Floods
+aiflood_122,test,Meta_water_c050_default,334794,523,100541,350574,435335,335317,786432,0.7681263163690927,Greece | 2023 | Daniel Flash Floods
+aiflood_122,test,water_T_c030,353573,2445,81762,348652,435335,356018,786432,0.8076499611677098,Greece | 2023 | Daniel Flash Floods
+aiflood_122,test,flood_water_T_c030,358975,2758,76360,348339,435335,361733,786432,0.8194036426055655,Greece | 2023 | Daniel Flash Floods
+aiflood_122,test,Text_OR_c030,360372,2970,74963,348127,435335,363342,786432,0.8221945905248629,Greece | 2023 | Daniel Flash Floods
+aiflood_122,test,Full_c030_empty_water_c010,373400,4859,61935,346238,435335,378259,786432,0.8482623570516635,Greece | 2023 | Daniel Flash Floods
+aiflood_126,test,Meta_water_c050_default,329674,353,93869,362536,423543,330027,786432,0.7777237813048483,Greece | 2023 | Daniel Flash Floods
+aiflood_126,test,water_T_c030,329674,353,93869,362536,423543,330027,786432,0.7777237813048483,Greece | 2023 | Daniel Flash Floods
+aiflood_126,test,flood_water_T_c030,337327,390,86216,362499,423543,337717,786432,0.7957082840920617,Greece | 2023 | Daniel Flash Floods
+aiflood_126,test,Text_OR_c030,338876,400,84667,362489,423543,339276,786432,0.7993433079447001,Greece | 2023 | Daniel Flash Floods
+aiflood_126,test,Full_c030_empty_water_c010,356233,7805,67310,355084,423543,364038,786432,0.8258598625703608,Greece | 2023 | Daniel Flash Floods
+aiflood_128,test,Meta_water_c050_default,206087,930,119215,460200,325302,207017,786432,0.6317191446577896,Greece | 2023 | Daniel Flash Floods
+aiflood_128,test,water_T_c030,260761,8157,64541,452973,325302,268918,786432,0.7819881904521995,Greece | 2023 | Daniel Flash Floods
+aiflood_128,test,flood_water_T_c030,261582,6455,63720,454675,325302,268037,786432,0.7884746968413628,Greece | 2023 | Daniel Flash Floods
+aiflood_128,test,Text_OR_c030,264709,8918,60593,452212,325302,273627,786432,0.7920202261983125,Greece | 2023 | Daniel Flash Floods
+aiflood_128,test,Full_c030_empty_water_c010,269117,10976,56185,450154,325302,280093,786432,0.8002813148644872,Greece | 2023 | Daniel Flash Floods
+aiflood_131,test,Meta_water_c050_default,237544,1873,72449,474566,309993,239417,786432,0.7616861087774878,Greece | 2023 | Daniel Flash Floods
+aiflood_131,test,water_T_c030,237544,4646,72449,471793,309993,242190,786432,0.7549731597163734,Greece | 2023 | Daniel Flash Floods
+aiflood_131,test,flood_water_T_c030,240362,2430,69631,474009,309993,242792,786432,0.7693479673391523,Greece | 2023 | Daniel Flash Floods
+aiflood_131,test,Text_OR_c030,242580,5330,67413,471109,309993,247910,786432,0.7693063937613177,Greece | 2023 | Daniel Flash Floods
+aiflood_131,test,Full_c030_empty_water_c010,263108,20322,46885,456117,309993,283430,786432,0.796536639268577,Greece | 2023 | Daniel Flash Floods
+aiflood_133,test,Meta_water_c050_default,0,0,636584,149848,636584,0,786432,0.0,Greece | 2023 | Daniel Flash Floods
+aiflood_133,test,water_T_c030,550358,1341,86226,148507,636584,551699,786432,0.8627315123251166,Greece | 2023 | Daniel Flash Floods
+aiflood_133,test,flood_water_T_c030,565758,2873,70826,146975,636584,568631,786432,0.8847475279807712,Greece | 2023 | Daniel Flash Floods
+aiflood_133,test,Text_OR_c030,565851,2873,70733,146975,636584,568724,786432,0.8848929638740369,Greece | 2023 | Daniel Flash Floods
+aiflood_133,test,Full_c030_empty_water_c010,574223,4575,62361,145273,636584,578798,786432,0.8956015590516548,Greece | 2023 | Daniel Flash Floods
+aiflood_134,test,Meta_water_c050_default,0,0,540906,245526,540906,0,786432,0.0,Greece | 2023 | Daniel Flash Floods
+aiflood_134,test,water_T_c030,395792,443,145114,245083,540906,396235,786432,0.7311216978326366,Greece | 2023 | Daniel Flash Floods
+aiflood_134,test,flood_water_T_c030,391573,170,149333,245356,540906,391743,786432,0.7236931595561437,Greece | 2023 | Daniel Flash Floods
+aiflood_134,test,Text_OR_c030,407515,507,133391,245019,540906,408022,786432,0.7526878741367495,Greece | 2023 | Daniel Flash Floods
+aiflood_134,test,Full_c030_empty_water_c010,449301,6625,91605,238901,540906,455926,786432,0.820594632997949,Greece | 2023 | Daniel Flash Floods
+aiflood_142,test,Meta_water_c050_default,0,0,483550,302882,483550,0,786432,0.0,Poland | 2024 | Poland Floods
+aiflood_142,test,water_T_c030,0,0,483550,302882,483550,0,786432,0.0,Poland | 2024 | Poland Floods
+aiflood_142,test,flood_water_T_c030,0,0,483550,302882,483550,0,786432,0.0,Poland | 2024 | Poland Floods
+aiflood_142,test,Text_OR_c030,0,0,483550,302882,483550,0,786432,0.0,Poland | 2024 | Poland Floods
+aiflood_142,test,Full_c030_empty_water_c010,339176,436,144374,302446,483550,339612,786432,0.7007971304955102,Poland | 2024 | Poland Floods
+aiflood_159,test,Meta_water_c050_default,297753,1300,85945,401434,383698,299053,786432,0.773388433186666,Czech Republic | 2024 | Central Europe Floods
+aiflood_159,test,water_T_c030,297753,1300,85945,401434,383698,299053,786432,0.773388433186666,Czech Republic | 2024 | Central Europe Floods
+aiflood_159,test,flood_water_T_c030,296224,1160,87474,401574,383698,297384,786432,0.7696968752111168,Czech Republic | 2024 | Central Europe Floods
+aiflood_159,test,Text_OR_c030,299483,1408,84215,401326,383698,300891,786432,0.77766381204136,Czech Republic | 2024 | Central Europe Floods
+aiflood_159,test,Full_c030_empty_water_c010,308534,2705,75164,400029,383698,311239,786432,0.7984772374955681,Czech Republic | 2024 | Central Europe Floods
+aiflood_174,test,Meta_water_c050_default,194084,1135,87171,504042,281255,195219,786432,0.6872906264386133,Czech Republic | 2024 | Ostrava-Koblov Floods
+aiflood_174,test,water_T_c030,206850,10074,74405,495103,281255,216924,786432,0.7100220026155996,Czech Republic | 2024 | Ostrava-Koblov Floods
+aiflood_174,test,flood_water_T_c030,204346,8170,76909,497007,281255,212516,786432,0.706041288762201,Czech Republic | 2024 | Ostrava-Koblov Floods
+aiflood_174,test,Text_OR_c030,209293,10588,71962,494589,281255,219881,786432,0.7171424361728738,Czech Republic | 2024 | Ostrava-Koblov Floods
+aiflood_174,test,Full_c030_empty_water_c010,212954,11511,68301,493666,281255,224465,786432,0.7273863768333755,Czech Republic | 2024 | Ostrava-Koblov Floods
+aiflood_180,test,Meta_water_c050_default,259797,1069,77997,447569,337794,260866,786432,0.7666726671250623,Czech Republic | 2024 | Ostrava Floods
+aiflood_180,test,water_T_c030,262023,1073,75771,447565,337794,263096,786432,0.7732325661690279,Czech Republic | 2024 | Ostrava Floods
+aiflood_180,test,flood_water_T_c030,260997,1255,76797,447383,337794,262252,786432,0.7697913870856425,Czech Republic | 2024 | Ostrava Floods
+aiflood_180,test,Text_OR_c030,264369,1305,73425,447333,337794,265674,786432,0.7796218803358311,Czech Republic | 2024 | Ostrava Floods
+aiflood_180,test,Full_c030_empty_water_c010,272310,2285,65484,446353,337794,274595,786432,0.8007257137312213,Czech Republic | 2024 | Ostrava Floods
+aiflood_184,test,Meta_water_c050_default,0,0,180928,605504,180928,0,786432,0.0,Spain | 2024 | Spain Floods
+aiflood_184,test,water_T_c030,0,0,180928,605504,180928,0,786432,0.0,Spain | 2024 | Spain Floods
+aiflood_184,test,flood_water_T_c030,87701,691,93227,604813,180928,88392,786432,0.4828844999697168,Spain | 2024 | Spain Floods
+aiflood_184,test,Text_OR_c030,87701,691,93227,604813,180928,88392,786432,0.4828844999697168,Spain | 2024 | Spain Floods
+aiflood_184,test,Full_c030_empty_water_c010,121293,4263,59635,601241,180928,125556,786432,0.654961634204686,Spain | 2024 | Spain Floods
+aiflood_188,test,Meta_water_c050_default,158176,3430,87450,537376,245626,161606,786432,0.6351021457021714,France | 2024 | Centre-Val de Loire Floods
+aiflood_188,test,water_T_c030,191196,6614,54430,534192,245626,197810,786432,0.7579923882017127,France | 2024 | Centre-Val de Loire Floods
+aiflood_188,test,flood_water_T_c030,189947,6464,55679,534342,245626,196411,786432,0.7534888333531675,France | 2024 | Centre-Val de Loire Floods
+aiflood_188,test,Text_OR_c030,194137,7168,51489,533638,245626,201305,786432,0.7679652206935291,France | 2024 | Centre-Val de Loire Floods
+aiflood_188,test,Full_c030_empty_water_c010,207641,11072,37985,529734,245626,218713,786432,0.8088921612166826,France | 2024 | Centre-Val de Loire Floods
+aiflood_195,test,Meta_water_c050_default,341481,2590,68667,373694,410148,344071,786432,0.827355368296595,United Kingdom | 2024 | Buckhurst Floods
+aiflood_195,test,water_T_c030,352232,7321,57916,368963,410148,359553,786432,0.843732109450043,United Kingdom | 2024 | Buckhurst Floods
+aiflood_195,test,flood_water_T_c030,354506,7563,55642,368721,410148,362069,786432,0.8486872502759084,United Kingdom | 2024 | Buckhurst Floods
+aiflood_195,test,Text_OR_c030,354724,7658,55424,368626,410148,362382,786432,0.8490160505114814,United Kingdom | 2024 | Buckhurst Floods
+aiflood_195,test,Full_c030_empty_water_c010,357144,7982,53004,368302,410148,365126,786432,0.8541458398105852,United Kingdom | 2024 | Buckhurst Floods
+aiflood_198,test,Meta_water_c050_default,0,0,563991,222441,563991,0,786432,0.0,Spain | 2024 | Valencia Floods
+aiflood_198,test,water_T_c030,393046,2413,170945,220028,563991,395459,786432,0.6939322462411989,Spain | 2024 | Valencia Floods
+aiflood_198,test,flood_water_T_c030,104215,421,459776,222020,563991,104636,786432,0.1846434873815581,Spain | 2024 | Valencia Floods
+aiflood_198,test,Text_OR_c030,393256,2440,170735,220001,563991,395696,786432,0.6942699110747823,Spain | 2024 | Valencia Floods
+aiflood_198,test,Full_c030_empty_water_c010,510019,5989,53972,216452,563991,516008,786432,0.8948015719849819,Spain | 2024 | Valencia Floods
+aiflood_200,test,Meta_water_c050_default,160024,1517,81985,542906,242009,161541,786432,0.6571125875676519,Denmark | 2023 | Southern Denmark Floods
+aiflood_200,test,water_T_c030,175333,2047,66676,542376,242009,177380,786432,0.7184129871832694,Denmark | 2023 | Southern Denmark Floods
+aiflood_200,test,flood_water_T_c030,186468,2638,55541,541785,242009,189106,786432,0.7621920563097033,Denmark | 2023 | Southern Denmark Floods
+aiflood_200,test,Text_OR_c030,190933,3205,51076,541218,242009,194138,786432,0.7786382506708426,Denmark | 2023 | Southern Denmark Floods
+aiflood_200,test,Full_c030_empty_water_c010,202973,6289,39036,538134,242009,209262,786432,0.8174572489508575,Denmark | 2023 | Southern Denmark Floods
+aiflood_201,test,Meta_water_c050_default,239949,389,51247,494847,291196,240338,786432,0.8229127012706415,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_201,test,water_T_c030,239949,389,51247,494847,291196,240338,786432,0.8229127012706415,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_201,test,flood_water_T_c030,241824,470,49372,494766,291196,242294,786432,0.8291127522577194,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_201,test,Text_OR_c030,242323,491,48873,494745,291196,242814,786432,0.8307637981809268,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_201,test,Full_c030_empty_water_c010,248008,872,43188,494364,291196,248880,786432,0.8491447197228043,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_206,test,Meta_water_c050_default,196511,0,59248,530673,255759,196511,786432,0.7683444179872458,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_206,test,water_T_c030,196511,0,59248,530673,255759,196511,786432,0.7683444179872458,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_206,test,flood_water_T_c030,219054,1108,36705,529565,255759,220162,786432,0.8527915224610402,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_206,test,Text_OR_c030,219060,1108,36699,529565,255759,220168,786432,0.852814880852737,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_206,test,Full_c030_empty_water_c010,232465,12148,23294,518525,255759,244613,786432,0.8677078239836958,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_211,test,Meta_water_c050_default,208189,131,72199,505913,280388,208320,786432,0.7421565027680834,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_211,test,water_T_c030,212524,308,67864,505736,280388,212832,786432,0.7571322712115598,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_211,test,flood_water_T_c030,211756,244,68632,505800,280388,212000,786432,0.7545682602126629,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_211,test,Text_OR_c030,214413,422,65975,505622,280388,214835,786432,0.7635518678109754,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_211,test,Full_c030_empty_water_c010,217340,1058,63048,504986,280388,218398,786432,0.772226288524264,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_218,test,Meta_water_c050_default,0,0,360644,425788,360644,0,786432,0.0,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_218,test,water_T_c030,0,0,360644,425788,360644,0,786432,0.0,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_218,test,flood_water_T_c030,224627,408,136017,425380,360644,225035,786432,0.6221458404883508,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_218,test,Text_OR_c030,224627,408,136017,425380,360644,225035,786432,0.6221458404883508,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_218,test,Full_c030_empty_water_c010,288025,3137,72619,422651,360644,291162,786432,0.7917538299141517,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_220,test,Meta_water_c050_default,0,0,453790,332642,453790,0,786432,0.0,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_220,test,water_T_c030,0,0,453790,332642,453790,0,786432,0.0,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_220,test,flood_water_T_c030,0,0,453790,332642,453790,0,786432,0.0,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_220,test,Text_OR_c030,0,0,453790,332642,453790,0,786432,0.0,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_220,test,Full_c030_empty_water_c010,378047,2568,75743,330074,453790,380615,786432,0.8284000718733976,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_223,test,Meta_water_c050_default,0,0,483197,303235,483197,0,786432,0.0,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_223,test,water_T_c030,381891,5311,101306,297924,483197,387202,786432,0.7817497359306296,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_223,test,flood_water_T_c030,409086,35281,74111,267954,483197,444367,786432,0.7890132271764665,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_223,test,Text_OR_c030,411639,35353,71558,267882,483197,446992,786432,0.7938270176453572,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_223,test,Full_c030_empty_water_c010,415411,47994,67786,255241,483197,463405,786432,0.7820369697528761,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_227,test,Meta_water_c050_default,0,0,458811,327621,458811,0,786432,0.0,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_227,test,water_T_c030,347857,354,110954,327267,458811,348211,786432,0.7575860529439308,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_227,test,flood_water_T_c030,361425,861,97386,326760,458811,362286,786432,0.7862671644128857,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_227,test,Text_OR_c030,363273,869,95538,326752,458811,364142,786432,0.7902736686390532,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_227,test,Full_c030_empty_water_c010,411301,9860,47510,317761,458811,421161,786432,0.877590036507486,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_230,test,Meta_water_c050_default,197466,619,67251,521096,264717,198085,786432,0.7442111134561462,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_230,test,water_T_c030,219673,991,45044,520724,264717,220664,786432,0.8267459015159498,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_230,test,flood_water_T_c030,220729,1063,43988,520652,264717,221792,786432,0.8304951463616524,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_230,test,Text_OR_c030,222439,1121,42278,520594,264717,223560,786432,0.8367464395609356,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_230,test,Full_c030_empty_water_c010,239793,3080,24924,518635,264717,242873,786432,0.895428253490517,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_236,test,Meta_water_c050_default,252210,18,258976,275228,511186,252228,786432,0.493364684157401,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_236,test,water_T_c030,451721,2021,59465,273225,511186,453742,786432,0.8801925928523968,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_236,test,flood_water_T_c030,446024,2255,65162,272991,511186,448279,786432,0.868695721611636,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_236,test,Text_OR_c030,454724,2384,56462,272862,511186,457108,786432,0.8854177619409234,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_236,test,Full_c030_empty_water_c010,472119,6188,39067,269058,511186,478307,786432,0.9125294274548006,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_255,test,Meta_water_c050_default,71239,4416,27388,683389,98627,75655,786432,0.6913521539551449,United States | 2023 | Vermont Floods
+aiflood_255,test,water_T_c030,87587,20781,11040,667024,98627,108368,786432,0.7335103175666622,United States | 2023 | Vermont Floods
+aiflood_255,test,flood_water_T_c030,86578,20504,12049,667301,98627,107082,786432,0.7267461869706457,United States | 2023 | Vermont Floods
+aiflood_255,test,Text_OR_c030,88139,22033,10488,665772,98627,110172,786432,0.7304740593402951,United States | 2023 | Vermont Floods
+aiflood_255,test,Full_c030_empty_water_c010,89369,25402,9258,662403,98627,114771,786432,0.7205492263906021,United States | 2023 | Vermont Floods
+aiflood_256,test,Meta_water_c050_default,204606,1256,42520,538050,247126,205862,786432,0.8237553445901877,United States | 2023 | Vermont Floods
+aiflood_256,test,water_T_c030,206891,2735,40235,536571,247126,209626,786432,0.8280243815561452,United States | 2023 | Vermont Floods
+aiflood_256,test,flood_water_T_c030,211449,3620,35677,535686,247126,215069,786432,0.8432796535139144,United States | 2023 | Vermont Floods
+aiflood_256,test,Text_OR_c030,211710,3641,35416,535665,247126,215351,786432,0.84424984148632,United States | 2023 | Vermont Floods
+aiflood_256,test,Full_c030_empty_water_c010,222758,9072,24368,530234,247126,231830,786432,0.8694759521932256,United States | 2023 | Vermont Floods
+aiflood_261,test,Meta_water_c050_default,0,0,538270,248162,538270,0,786432,0.0,United States | 2024 | Iowa Floods
+aiflood_261,test,water_T_c030,350910,346,187360,247816,538270,351256,786432,0.6515031116788212,United States | 2024 | Iowa Floods
+aiflood_261,test,flood_water_T_c030,445449,5146,92821,243016,538270,450595,786432,0.8197200671308905,United States | 2024 | Iowa Floods
+aiflood_261,test,Text_OR_c030,446240,5146,92030,243016,538270,451386,786432,0.8211756738852003,United States | 2024 | Iowa Floods
+aiflood_261,test,Full_c030_empty_water_c010,476605,10262,61665,237900,538270,486867,786432,0.8688736482101318,United States | 2024 | Iowa Floods
+aiflood_265,test,Meta_water_c050_default,59515,4207,8127,714583,67642,63722,786432,0.8283344235827916,Canada | 2023 | Nova Scotia Floods
+aiflood_265,test,water_T_c030,59515,4726,8127,714064,67642,64241,786432,0.8223938757461862,Canada | 2023 | Nova Scotia Floods
+aiflood_265,test,flood_water_T_c030,59538,4994,8104,713796,67642,64532,786432,0.8196761936229968,Canada | 2023 | Nova Scotia Floods
+aiflood_265,test,Text_OR_c030,59790,5135,7852,713655,67642,64925,786432,0.8215507646646606,Canada | 2023 | Nova Scotia Floods
+aiflood_265,test,Full_c030_empty_water_c010,61933,6863,5709,711927,67642,68796,786432,0.8312596470035568,Canada | 2023 | Nova Scotia Floods
+aiflood_269,test,Meta_water_c050_default,42754,372,165717,577589,208471,43126,786432,0.2047183769625987,United States | 2024 | Mississippi River Floods
+aiflood_269,test,water_T_c030,176072,3402,32399,574559,208471,179474,786432,0.831026133580022,United States | 2024 | Mississippi River Floods
+aiflood_269,test,flood_water_T_c030,178431,4149,30040,573812,208471,182580,786432,0.8392013921550183,United States | 2024 | Mississippi River Floods
+aiflood_269,test,Text_OR_c030,178809,4289,29662,573672,208471,183098,786432,0.8404258319232939,United States | 2024 | Mississippi River Floods
+aiflood_269,test,Full_c030_empty_water_c010,184816,7232,23655,570729,208471,192048,786432,0.8568077402725043,United States | 2024 | Mississippi River Floods
+aiflood_271,test,Meta_water_c050_default,0,0,308834,477598,308834,0,786432,0.0,United States | 2024 | Western Alaska Floods
+aiflood_271,test,water_T_c030,6820,128,302014,477470,308834,6948,786432,0.0220739120021232,United States | 2024 | Western Alaska Floods
+aiflood_271,test,flood_water_T_c030,0,0,308834,477598,308834,0,786432,0.0,United States | 2024 | Western Alaska Floods
+aiflood_271,test,Text_OR_c030,6820,128,302014,477470,308834,6948,786432,0.0220739120021232,United States | 2024 | Western Alaska Floods
+aiflood_271,test,Full_c030_empty_water_c010,6834,128,302000,477470,308834,6962,786432,0.0221192250179633,United States | 2024 | Western Alaska Floods
+aiflood_272,test,Meta_water_c050_default,120501,2105,67305,596521,187806,122606,786432,0.6345130087251397,United States | 2024 | Ohio River Floods
+aiflood_272,test,water_T_c030,136405,3748,51401,594878,187806,140153,786432,0.7120968499744198,United States | 2024 | Ohio River Floods
+aiflood_272,test,flood_water_T_c030,130032,2867,57774,595759,187806,132899,786432,0.681963361356878,United States | 2024 | Ohio River Floods
+aiflood_272,test,Text_OR_c030,138297,3886,49509,594740,187806,142183,786432,0.7214542077916658,United States | 2024 | Ohio River Floods
+aiflood_272,test,Full_c030_empty_water_c010,150297,9094,37509,589532,187806,159391,786432,0.7633164042661249,United States | 2024 | Ohio River Floods
+aiflood_290,test,Meta_water_c050_default,67376,1303,17280,700473,84656,68679,786432,0.7838155399667284,United States | 2024 | Cherokee Iowa Floods
+aiflood_290,test,water_T_c030,71194,1842,13462,699934,84656,73036,786432,0.8230710536659808,United States | 2024 | Cherokee Iowa Floods
+aiflood_290,test,flood_water_T_c030,70008,1668,14648,700108,84656,71676,786432,0.810991149622353,United States | 2024 | Cherokee Iowa Floods
+aiflood_290,test,Text_OR_c030,71350,1920,13306,699856,84656,73270,786432,0.8241313990020329,United States | 2024 | Cherokee Iowa Floods
+aiflood_290,test,Full_c030_empty_water_c010,75077,3382,9579,698394,84656,78459,786432,0.8527794815874963,United States | 2024 | Cherokee Iowa Floods
+aiflood_296,test,Meta_water_c050_default,242120,7944,49651,486717,291771,250064,786432,0.8078341090702834,United States | 2024 | Iola Kansas Floods
+aiflood_296,test,water_T_c030,245427,10509,46344,484152,291771,255936,786432,0.811919412465264,United States | 2024 | Iola Kansas Floods
+aiflood_296,test,flood_water_T_c030,244717,8042,47054,486619,291771,252759,786432,0.8162321180202327,United States | 2024 | Iola Kansas Floods
+aiflood_296,test,Text_OR_c030,247344,10766,44427,483895,291771,258110,786432,0.8175661158800411,United States | 2024 | Iola Kansas Floods
+aiflood_296,test,Full_c030_empty_water_c010,250798,58157,40973,436504,291771,308955,786432,0.7167131524199264,United States | 2024 | Iola Kansas Floods
+aiflood_300,test,Meta_water_c050_default,0,0,317667,468765,317667,0,786432,0.0,United States | 2024 | Missouri Floods
+aiflood_300,test,water_T_c030,279134,8134,38533,460631,317667,287268,786432,0.8567622567149886,United States | 2024 | Missouri Floods
+aiflood_300,test,flood_water_T_c030,275810,5938,41857,462827,317667,281748,786432,0.8523045070379012,United States | 2024 | Missouri Floods
+aiflood_300,test,Text_OR_c030,280177,8501,37490,460264,317667,288678,786432,0.8589959775330505,United States | 2024 | Missouri Floods
+aiflood_300,test,Full_c030_empty_water_c010,283466,9858,34201,458907,317667,293324,786432,0.8654789710709107,United States | 2024 | Missouri Floods
+aiflood_304,test,Meta_water_c050_default,222508,832,33268,529824,255776,223340,786432,0.8671124828532236,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_304,test,water_T_c030,227240,1001,28536,529655,255776,228241,786432,0.8849702270842015,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_304,test,flood_water_T_c030,226640,994,29136,529662,255776,227634,786432,0.8826576313432255,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_304,test,Text_OR_c030,228702,1138,27074,529518,255776,229840,786432,0.8901889348186552,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_304,test,Full_c030_empty_water_c010,232931,3232,22845,527424,255776,236163,786432,0.8993197121324438,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_313,test,Meta_water_c050_default,0,0,343116,443316,343116,0,786432,0.0,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_313,test,water_T_c030,0,0,343116,443316,343116,0,786432,0.0,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_313,test,flood_water_T_c030,0,0,343116,443316,343116,0,786432,0.0,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_313,test,Text_OR_c030,0,0,343116,443316,343116,0,786432,0.0,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_313,test,Full_c030_empty_water_c010,0,0,343116,443316,343116,0,786432,0.0,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_321,test,Meta_water_c050_default,309671,1115,62045,413601,371716,310786,786432,0.8305934860566851,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_321,test,water_T_c030,311766,1230,59950,413486,371716,312996,786432,0.8359548031082248,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_321,test,flood_water_T_c030,319342,2128,52374,412588,371716,321470,786432,0.8542119172703052,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_321,test,Text_OR_c030,320477,2167,51239,412549,371716,322644,786432,0.857158522853406,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_321,test,Full_c030_empty_water_c010,333639,5037,38077,409679,371716,338676,786432,0.8855642821689542,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_328,test,Meta_water_c050_default,0,0,243752,542680,243752,0,786432,0.0,Brazil | 2023 | Acre State Floods
+aiflood_328,test,water_T_c030,185434,994,58318,541686,243752,186428,786432,0.7576589607184592,Brazil | 2023 | Acre State Floods
+aiflood_328,test,flood_water_T_c030,185457,1051,58295,541629,243752,186508,786432,0.7575765002879866,Brazil | 2023 | Acre State Floods
+aiflood_328,test,Text_OR_c030,187533,1176,56219,541504,243752,188709,786432,0.7656658283250588,Brazil | 2023 | Acre State Floods
+aiflood_328,test,Full_c030_empty_water_c010,210321,10185,33431,532495,243752,220506,786432,0.8282408628911896,Brazil | 2023 | Acre State Floods
+aiflood_329,test,Meta_water_c050_default,0,0,318745,467687,318745,0,786432,0.0,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_329,test,water_T_c030,254557,8848,64188,458839,318745,263405,786432,0.7770526232245499,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_329,test,flood_water_T_c030,266485,10969,52260,456718,318745,277454,786432,0.8082307696973741,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_329,test,Text_OR_c030,267516,11100,51229,456587,318745,278616,786432,0.8110354863648077,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_329,test,Full_c030_empty_water_c010,275880,13488,42865,454199,318745,289368,786432,0.8303810879713935,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_330,test,Meta_water_c050_default,0,0,523155,263277,523155,0,786432,0.0,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_330,test,water_T_c030,450237,5885,72918,257392,523155,456122,786432,0.8510452895811281,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_330,test,flood_water_T_c030,454705,6606,68450,256671,523155,461311,786432,0.8583210164583652,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_330,test,Text_OR_c030,455162,6718,67993,256559,523155,461880,786432,0.8590020627584346,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_330,test,Full_c030_empty_water_c010,480515,16421,42640,246856,523155,496936,786432,0.8905418328465313,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_332,test,Meta_water_c050_default,251185,738,92419,442090,343604,251923,786432,0.7294637308257488,Brazil | 2023 | Rio Grande do Sul Floods
+aiflood_332,test,water_T_c030,251185,738,92419,442090,343604,251923,786432,0.7294637308257488,Brazil | 2023 | Rio Grande do Sul Floods
+aiflood_332,test,flood_water_T_c030,250842,989,92762,441839,343604,251831,786432,0.7279370155516798,Brazil | 2023 | Rio Grande do Sul Floods
+aiflood_332,test,Text_OR_c030,253844,1043,89760,441785,343604,254887,786432,0.7365333225009938,Brazil | 2023 | Rio Grande do Sul Floods
+aiflood_332,test,Full_c030_empty_water_c010,291066,11235,52538,431593,343604,302301,786432,0.8202762379558053,Brazil | 2023 | Rio Grande do Sul Floods
+aiflood_340,test,Meta_water_c050_default,257228,29,134381,394794,391609,257257,786432,0.6568004126259454,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_340,test,water_T_c030,263289,153,128320,394670,391609,263442,786432,0.6720636508900812,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_340,test,flood_water_T_c030,260393,174,131216,394649,391609,260567,786432,0.6646357805213601,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_340,test,Text_OR_c030,264596,175,127013,394648,391609,264771,786432,0.6753619341269679,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_340,test,Full_c030_empty_water_c010,306762,1988,84847,392835,391609,308750,786432,0.7793809404035091,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_344,test,Meta_water_c050_default,98516,56,94045,593815,192561,98572,786432,0.5114605668243197,Brazil | 2024 | Rio Branco Floods
+aiflood_344,test,water_T_c030,164749,2442,27812,591429,192561,167191,786432,0.8448536689179141,Brazil | 2024 | Rio Branco Floods
+aiflood_344,test,flood_water_T_c030,167796,3266,24765,590605,192561,171062,786432,0.8568583494615145,Brazil | 2024 | Rio Branco Floods
+aiflood_344,test,Text_OR_c030,167991,3284,24570,590587,192561,171275,786432,0.8577752814725931,Brazil | 2024 | Rio Branco Floods
+aiflood_344,test,Full_c030_empty_water_c010,173452,7258,19109,586613,192561,180710,786432,0.8680455812510322,Brazil | 2024 | Rio Branco Floods
+aiflood_349,test,Meta_water_c050_default,206920,922,93547,485043,300467,207842,786432,0.6865545856019961,Brazil | 2024 | Brasiléia Floods
+aiflood_349,test,water_T_c030,224005,3730,76462,482235,300467,227735,786432,0.7363813581330519,Brazil | 2024 | Brasiléia Floods
+aiflood_349,test,flood_water_T_c030,222093,4025,78374,481940,300467,226118,786432,0.7293886210475152,Brazil | 2024 | Brasiléia Floods
+aiflood_349,test,Text_OR_c030,225976,4373,74491,481592,300467,230349,786432,0.7412937934654245,Brazil | 2024 | Brasiléia Floods
+aiflood_349,test,Full_c030_empty_water_c010,245428,12250,55039,473715,300467,257678,786432,0.7848246177854098,Brazil | 2024 | Brasiléia Floods
+aiflood_352,test,Meta_water_c050_default,96521,1278,26903,661730,123424,97799,786432,0.774013247582236,Kenya | 2024 | Dadaab refugee camps Floods
+aiflood_352,test,water_T_c030,98406,5416,25018,657592,123424,103822,786432,0.763784538963055,Kenya | 2024 | Dadaab refugee camps Floods
+aiflood_352,test,flood_water_T_c030,98146,5543,25278,657465,123424,103689,786432,0.7610163840362263,Kenya | 2024 | Dadaab refugee camps Floods
+aiflood_352,test,Text_OR_c030,99019,5649,24405,657359,123424,104668,786432,0.7671550208021817,Kenya | 2024 | Dadaab refugee camps Floods
+aiflood_352,test,Full_c030_empty_water_c010,103396,8390,20028,654618,123424,111786,786432,0.7844083329540109,Kenya | 2024 | Dadaab refugee camps Floods
+aiflood_354,test,Meta_water_c050_default,0,0,139287,647145,139287,0,786432,0.0,Kenya | 2024 | Maasai Mara national reserve Floods
+aiflood_354,test,water_T_c030,118425,12326,20862,634819,139287,130751,786432,0.7811005652549583,Kenya | 2024 | Maasai Mara national reserve Floods
+aiflood_354,test,flood_water_T_c030,121250,15843,18037,631302,139287,137093,786432,0.7816025269129118,Kenya | 2024 | Maasai Mara national reserve Floods
+aiflood_354,test,Text_OR_c030,121871,16337,17416,630808,139287,138208,786432,0.7831118593533131,Kenya | 2024 | Maasai Mara national reserve Floods
+aiflood_354,test,Full_c030_empty_water_c010,125047,19542,14240,627603,139287,144589,786432,0.7873058446505361,Kenya | 2024 | Maasai Mara national reserve Floods
+aiflood_359,test,Meta_water_c050_default,223224,850,111339,451019,334563,224074,786432,0.6655198218315926,Somalia | 2024 | Beledweyne Floods
+aiflood_359,test,water_T_c030,223224,850,111339,451019,334563,224074,786432,0.6655198218315926,Somalia | 2024 | Beledweyne Floods
+aiflood_359,test,flood_water_T_c030,231397,1203,103166,450666,334563,232600,786432,0.6891614993775427,Somalia | 2024 | Beledweyne Floods
+aiflood_359,test,Text_OR_c030,232601,1276,101962,450593,334563,233877,786432,0.6925967502285322,Somalia | 2024 | Beledweyne Floods
+aiflood_359,test,Full_c030_empty_water_c010,256369,7926,78194,443943,334563,264295,786432,0.7485466686521319,Somalia | 2024 | Beledweyne Floods
+aiflood_360,test,Meta_water_c050_default,0,0,206226,580206,206226,0,786432,0.0,Somalia | 2023 | Beledweyne Floods
+aiflood_360,test,water_T_c030,146398,6198,59828,574008,206226,152596,786432,0.6891782472790269,Somalia | 2023 | Beledweyne Floods
+aiflood_360,test,flood_water_T_c030,153239,9684,52987,570522,206226,162923,786432,0.7097355379556297,Somalia | 2023 | Beledweyne Floods
+aiflood_360,test,Text_OR_c030,154649,9829,51577,570377,206226,164478,786432,0.7157853324384995,Somalia | 2023 | Beledweyne Floods
+aiflood_360,test,Full_c030_empty_water_c010,175691,30868,30535,549338,206226,206559,786432,0.741018330282504,Somalia | 2023 | Beledweyne Floods
+aiflood_364,test,Meta_water_c050_default,316092,1949,70260,398131,386352,318041,786432,0.8140385937713269,Ethiopia | 2024 | Silte Zone Floods
+aiflood_364,test,water_T_c030,324933,2382,61419,397698,386352,327315,786432,0.8358749170383861,Ethiopia | 2024 | Silte Zone Floods
+aiflood_364,test,flood_water_T_c030,335287,4159,51065,395921,386352,339446,786432,0.8585852895308967,Ethiopia | 2024 | Silte Zone Floods
+aiflood_364,test,Text_OR_c030,336602,4240,49750,395840,386352,340842,786432,0.8617739226609864,Ethiopia | 2024 | Silte Zone Floods
+aiflood_364,test,Full_c030_empty_water_c010,357910,18449,28442,381631,386352,376359,786432,0.8841628355661176,Ethiopia | 2024 | Silte Zone Floods
+aiflood_367,test,Meta_water_c050_default,0,0,250444,535988,250444,0,786432,0.0,Somalia | 2023 | Luuq Floods
+aiflood_367,test,water_T_c030,3198,1063,247246,534925,250444,4261,786432,0.0127153518589939,Somalia | 2023 | Luuq Floods
+aiflood_367,test,flood_water_T_c030,220836,30797,29608,505191,250444,251633,786432,0.7852197937000651,Somalia | 2023 | Luuq Floods
+aiflood_367,test,Text_OR_c030,220836,30799,29608,505189,250444,251635,786432,0.7852142097758877,Somalia | 2023 | Luuq Floods
+aiflood_367,test,Full_c030_empty_water_c010,237606,55737,12838,480251,250444,293343,786432,0.7760311711046733,Somalia | 2023 | Luuq Floods
+aiflood_376,test,Meta_water_c050_default,0,0,299681,486751,299681,0,786432,0.0,Nigeria | 2024 | Maiduguri Floods
+aiflood_376,test,water_T_c030,199297,5474,100384,481277,299681,204771,786432,0.6531008831577395,Nigeria | 2024 | Maiduguri Floods
+aiflood_376,test,flood_water_T_c030,198907,5892,100774,480859,299681,204799,786432,0.6509312013823211,Nigeria | 2024 | Maiduguri Floods
+aiflood_376,test,Text_OR_c030,201506,6117,98175,480634,299681,207623,786432,0.6589513338870758,Nigeria | 2024 | Maiduguri Floods
+aiflood_376,test,Full_c030_empty_water_c010,212211,7938,87470,478813,299681,220149,786432,0.6898501067879422,Nigeria | 2024 | Maiduguri Floods
+aiflood_381,test,Meta_water_c050_default,295581,3211,96781,390859,392362,298792,786432,0.7472223837319534,Cameroon | 2023 | Buea Floods
+aiflood_381,test,water_T_c030,309716,4194,82646,389876,392362,313910,786432,0.781014535147621,Cameroon | 2023 | Buea Floods
+aiflood_381,test,flood_water_T_c030,301856,3748,90506,390322,392362,305604,786432,0.7620509454444473,Cameroon | 2023 | Buea Floods
+aiflood_381,test,Text_OR_c030,314041,4765,78321,389305,392362,318806,786432,0.790782293825401,Cameroon | 2023 | Buea Floods
+aiflood_381,test,Full_c030_empty_water_c010,337935,12730,54427,381340,392362,350665,786432,0.8342179060559083,Cameroon | 2023 | Buea Floods
+aiflood_391,test,Meta_water_c050_default,0,0,266243,520189,266243,0,786432,0.0,Chad | 2024 | Koukou Angarana Floods
+aiflood_391,test,water_T_c030,139140,3376,127103,516813,266243,142516,786432,0.5160615535255305,Chad | 2024 | Koukou Angarana Floods
+aiflood_391,test,flood_water_T_c030,137153,7212,129090,512977,266243,144365,786432,0.5015560147007735,Chad | 2024 | Koukou Angarana Floods
+aiflood_391,test,Text_OR_c030,147965,7593,118278,512596,266243,155558,786432,0.5403416643538468,Chad | 2024 | Koukou Angarana Floods
+aiflood_391,test,Full_c030_empty_water_c010,171363,12600,94880,507589,266243,183963,786432,0.6145501231876002,Chad | 2024 | Koukou Angarana Floods
+aiflood_397,test,Meta_water_c050_default,263116,1352,66744,455220,329860,264468,786432,0.7944035844111929,"Congo, Democratic Republic of the | 2024 | Kinshasa Floods"
+aiflood_397,test,water_T_c030,263116,1352,66744,455220,329860,264468,786432,0.7944035844111929,"Congo, Democratic Republic of the | 2024 | Kinshasa Floods"
+aiflood_397,test,flood_water_T_c030,264743,1302,65117,455270,329860,266045,786432,0.7994365295535115,"Congo, Democratic Republic of the | 2024 | Kinshasa Floods"
+aiflood_397,test,Text_OR_c030,266664,1416,63196,455156,329860,268080,786432,0.8049602144435456,"Congo, Democratic Republic of the | 2024 | Kinshasa Floods"
+aiflood_397,test,Full_c030_empty_water_c010,281267,3024,48593,453548,329860,284291,786432,0.8449399790918157,"Congo, Democratic Republic of the | 2024 | Kinshasa Floods"
+aiflood_404,test,Meta_water_c050_default,9578,27,247733,529094,257311,9605,786432,0.0372195322882745,Australia | 2023 | Burketown Floods
+aiflood_404,test,water_T_c030,129255,1789,128056,527332,257311,131044,786432,0.4988614434581243,Australia | 2023 | Burketown Floods
+aiflood_404,test,flood_water_T_c030,134559,2637,122752,526484,257311,137196,786432,0.517638143013218,Australia | 2023 | Burketown Floods
+aiflood_404,test,Text_OR_c030,135255,2651,122056,526470,257311,137906,786432,0.5202875804925335,Australia | 2023 | Burketown Floods
+aiflood_404,test,Full_c030_empty_water_c010,172254,11008,85057,518113,257311,183262,786432,0.6419746644851837,Australia | 2023 | Burketown Floods
+aiflood_406,test,Meta_water_c050_default,0,0,324433,461999,324433,0,786432,0.0,Australia | 2023 | Burketown Floods
+aiflood_406,test,water_T_c030,0,0,324433,461999,324433,0,786432,0.0,Australia | 2023 | Burketown Floods
+aiflood_406,test,flood_water_T_c030,0,0,324433,461999,324433,0,786432,0.0,Australia | 2023 | Burketown Floods
+aiflood_406,test,Text_OR_c030,0,0,324433,461999,324433,0,786432,0.0,Australia | 2023 | Burketown Floods
+aiflood_406,test,Full_c030_empty_water_c010,42888,64,281545,461935,324433,42952,786432,0.1321676317500624,Australia | 2023 | Burketown Floods
+aiflood_407,test,Meta_water_c050_default,185918,3171,85333,512010,271251,189089,786432,0.6774894141140287,Australia | 2023 | Brisbane Floods
+aiflood_407,test,water_T_c030,187316,4005,83935,511176,271251,191321,786432,0.6805155927572878,Australia | 2023 | Brisbane Floods
+aiflood_407,test,flood_water_T_c030,187336,4438,83915,510743,271251,191774,786432,0.6795193134292626,Australia | 2023 | Brisbane Floods
+aiflood_407,test,Text_OR_c030,190178,4988,81073,510193,271251,195166,786432,0.6884545628966221,Australia | 2023 | Brisbane Floods
+aiflood_407,test,Full_c030_empty_water_c010,210730,9623,60521,505558,271251,220353,786432,0.7502652434899635,Australia | 2023 | Brisbane Floods
+aiflood_410,test,Meta_water_c050_default,233602,11450,63670,477710,297272,245052,786432,0.756674289490221,Australia | 2023 | Tirranna Roadhouse Floods
+aiflood_410,test,water_T_c030,233602,11450,63670,477710,297272,245052,786432,0.756674289490221,Australia | 2023 | Tirranna Roadhouse Floods
+aiflood_410,test,flood_water_T_c030,234702,14518,62570,474642,297272,249220,786432,0.752756663138651,Australia | 2023 | Tirranna Roadhouse Floods
+aiflood_410,test,Text_OR_c030,237763,16167,59509,472993,297272,253930,786432,0.7585622720848395,Australia | 2023 | Tirranna Roadhouse Floods
+aiflood_410,test,Full_c030_empty_water_c010,257481,71295,39791,417865,297272,328776,786432,0.698600254499182,Australia | 2023 | Tirranna Roadhouse Floods
+aiflood_417,test,Meta_water_c050_default,247381,48307,97392,393352,344773,295688,786432,0.6293400834435738,Australia | 2024 | Port Fairy Floods
+aiflood_417,test,water_T_c030,286059,51024,58714,390635,344773,337083,786432,0.7227417085020856,Australia | 2024 | Port Fairy Floods
+aiflood_417,test,flood_water_T_c030,285133,27244,59640,414415,344773,312377,786432,0.7664515331288624,Australia | 2024 | Port Fairy Floods
+aiflood_417,test,Text_OR_c030,289536,52187,55237,389472,344773,341723,786432,0.7293833131801692,Australia | 2024 | Port Fairy Floods
+aiflood_417,test,Full_c030_empty_water_c010,292708,54551,52065,387108,344773,347259,786432,0.7330087848463904,Australia | 2024 | Port Fairy Floods
+aiflood_422,test,Meta_water_c050_default,0,0,293915,492517,293915,0,786432,0.0,Australia | 2023 | Beringarra Floods
+aiflood_422,test,water_T_c030,0,0,293915,492517,293915,0,786432,0.0,Australia | 2023 | Beringarra Floods
+aiflood_422,test,flood_water_T_c030,0,0,293915,492517,293915,0,786432,0.0,Australia | 2023 | Beringarra Floods
+aiflood_422,test,Text_OR_c030,0,0,293915,492517,293915,0,786432,0.0,Australia | 2023 | Beringarra Floods
+aiflood_422,test,Full_c030_empty_water_c010,0,0,293915,492517,293915,0,786432,0.0,Australia | 2023 | Beringarra Floods
+aiflood_424,test,Meta_water_c050_default,201306,2463,79202,503461,280508,203769,786432,0.7114015217107054,Australia | 2023 | Fitzroy Crossing Floods
+aiflood_424,test,water_T_c030,201306,2463,79202,503461,280508,203769,786432,0.7114015217107054,Australia | 2023 | Fitzroy Crossing Floods
+aiflood_424,test,flood_water_T_c030,203570,3046,76938,502878,280508,206616,786432,0.7179232174471176,Australia | 2023 | Fitzroy Crossing Floods
+aiflood_424,test,Text_OR_c030,204726,3083,75782,502841,280508,207809,786432,0.7219058432742929,Australia | 2023 | Fitzroy Crossing Floods
+aiflood_424,test,Full_c030_empty_water_c010,221849,7627,58659,498297,280508,229476,786432,0.7699481145990594,Australia | 2023 | Fitzroy Crossing Floods
+aiflood_425,test,Meta_water_c050_default,226524,2814,107708,449386,334232,229338,786432,0.6720863027598607,Australia | 2024 | Lansdowne Floods
+aiflood_425,test,water_T_c030,231116,3867,103116,448333,334232,234983,786432,0.6835749292367028,Australia | 2024 | Lansdowne Floods
+aiflood_425,test,flood_water_T_c030,225517,2861,108715,449339,334232,228378,786432,0.669005289341517,Australia | 2024 | Lansdowne Floods
+aiflood_425,test,Text_OR_c030,232039,3966,102193,448234,334232,236005,786432,0.6861039982495462,Australia | 2024 | Lansdowne Floods
+aiflood_425,test,Full_c030_empty_water_c010,252489,6847,81743,445353,334232,259336,786432,0.7402654516988733,Australia | 2024 | Lansdowne Floods
+aiflood_433,test,Meta_water_c050_default,0,0,263158,523274,263158,0,786432,0.0,Australia | 2023 | Kimberley Floods
+aiflood_433,test,water_T_c030,189547,22195,73611,501079,263158,211742,786432,0.664254449751711,Australia | 2023 | Kimberley Floods
+aiflood_433,test,flood_water_T_c030,206051,34613,57107,488661,263158,240664,786432,0.6919780636798076,Australia | 2023 | Kimberley Floods
+aiflood_433,test,Text_OR_c030,206306,34640,56852,488634,263158,240946,786432,0.6927716102861672,Australia | 2023 | Kimberley Floods
+aiflood_433,test,Full_c030_empty_water_c010,217365,39665,45793,483609,263158,257030,786432,0.7177955439316036,Australia | 2023 | Kimberley Floods
+aiflood_434,test,Meta_water_c050_default,285177,184,51545,449526,336722,285361,786432,0.8464586561236666,Australia | 2023 | Kalumburu Floods
+aiflood_434,test,water_T_c030,285177,184,51545,449526,336722,285361,786432,0.8464586561236666,Australia | 2023 | Kalumburu Floods
+aiflood_434,test,flood_water_T_c030,288611,347,48111,449363,336722,288958,786432,0.856237150257069,Australia | 2023 | Kalumburu Floods
+aiflood_434,test,Text_OR_c030,288885,348,47837,449362,336722,289233,786432,0.8570474975524371,Australia | 2023 | Kalumburu Floods
+aiflood_434,test,Full_c030_empty_water_c010,298301,2434,38421,447276,336722,300735,786432,0.8795392090955194,Australia | 2023 | Kalumburu Floods
+aiflood_435,test,Meta_water_c050_default,32966,600,308537,444329,341503,33566,786432,0.096362791323081,Australia | 2023 | Fitzroy River Floods
+aiflood_435,test,water_T_c030,261402,37505,80101,407424,341503,298907,786432,0.6897004812563323,Australia | 2023 | Fitzroy River Floods
+aiflood_435,test,flood_water_T_c030,281650,62747,59853,382182,341503,344397,786432,0.6967223252937539,Australia | 2023 | Fitzroy River Floods
+aiflood_435,test,Text_OR_c030,285476,64259,56027,380670,341503,349735,786432,0.7035552861036766,Australia | 2023 | Fitzroy River Floods
+aiflood_435,test,Full_c030_empty_water_c010,298412,77903,43091,367026,341503,376315,786432,0.7115110418067457,Australia | 2023 | Fitzroy River Floods
+aiflood_439,test,Meta_water_c050_default,0,0,249640,536792,249640,0,786432,0.0,Australia | 2024 | Jandowae Floods
+aiflood_439,test,water_T_c030,0,0,249640,536792,249640,0,786432,0.0,Australia | 2024 | Jandowae Floods
+aiflood_439,test,flood_water_T_c030,0,0,249640,536792,249640,0,786432,0.0,Australia | 2024 | Jandowae Floods
+aiflood_439,test,Text_OR_c030,0,0,249640,536792,249640,0,786432,0.0,Australia | 2024 | Jandowae Floods
+aiflood_439,test,Full_c030_empty_water_c010,201275,65511,48365,471281,249640,266786,786432,0.6386621016592047,Australia | 2024 | Jandowae Floods
+aiflood_461,test,Meta_water_c050_default,371027,2016,123262,290127,494289,373043,786432,0.7475786058975832,Mexico | 2024 | Acapulco Floods
+aiflood_461,test,water_T_c030,371027,2016,123262,290127,494289,373043,786432,0.7475786058975832,Mexico | 2024 | Acapulco Floods
+aiflood_461,test,flood_water_T_c030,384990,10116,109299,282027,494289,395106,786432,0.7632557171320665,Mexico | 2024 | Acapulco Floods
+aiflood_461,test,Text_OR_c030,388229,10349,106060,281794,494289,398578,786432,0.7693217712498861,Mexico | 2024 | Acapulco Floods
+aiflood_461,test,Full_c030_empty_water_c010,414377,16352,79912,275791,494289,430729,786432,0.8114839975638463,Mexico | 2024 | Acapulco Floods
+aiflood_462,test,Meta_water_c050_default,0,0,337993,448439,337993,0,786432,0.0,Honduras | 2024 | Potrerillos Floods
+aiflood_462,test,water_T_c030,215265,910,122728,447529,337993,216175,786432,0.6351817481698303,Honduras | 2024 | Potrerillos Floods
+aiflood_462,test,flood_water_T_c030,217450,1422,120543,447017,337993,218872,786432,0.6406611375454827,Honduras | 2024 | Potrerillos Floods
+aiflood_462,test,Text_OR_c030,220319,1448,117674,446991,337993,221767,786432,0.6490641967234365,Honduras | 2024 | Potrerillos Floods
+aiflood_462,test,Full_c030_empty_water_c010,258656,5209,79337,443230,337993,263865,786432,0.7536552817291274,Honduras | 2024 | Potrerillos Floods
+aiflood_465,test,Meta_water_c050_default,362919,5274,124487,293752,487406,368193,786432,0.7366221482503856,Russia | 2024 | Orenburg Floods
+aiflood_465,test,water_T_c030,362919,5274,124487,293752,487406,368193,786432,0.7366221482503856,Russia | 2024 | Orenburg Floods
+aiflood_465,test,flood_water_T_c030,380507,7630,106899,291396,487406,388137,786432,0.7686451086385636,Russia | 2024 | Orenburg Floods
+aiflood_465,test,Text_OR_c030,382036,7645,105370,291381,487406,389681,786432,0.7717103894346239,Russia | 2024 | Orenburg Floods
+aiflood_465,test,Full_c030_empty_water_c010,420614,18271,66792,280755,487406,438885,786432,0.8317839253120075,Russia | 2024 | Orenburg Floods
+aiflood_468,test,Meta_water_c050_default,266925,3698,96644,419165,363569,270623,786432,0.7267873236637106,Nigeria | 2024 | Adaha Floods
+aiflood_468,test,water_T_c030,284305,3716,79264,419147,363569,288021,786432,0.7740719060130417,Nigeria | 2024 | Adaha Floods
+aiflood_468,test,flood_water_T_c030,291497,7303,72072,415560,363569,298800,786432,0.7859773722470286,Nigeria | 2024 | Adaha Floods
+aiflood_468,test,Text_OR_c030,291908,7313,71661,415550,363569,299221,786432,0.7870643493078661,Nigeria | 2024 | Adaha Floods
+aiflood_468,test,Full_c030_empty_water_c010,299407,8684,64162,414179,363569,308091,786432,0.8043105092504291,Nigeria | 2024 | Adaha Floods

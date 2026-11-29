@@ -1,0 +1,322 @@
+{
+  "dataset": "AIFloodSense",
+  "archive_path": "AIFloodSense.zip",
+  "archive_sha256": "08e8f31db3dec61160c9daed31dd8b0c1545fb29d5645aebd71c624795804d2f",
+  "archive_bytes": 57324327,
+  "extraction": {
+    "members": 952,
+    "expanded_bytes": 57630574,
+    "crc_ok": true
+  },
+  "source_root": "<PROJECT_ROOT>/outputs/aifloodsense_e20_v1_fix1/prepared/data/AIFloodSense",
+  "source_root_relative_to_output": "data/AIFloodSense",
+  "manifest_path_base": "directory containing manifest CSV",
+  "splits": {
+    "train": {
+      "images": 376,
+      "masks": 376,
+      "metadata_rows": 376,
+      "image_without_mask": [],
+      "mask_without_image": [],
+      "image_without_metadata": [],
+      "metadata_without_image": []
+    },
+    "test": {
+      "images": 94,
+      "masks": 94,
+      "metadata_rows": 94,
+      "image_without_mask": [],
+      "mask_without_image": [],
+      "image_without_metadata": [],
+      "metadata_without_image": []
+    }
+  },
+  "vqa_csv": {
+    "train": {
+      "rows": 251,
+      "unique_image_ids": 251,
+      "without_segmentation_image": [],
+      "note": "VQA annotations cover a subset; not required for binary flood segmentation"
+    },
+    "test": {
+      "rows": 43,
+      "unique_image_ids": 43,
+      "without_segmentation_image": [
+        "033",
+        "277",
+        "278",
+        "411",
+        "412"
+      ],
+      "note": "VQA annotations cover a subset; not required for binary flood segmentation"
+    }
+  },
+  "n_valid_pairs": 470,
+  "bad_files_or_metadata": [],
+  "dimensions": {
+    "1024x768": 470
+  },
+  "modes": {
+    "image:RGB": 470,
+    "mask:L": 470
+  },
+  "label_values": {
+    "0": "background",
+    "85": "building",
+    "170": "sky",
+    "255": "flood"
+  },
+  "total_class_pixels": {
+    "0": 138395512,
+    "85": 36971062,
+    "170": 22942702,
+    "255": 171313764
+  },
+  "binary_gt_rule": "mask == 255, all other author classes negative; saved as 0/255 PNG",
+  "image_file_duplicates": [],
+  "image_decoded_pixel_duplicates": [],
+  "mask_file_duplicates": [
+    {
+      "sha256": "5584d512dfe2a2ea607c8afea16ff989088862c23ab9cc73ba9f20166acf2aa5",
+      "samples": [
+        "aiflood_076",
+        "aiflood_090"
+      ],
+      "splits": [
+        "train"
+      ],
+      "cross_split": false
+    }
+  ],
+  "perceptual_duplicate_screen": {
+    "method": "256-bit grayscale horizontal dHash",
+    "max_distance": 12,
+    "interpretation": "Candidates for visual review; not automatically removed",
+    "candidates": [
+      {
+        "first": "076",
+        "second": "090",
+        "distance_of_256": 6,
+        "first_split": "train",
+        "second_split": "train",
+        "cross_split": false
+      },
+      {
+        "first": "189",
+        "second": "252",
+        "distance_of_256": 8,
+        "first_split": "train",
+        "second_split": "train",
+        "cross_split": false
+      },
+      {
+        "first": "395",
+        "second": "468",
+        "distance_of_256": 4,
+        "first_split": "train",
+        "second_split": "test",
+        "cross_split": true
+      }
+    ]
+  },
+  "source_url_duplicates": [
+    {
+      "source_url": "https://www.theguardian.com/world/2023/nov/15/state-of-emergency-declared-in-parts-of-france-after-record-rainfall",
+      "sample_ids": [
+        "aiflood_192",
+        "aiflood_193"
+      ],
+      "splits": [
+        "train"
+      ]
+    },
+    {
+      "source_url": "https://www.cbc.ca/news/world/flood-heavy-rain-europe-1.7075869",
+      "sample_ids": [
+        "aiflood_194",
+        "aiflood_196",
+        "aiflood_197"
+      ],
+      "splits": [
+        "train"
+      ]
+    },
+    {
+      "source_url": "https://www.newschannel10.com/gallery/2023/06/08/olsen-blvd-businesses-impacted-by-flooding/",
+      "sample_ids": [
+        "aiflood_242",
+        "aiflood_243",
+        "aiflood_244",
+        "aiflood_245",
+        "aiflood_246"
+      ],
+      "splits": [
+        "train"
+      ]
+    },
+    {
+      "source_url": "https://wayemason.ca/2023/07/22/flood-impacts-update-2-jul-22-3pm/",
+      "sample_ids": [
+        "aiflood_262",
+        "aiflood_263"
+      ],
+      "splits": [
+        "train"
+      ]
+    },
+    {
+      "source_url": "https://www.ktiv.com/2024/06/22/gallery-continued-flooding-siouxland-area-6222024/",
+      "sample_ids": [
+        "aiflood_275",
+        "aiflood_276",
+        "aiflood_277",
+        "aiflood_278",
+        "aiflood_279",
+        "aiflood_280",
+        "aiflood_281",
+        "aiflood_282",
+        "aiflood_283",
+        "aiflood_284",
+        "aiflood_285",
+        "aiflood_286",
+        "aiflood_287",
+        "aiflood_288",
+        "aiflood_289",
+        "aiflood_290",
+        "aiflood_291",
+        "aiflood_292",
+        "aiflood_293",
+        "aiflood_294"
+      ],
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "source_url": "https://www.nytimes.com/2023/09/06/world/americas/brazil-cyclone-floods-rio-grande-do-sol.html",
+      "sample_ids": [
+        "aiflood_316",
+        "aiflood_317"
+      ],
+      "splits": [
+        "train"
+      ]
+    },
+    {
+      "source_url": "https://ethiopia.me.uk/rising-waters-in-ethiopias-silte-zone-a-call-for-urgent-humanitarian-response/",
+      "sample_ids": [
+        "aiflood_364",
+        "aiflood_365",
+        "aiflood_366"
+      ],
+      "splits": [
+        "test",
+        "train"
+      ]
+    }
+  ],
+  "countries": 64,
+  "continents": 6,
+  "event_key_definition": "COUNTRY | YEAR | FLOOD_NAME exact normalized strings, not an author-supplied unique event ID",
+  "event_key_counts": {
+    "all": 230,
+    "train": 196,
+    "test": 68,
+    "shared_train_test": 34,
+    "test_images_in_shared_events": 60
+  },
+  "water_coverage": {
+    "all": {
+      "n": 470,
+      "positive": 470,
+      "empty_gt": 0,
+      "min": 0.08601125081380208,
+      "median": 0.4380950927734375,
+      "mean": 0.46348237382604723,
+      "max": 0.9694798787434896,
+      "lt_1pct": 0,
+      "lt_5pct": 0,
+      "lt_10pct": 1,
+      "quantiles": {
+        "0.05": 0.2112391789754232,
+        "0.25": 0.33511829376220703,
+        "0.5": 0.4380950927734375,
+        "0.75": 0.5828396479288737,
+        "0.95": 0.7743632634480793
+      }
+    },
+    "train": {
+      "n": 376,
+      "positive": 376,
+      "empty_gt": 0,
+      "min": 0.13652165730794272,
+      "median": 0.4534104665120443,
+      "mean": 0.4754101435343425,
+      "max": 0.9694798787434896,
+      "lt_1pct": 0,
+      "lt_5pct": 0,
+      "lt_10pct": 0,
+      "quantiles": {
+        "0.05": 0.21504338582356772,
+        "0.25": 0.34635766347249347,
+        "0.5": 0.4534104665120443,
+        "0.75": 0.5980062484741211,
+        "0.95": 0.7960834503173828
+      }
+    },
+    "test": {
+      "n": 94,
+      "positive": 94,
+      "empty_gt": 0,
+      "min": 0.08601125081380208,
+      "median": 0.4156366984049479,
+      "mean": 0.41577129499286625,
+      "max": 0.8094584147135416,
+      "lt_1pct": 0,
+      "lt_5pct": 0,
+      "lt_10pct": 1,
+      "quantiles": {
+        "0.05": 0.1752264658610026,
+        "0.25": 0.3252197901407878,
+        "0.5": 0.4156366984049479,
+        "0.75": 0.49042828877766925,
+        "0.95": 0.6719528834025064
+      }
+    }
+  },
+  "smoke_selection": {
+    "seed": 20261119,
+    "split": "train",
+    "n": 24,
+    "method": "balanced random sampling from environment x sky strata; chosen without model predictions",
+    "ids": [
+      "413",
+      "449",
+      "210",
+      "022",
+      "234",
+      "394",
+      "238",
+      "443",
+      "016",
+      "207",
+      "366",
+      "452",
+      "135",
+      "229",
+      "026",
+      "383",
+      "420",
+      "274",
+      "152",
+      "466",
+      "287",
+      "285",
+      "109",
+      "028"
+    ]
+  },
+  "status": "PASS",
+  "predictions_produced": false
+}

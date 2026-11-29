@@ -1,0 +1,62 @@
+[
+  {
+    "file": "Fig3_Paired_Per_Image.csv",
+    "source": "english_20261127/source/package/Sources/figure_work/fig3_4/Fig3_Paired_Per_Image.csv",
+    "sha256": "76559895358dff00c26ed5cbf3482a68adb983975868cba6ba9e20ae557402cf",
+    "bytes": 19130
+  },
+  {
+    "file": "Fig3_Event_Cluster_CI.csv",
+    "source": "english_20261127/source/package/Sources/figure_work/fig3_4/Fig3_Event_Cluster_CI.csv",
+    "sha256": "59258be6c4a55f709ac7daabaa0bb3f68e4177602e90a4956b8e03c945b79a42",
+    "bytes": 441
+  },
+  {
+    "file": "source_test_94_counts.csv",
+    "source": "english_20261127/source/package/Sources/figure_work/fig3_4/source_test_94_counts.csv",
+    "sha256": "60848a0ecbbff36fc9e44d90ebf4d96cb76db96f7aec94c14cdfaefb675f2137",
+    "bytes": 64906
+  },
+  {
+    "file": "Fig4_Pixel_Partition_By_Image.csv",
+    "source": "english_20261127/source/package/Sources/figure_work/fig3_4/Fig4_Pixel_Partition_By_Image.csv",
+    "sha256": "7e839b6104117cfceaa96fc7e4b4587f4b4bdc8e684c1323b5bfb31ddb6bcf27",
+    "bytes": 12215
+  },
+  {
+    "file": "Fig4_Pixel_Composition.csv",
+    "source": "english_20261127/source/package/Sources/figure_work/fig3_4/Fig4_Pixel_Composition.csv",
+    "sha256": "dca1ee022f78061eaafe65060675c6d680214bc56ecabc122a2d6db0459e2fc1",
+    "bytes": 352
+  },
+  {
+    "file": "Fig4_Exceedance_Curves.csv",
+    "source": "english_20261127/source/package/Sources/figure_work/fig3_4/Fig4_Exceedance_Curves.csv",
+    "sha256": "d4f05a33e12790fb5b104995d439e52a9e473ca45e4e343942720bf7f5322933",
+    "bytes": 9749
+  },
+  {
+    "file": "Fig6_source_paired.csv",
+    "source": "english_20261127/source/package/Sources/figure_work/fig6_7/Fig6_source_paired.csv",
+    "sha256": "12411845a9026de5114aa51030491a2256d930f96b2d466a0337ef0d95dc67aa",
+    "bytes": 13863
+  },
+  {
+    "file": "Fig6_source_groups.csv",
+    "source": "english_20261127/source/package/Sources/figure_work/fig6_7/Fig6_source_groups.csv",
+    "sha256": "bc61ce30d91e73bc580ab62e11aa869c57c79a6f45ec76ad097b508164712bc1",
+    "bytes": 2880
+  },
+  {
+    "file": "Fig7_source_points.csv",
+    "source": "english_20261127/source/package/Sources/figure_work/fig6_7/Fig7_source_points.csv",
+    "sha256": "0c747c77127184a2d46f0aef52581a7b4bfce753fb4e3f140cbca4fc654d1e13",
+    "bytes": 697
+  },
+  {
+    "file": "Fig7_source_per_image.csv",
+    "source": "english_20261127/source/package/Sources/figure_work/fig6_7/Fig7_source_per_image.csv",
+    "sha256": "70034aa84482f1b9bcdaa9f65f07d74ead0f6a5d8b0be72b9c67c55a53e10fa8",
+    "bytes": 54049
+  }
+]

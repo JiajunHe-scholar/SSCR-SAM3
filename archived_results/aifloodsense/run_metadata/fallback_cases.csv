@@ -1,0 +1,22 @@
+﻿sample_id,split,fallback_triggered,fallback_recovered,fallback_recovered_nonempty,true_positive_restored,fp_only_recovery,after_tp,after_fp,before_iou,after_iou,delta_iou_pp,before_predicted_pixels,after_predicted_pixels,gt_pixels,environment,sky,continent,event_key
+aiflood_006,train,True,False,False,False,False,0,0,0.0,0.0,0.0,0,0,318543,Rural,With Sky,Asia,Pakistan | 2023 | Pakistan Monsoon Floods
+aiflood_017,train,True,True,True,True,False,126542,6792,0.0,0.8241308793456033,82.41308793456032,0,133334,146754,Urban/Peri-urban,With Sky,Asia,Nepal | 2024 | Nepal Heavy Rain Floods
+aiflood_085,train,True,True,True,True,False,418041,168,0.0,0.9698359560415086,96.98359560415086,0,418209,430875,Urban/Peri-urban,With Sky,Asia,Philippines | 2024 | Tropical Storm Kristine
+aiflood_113,train,True,True,True,True,False,229594,2156,0.0,0.7791907200575584,77.91907200575584,0,231750,292501,Urban/Peri-urban,No Sky,Europe,Slovenia | 2023 | Slovenia Floods
+aiflood_116,train,True,True,True,True,False,522257,869,0.0,0.8594743329597612,85.94743329597611,0,523126,606778,Urban/Peri-urban,No Sky,Europe,Slovenia | 2023 | Slovenia Floods
+aiflood_125,train,True,False,False,False,False,0,0,0.0,0.0,0.0,0,0,551893,Urban/Peri-urban,No Sky,Europe,Greece | 2023 | Daniel Flash Floods
+aiflood_142,test,True,True,True,True,False,339176,436,0.0,0.7007971304955102,70.07971304955102,0,339612,483550,Urban/Peri-urban,No Sky,Europe,Poland | 2024 | Poland Floods
+aiflood_176,train,True,False,False,False,False,0,0,0.0,0.0,0.0,0,0,442861,Urban/Peri-urban,No Sky,Europe,Hungary | 2024 | Venek Floods
+aiflood_182,train,True,False,False,False,False,0,0,0.0,0.0,0.0,0,0,762430,Rural,No Sky,Europe,Spain | 2024 | Spain Floods
+aiflood_220,test,True,True,True,True,False,378047,2568,0.0,0.8284000718733976,82.84000718733976,0,380615,453790,Urban/Peri-urban,No Sky,North America,United States | 2023 | California Atmospheric Rivers Floods
+aiflood_305,train,True,False,False,False,False,0,0,0.0,0.0,0.0,0,0,603002,Urban/Peri-urban,No Sky,South America,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_307,train,True,True,True,True,False,413991,15,0.0,0.9463300340594784,94.63300340594783,0,414006,437455,Urban/Peri-urban,No Sky,South America,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_313,test,True,False,False,False,False,0,0,0.0,0.0,0.0,0,0,343116,Urban/Peri-urban,No Sky,South America,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_315,train,True,False,False,False,False,0,0,0.0,0.0,0.0,0,0,325501,Urban/Peri-urban,No Sky,South America,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_327,train,True,False,False,False,False,0,0,0.0,0.0,0.0,0,0,540469,Rural,No Sky,South America,Peru | 2023 | Peru Floods
+aiflood_338,train,True,False,False,False,False,0,0,0.0,0.0,0.0,0,0,568420,Urban/Peri-urban,No Sky,South America,Brazil | 2024 | Rio Grande do Sul Floods
+aiflood_357,train,True,True,True,True,False,129563,17176,0.0,0.8444382165272989,84.4438216527299,0,146739,136255,Rural,No Sky,Africa,Somalia | 2023 | Baidoa Floods
+aiflood_400,train,True,True,True,True,False,182400,30817,0.0,0.53290482798919,53.290482798919,0,213217,311458,Rural,With Sky,Africa,Botswana | 2024 | Macatoo Camp Floods
+aiflood_406,test,True,True,True,True,False,42888,64,0.0,0.1321676317500624,13.21676317500624,0,42952,324433,Rural,No Sky,Oceania,Australia | 2023 | Burketown Floods
+aiflood_422,test,True,False,False,False,False,0,0,0.0,0.0,0.0,0,0,293915,Urban/Peri-urban,No Sky,Oceania,Australia | 2023 | Beringarra Floods
+aiflood_439,test,True,True,True,True,False,201275,65511,0.0,0.6386621016592047,63.866210165920464,0,266786,249640,Urban/Peri-urban,With Sky,Oceania,Australia | 2024 | Jandowae Floods

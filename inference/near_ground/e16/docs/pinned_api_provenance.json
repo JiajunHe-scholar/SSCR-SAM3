@@ -1,0 +1,31 @@
+{
+  "sam3_commit": "f92a5efc4001ebfe9d050d43e61f6fb10e02d73c",
+  "source_file_sha256": {
+    "sam3/model/sam3_image_processor.py": "d8738a0efb6138b01c0dc5deceffd29de9e675860a9a1ed3822b08766373333b",
+    "sam3/model/geometry_encoders.py": "7deb3ea1323cd8377fe5017fe9d1767598d583e0a4c989111c89a30679d10ec4",
+    "sam3/model_builder.py": "60cef72b1f7e4a2162d1c3f1ad2c0451bbbdc10e3484433a9aa2d016fed6b448"
+  },
+  "checkpoint_sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e",
+  "source_url": "https://github.com/facebookresearch/sam3",
+  "native_capabilities": [
+    "text concept prompts",
+    "positive normalized cxcywh geometric prompts",
+    "one full-image joint grounding pass",
+    "original-size mask interpolation"
+  ],
+  "our_workflow": "Connected-component box extraction, explicit two-pass orchestration, original-coordinate saving, seed union and task-specific parameter/prompt evaluation. No new model weights or network modules.",
+  "auto_box_workflow_reference": {
+    "authors": [
+      "陈佳佳",
+      "王启明",
+      "朱瑞虎",
+      "潘珂",
+      "卢向雨"
+    ],
+    "title": "基于SAM3两阶段迭代策略的裂缝高精度自动识别",
+    "journal": "计算机应用与软件",
+    "online_date": "2026-10-15",
+    "url": "https://link.cnki.net/urlid/31.1260.tp.20261014.1151.004",
+    "evidence": "User-provided PDF; publication text and workflow inspected."
+  }
+}

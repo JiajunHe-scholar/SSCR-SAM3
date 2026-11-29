@@ -1,0 +1,3 @@
+# Data preparation and validation; model runtimes are installed separately.
+numpy==2.0.2
+Pillow==11.3.0

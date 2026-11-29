@@ -1,0 +1,19 @@
+{
+  "sam3_commit": "f92a5efc4001ebfe9d050d43e61f6fb10e02d73c",
+  "checkpoint_sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e",
+  "helpers": {
+    "abcd_geometry.py": {
+      "sha256": "b7fafc79c694a85023e8e41140b75356af931041884876c562a33a2fd15ccc6b",
+      "same_as_uploaded_E19": true
+    },
+    "abcd_sam3_adapter.py": {
+      "sha256": "3b6b61bfa9284c5820e5f68cb6e8b3ba8df524984e53bae804a69a759de10c94",
+      "same_as_uploaded_E19": true
+    },
+    "roadwater_geometry.py": {
+      "sha256": "6bc97582c9bbf78a13f8ed9ea54bc52fae7a2c91c9dafcf2b45991d504115efb",
+      "same_as_uploaded_E19": true
+    }
+  },
+  "status": "existing pinned E19 adapter reused; real CUDA integration executes on user machine"
+}

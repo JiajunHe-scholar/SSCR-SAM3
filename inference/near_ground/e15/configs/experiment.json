@@ -1,0 +1,54 @@
+{
+  "sam3_commit": "f92a5efc4001ebfe9d050d43e61f6fb10e02d73c",
+  "checkpoint": "checkpoints/sam3/sam3.pt",
+  "checkpoint_bytes": 3450062241,
+  "checkpoint_sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e",
+  "resolution": 1008,
+  "precision": "bfloat16",
+  "seed": 20261112,
+  "compile": false,
+  "pixel_threshold": 0.5,
+  "experiment_id": "P1_E15_SEED_DIAGNOSTIC",
+  "phase": "post_E14_development_diagnostic",
+  "view_strategy": "full_image",
+  "evaluation_scope": "all_original_pixels",
+  "baseline_confidence_threshold": 0.3,
+  "variants": [
+    {
+      "id": "water_c010",
+      "prompt": "water",
+      "confidence_threshold": 0.1
+    },
+    {
+      "id": "flood_water_c010",
+      "prompt": "flood water",
+      "confidence_threshold": 0.1
+    },
+    {
+      "id": "puddle_c030",
+      "prompt": "puddle",
+      "confidence_threshold": 0.3
+    },
+    {
+      "id": "standing_water_c030",
+      "prompt": "standing water",
+      "confidence_threshold": 0.3
+    },
+    {
+      "id": "water_on_ground_c030",
+      "prompt": "water on ground",
+      "confidence_threshold": 0.3
+    }
+  ],
+  "selection_rule": "all35_WebCOOS_and_all26_Deepflood_with_empty_cached_Text_OR; prediction_only_no_GT_score",
+  "expected_baseline_counts": {
+    "hydroshare_deepflood_2024": 1040,
+    "hydroshare_webcoos_2024": 35
+  },
+  "expected_selected_counts": {
+    "hydroshare_deepflood_2024": 26,
+    "hydroshare_webcoos_2024": 35
+  },
+  "new_text_only": true,
+  "automatic_winner_selection": false
+}

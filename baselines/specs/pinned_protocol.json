@@ -1,0 +1,52 @@
+{
+  "scope": "Deepflood public-checkpoint transfer baselines; no target-data training",
+  "source": "Manuscript Supplementary Materials S3",
+  "unet": {
+    "checkpoint": "DiglisLock_fold1_best.pt",
+    "checkpoint_sha256": "2c8e2d27c7eecf03f7425532865d6adde923dce355be1d7850165c5266fe252c",
+    "doi": "10.5281/zenodo.18758987",
+    "author_code_commit": "cb8c337f2bd08767b9b19709e1283130a1550a65",
+    "architecture": "UNetResNet",
+    "backbone": "resnet50",
+    "normalization": "GroupNorm",
+    "mean": [
+      0.381,
+      0.38,
+      0.373
+    ],
+    "std": [
+      0.104,
+      0.103,
+      0.103
+    ],
+    "patch": 256,
+    "stride": 250,
+    "interior_border_crop": 3,
+    "fusion": "Gaussian-weighted logits",
+    "threshold": 0.5,
+    "dropout": "Original unconditional functional.dropout2d(p=0.2) retained",
+    "seed_rule": "first four bytes, big-endian, of SHA256(1729:sample_id)",
+    "passes_per_patch": 1
+  },
+  "deeplab": {
+    "checkpoint": "deeplabv3_xception_ade20k_train_2018_05_29.tar.gz",
+    "checkpoint_sha256": "519adbefa0604977065b040351146ab460664435649c8c32867a34f17e8e2b9c",
+    "model": "Google Xception-65 ADE20K frozen graph",
+    "input_long_side": 513,
+    "input_resize": "PIL LANCZOS",
+    "output_resize": "NEAREST to original grid",
+    "water_related_ids": [
+      22,
+      27,
+      61,
+      110,
+      114,
+      129
+    ],
+    "literal_water_ids": [
+      22
+    ]
+  },
+  "bundled_checkpoints": false,
+  "training_stage": false
+}

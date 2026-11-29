@@ -1,0 +1,42 @@
+[
+  {
+    "file": "e16_per_image.csv",
+    "source_archive": "roadwater_e16_fairprompts_20261115_170439_3980979_feedback.zip",
+    "source_member": "run/metrics_per_image.csv",
+    "source_member_sha256": "2c8f883fe43cdcac33c3ab629ba2474ac8e276110c333e31a7b4e4186e839247",
+    "row_filter": "All Deepflood scopes; no rows dropped.",
+    "selected_rows": 13104,
+    "sha256": "c5726b29fc9303b4b5cd82a6df2d62e0f91bd75e6455648c531470df9e343fed",
+    "conversion": "Original CSV cell strings retained; filtered rows serialized as UTF-8 without a BOM."
+  },
+  {
+    "file": "e19_default_per_image.csv",
+    "source_archive": "roadwater_e19_meta_official_all_v1_feedback.zip",
+    "source_member": "run/per_image.csv",
+    "source_member_sha256": "2fcb9516158cac6be2417230180432a2a16da959808ace4fa237bb0b1d8c659e",
+    "row_filter": "dataset == Deepflood",
+    "selected_rows": 1040,
+    "sha256": "f2a8d1c1847a88117eea6d1657795758c3374ec855bf484156b380f9abeea4cd",
+    "conversion": "Original CSV cell strings retained; filtered rows serialized as UTF-8 without a BOM."
+  },
+  {
+    "file": "e18_unet_per_image.csv",
+    "source_archive": "E18_pretrained_feedback.zip",
+    "source_member": "new_model_outputs/unet/per_image_metrics.csv",
+    "source_member_sha256": "9ffb5d882f386e6081ac3884462d7084c98db04dbf5c7aee8d7f5ff4b97c4aa3",
+    "row_filter": "dataset_id == Deepflood",
+    "selected_rows": 1040,
+    "sha256": "00b36a07f6e0246e9e5acaf4f12647308971786d47fbb118f67693691ff2b80c",
+    "conversion": "Original CSV cell strings retained; filtered rows serialized as UTF-8 without a BOM."
+  },
+  {
+    "file": "e18_deeplab_per_image.csv",
+    "source_archive": "E18_pretrained_feedback.zip",
+    "source_member": "new_model_outputs/deeplab/per_image_metrics.csv",
+    "source_member_sha256": "92b7e1334d86edc76fbfb88a69ece6fde5ce931df3187a046c2f15b87a827998",
+    "row_filter": "dataset_id == Deepflood and method == water_related",
+    "selected_rows": 1040,
+    "sha256": "eae17893f81f1612b370c884da768a7bfbad26e58761ec16827bf2d80ae8cf86",
+    "conversion": "Original CSV cell strings retained; filtered rows serialized as UTF-8 without a BOM."
+  }
+]

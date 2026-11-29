@@ -1,0 +1,27 @@
+{
+  "cpu_regression_suites": 8,
+  "cpu_regression_tests": 64,
+  "all_passed": true,
+  "suite_test_counts": [
+    10,
+    4,
+    7,
+    17,
+    7,
+    4,
+    7,
+    8
+  ],
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "gpu_inference_run": false,
+  "wrapper_help_passed": [
+    "run_aerial.py",
+    "run_near_ground.py"
+  ],
+  "ast_compilation_passed": true,
+  "algorithm_change": "Only PROJECT default constants changed in five original entry scripts; original algorithm ASTs unchanged after normalizing those assignments.",
+  "note": "The two portable orchestration entry points are new. Their original stage implementations have CPU regression coverage; fresh CUDA inference was not executed here.",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "PIL": "13.0.0"
+}

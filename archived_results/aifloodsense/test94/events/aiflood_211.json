@@ -1,0 +1,600 @@
+{
+  "branches": {
+    "Meta_water_c050_default": {
+      "prompt": "water",
+      "threshold": 0.5,
+      "official_default": true,
+      "n_boxes": 0,
+      "instances": {
+        "num_instances": 1,
+        "scores": [
+          0.81640625
+        ],
+        "boxes_xyxy_pixels": [
+          [
+            -0.0408935546875,
+            361.84417724609375,
+            1020.1032104492188,
+            766.2689819335938
+          ]
+        ],
+        "score_definition": "class probability multiplied by presence; NOT pixel confidence or mask IoU"
+      },
+      "pipeline_ms": 221.73389676027,
+      "calls": {
+        "image_encode_ms": 169.296117965132,
+        "text_forward_ms": 51.796431886032224,
+        "snapshot_ms": 0.6413469091057777,
+        "total_ms": 221.73389676027,
+        "image_encode_calls": 1,
+        "text_forward_calls": 1,
+        "joint_forward_calls": 0
+      }
+    },
+    "water_T_c030": {
+      "prompt": "water",
+      "threshold": 0.3,
+      "n_boxes": 0,
+      "pipeline_ms": 224.15202599950135,
+      "instances": {
+        "num_instances": 3,
+        "scores": [
+          0.31640625,
+          0.3046875,
+          0.81640625
+        ],
+        "boxes_xyxy_pixels": [
+          [
+            28.54416275024414,
+            413.7169189453125,
+            109.91944885253906,
+            471.5635986328125
+          ],
+          [
+            3.8756179809570312,
+            413.88665771484375,
+            117.74893951416016,
+            540.13818359375
+          ],
+          [
+            -0.0408935546875,
+            361.84417724609375,
+            1020.1032104492188,
+            766.2689819335938
+          ]
+        ],
+        "score_definition": "class probability multiplied by presence; NOT pixel confidence or mask IoU"
+      },
+      "calls": {
+        "image_encode_ms": 171.3084049988538,
+        "text_forward_ms": 52.311131032183766,
+        "snapshot_ms": 0.5324899684637785,
+        "total_ms": 224.15202599950135,
+        "image_encode_calls": 1,
+        "text_forward_calls": 1,
+        "joint_forward_calls": 0
+      }
+    },
+    "water_B_c030": {
+      "prompt": "water",
+      "threshold": 0.3,
+      "n_boxes": 5,
+      "pipeline_ms": 282.9185009468347,
+      "proposal": {
+        "boxes": [
+          {
+            "component_id": 1,
+            "area": 190131,
+            "raw_xyxy": [
+              0,
+              350,
+              1022,
+              768
+            ],
+            "xyxy": [
+              0,
+              350,
+              1022,
+              768
+            ],
+            "cxcywh": [
+              0.4990234375,
+              0.7278645833333334,
+              0.998046875,
+              0.5442708333333334
+            ]
+          },
+          {
+            "component_id": 4,
+            "area": 10315,
+            "raw_xyxy": [
+              0,
+              414,
+              117,
+              545
+            ],
+            "xyxy": [
+              0,
+              414,
+              117,
+              545
+            ],
+            "cxcywh": [
+              0.05712890625,
+              0.6243489583333334,
+              0.1142578125,
+              0.17057291666666666
+            ]
+          },
+          {
+            "component_id": 2,
+            "area": 6684,
+            "raw_xyxy": [
+              815,
+              372,
+              919,
+              489
+            ],
+            "xyxy": [
+              815,
+              372,
+              919,
+              489
+            ],
+            "cxcywh": [
+              0.8466796875,
+              0.560546875,
+              0.1015625,
+              0.15234375
+            ]
+          },
+          {
+            "component_id": 3,
+            "area": 4290,
+            "raw_xyxy": [
+              659,
+              377,
+              757,
+              454
+            ],
+            "xyxy": [
+              659,
+              377,
+              757,
+              454
+            ],
+            "cxcywh": [
+              0.69140625,
+              0.541015625,
+              0.095703125,
+              0.10026041666666667
+            ]
+          },
+          {
+            "component_id": 5,
+            "area": 1397,
+            "raw_xyxy": [
+              897,
+              513,
+              944,
+              568
+            ],
+            "xyxy": [
+              897,
+              513,
+              944,
+              568
+            ],
+            "cxcywh": [
+              0.89892578125,
+              0.7037760416666666,
+              0.0458984375,
+              0.07161458333333333
+            ]
+          }
+        ],
+        "image_size": [
+          1024,
+          768
+        ],
+        "coordinate_convention": "half_open_xyxy",
+        "normalization_frame": "input_view",
+        "connectivity": 8,
+        "num_components": 7,
+        "num_eligible": 5,
+        "num_selected": 5,
+        "num_filtered_small": 2,
+        "num_dropped_top_k": 0,
+        "foreground_pixels": 212832,
+        "min_area_effective_px": 79,
+        "min_area_px": 64,
+        "min_area_fraction": 0.0001,
+        "max_boxes": 5,
+        "padding_fraction": 0.0
+      },
+      "instances": {
+        "num_instances": 7,
+        "scores": [
+          0.9375,
+          0.32421875,
+          0.59375,
+          0.91796875,
+          0.65234375,
+          0.94921875,
+          0.984375
+        ],
+        "boxes_xyxy_pixels": [
+          [
+            655.8666381835938,
+            373.2112121582031,
+            760.1246948242188,
+            452.83367919921875
+          ],
+          [
+            814.3521728515625,
+            369.56781005859375,
+            898.9302978515625,
+            438.5470275878906
+          ],
+          [
+            897.9371337890625,
+            511.89013671875,
+            944.275146484375,
+            560.4141845703125
+          ],
+          [
+            815.3045043945312,
+            370.248291015625,
+            922.7738647460938,
+            496.048828125
+          ],
+          [
+            893.8935546875,
+            513.1964111328125,
+            950.46240234375,
+            580.3734130859375
+          ],
+          [
+            1.8975028991699219,
+            414.0579528808594,
+            118.06716918945312,
+            545.4706420898438
+          ],
+          [
+            -0.728485107421875,
+            353.6690673828125,
+            1019.537353515625,
+            766.6884155273438
+          ]
+        ],
+        "score_definition": "class probability multiplied by presence; NOT pixel confidence or mask IoU"
+      },
+      "stage2_status": "executed",
+      "calls": {
+        "joint_forward_ms": 53.823021007701755,
+        "snapshot_ms": 0.5388930439949036,
+        "total_ms": 54.36191405169666,
+        "joint_forward_calls": 1
+      },
+      "proposal_ms": 4.404560895636678
+    },
+    "water_U_c030": {
+      "prompt": "water",
+      "threshold": 0.3,
+      "n_boxes": 5,
+      "pipeline_ms": 283.08605682104826,
+      "stage2_status": "executed",
+      "added_vs_seed": 4453,
+      "removed_vs_seed": 0
+    },
+    "flood_water_T_c030": {
+      "prompt": "flood water",
+      "threshold": 0.3,
+      "n_boxes": 0,
+      "pipeline_ms": 229.20154873281717,
+      "instances": {
+        "num_instances": 1,
+        "scores": [
+          0.91796875
+        ],
+        "boxes_xyxy_pixels": [
+          [
+            0.605804443359375,
+            356.5177307128906,
+            1020.741943359375,
+            766.774169921875
+          ]
+        ],
+        "score_definition": "class probability multiplied by presence; NOT pixel confidence or mask IoU"
+      },
+      "calls": {
+        "image_encode_ms": 175.43179797939956,
+        "text_forward_ms": 53.2415178604424,
+        "snapshot_ms": 0.5282328929752111,
+        "total_ms": 229.20154873281717,
+        "image_encode_calls": 1,
+        "text_forward_calls": 1,
+        "joint_forward_calls": 0
+      }
+    },
+    "flood_water_B_c030": {
+      "prompt": "flood water",
+      "threshold": 0.3,
+      "n_boxes": 5,
+      "pipeline_ms": 288.1756667047739,
+      "proposal": {
+        "boxes": [
+          {
+            "component_id": 1,
+            "area": 190993,
+            "raw_xyxy": [
+              0,
+              350,
+              1024,
+              768
+            ],
+            "xyxy": [
+              0,
+              350,
+              1024,
+              768
+            ],
+            "cxcywh": [
+              0.5,
+              0.7278645833333334,
+              1.0,
+              0.5442708333333334
+            ]
+          },
+          {
+            "component_id": 7,
+            "area": 7722,
+            "raw_xyxy": [
+              0,
+              427,
+              114,
+              541
+            ],
+            "xyxy": [
+              0,
+              427,
+              114,
+              541
+            ],
+            "cxcywh": [
+              0.0556640625,
+              0.6302083333333334,
+              0.111328125,
+              0.1484375
+            ]
+          },
+          {
+            "component_id": 2,
+            "area": 7076,
+            "raw_xyxy": [
+              814,
+              372,
+              919,
+              496
+            ],
+            "xyxy": [
+              814,
+              372,
+              919,
+              496
+            ],
+            "cxcywh": [
+              0.84619140625,
+              0.5651041666666666,
+              0.1025390625,
+              0.16145833333333334
+            ]
+          },
+          {
+            "component_id": 3,
+            "area": 4476,
+            "raw_xyxy": [
+              659,
+              376,
+              757,
+              457
+            ],
+            "xyxy": [
+              659,
+              376,
+              757,
+              457
+            ],
+            "cxcywh": [
+              0.69140625,
+              0.5423177083333334,
+              0.095703125,
+              0.10546875
+            ]
+          },
+          {
+            "component_id": 8,
+            "area": 1666,
+            "raw_xyxy": [
+              896,
+              512,
+              946,
+              575
+            ],
+            "xyxy": [
+              896,
+              512,
+              946,
+              575
+            ],
+            "cxcywh": [
+              0.8994140625,
+              0.7076822916666666,
+              0.048828125,
+              0.08203125
+            ]
+          }
+        ],
+        "image_size": [
+          1024,
+          768
+        ],
+        "coordinate_convention": "half_open_xyxy",
+        "normalization_frame": "input_view",
+        "connectivity": 8,
+        "num_components": 10,
+        "num_eligible": 5,
+        "num_selected": 5,
+        "num_filtered_small": 5,
+        "num_dropped_top_k": 0,
+        "foreground_pixels": 212000,
+        "min_area_effective_px": 79,
+        "min_area_px": 64,
+        "min_area_fraction": 0.0001,
+        "max_boxes": 5,
+        "padding_fraction": 0.0
+      },
+      "instances": {
+        "num_instances": 5,
+        "scores": [
+          0.92578125,
+          0.9296875,
+          0.7578125,
+          0.9453125,
+          0.984375
+        ],
+        "boxes_xyxy_pixels": [
+          [
+            655.5408325195312,
+            372.9561767578125,
+            760.4164428710938,
+            454.3645935058594
+          ],
+          [
+            814.6419677734375,
+            369.9351806640625,
+            923.0809326171875,
+            498.5634765625
+          ],
+          [
+            895.5211181640625,
+            511.86065673828125,
+            950.7242431640625,
+            578.16455078125
+          ],
+          [
+            2.2105484008789062,
+            415.08087158203125,
+            116.889404296875,
+            542.43896484375
+          ],
+          [
+            -1.083526611328125,
+            353.8735046386719,
+            1019.2845458984375,
+            767.02978515625
+          ]
+        ],
+        "score_definition": "class probability multiplied by presence; NOT pixel confidence or mask IoU"
+      },
+      "stage2_status": "executed",
+      "calls": {
+        "joint_forward_ms": 53.917271085083485,
+        "snapshot_ms": 0.5253639537841082,
+        "total_ms": 54.44263503886759,
+        "joint_forward_calls": 1
+      },
+      "proposal_ms": 4.531482933089137
+    },
+    "flood_water_U_c030": {
+      "prompt": "flood water",
+      "threshold": 0.3,
+      "n_boxes": 5,
+      "pipeline_ms": 288.2476777303964,
+      "stage2_status": "executed",
+      "added_vs_seed": 5566,
+      "removed_vs_seed": 0
+    },
+    "Text_OR_c030": {
+      "pipeline_ms": 453.4152715932578,
+      "n_boxes": 0,
+      "source_methods": [
+        "water_T_c030",
+        "flood_water_T_c030"
+      ]
+    },
+    "Union_OR_c030": {
+      "pipeline_ms": 571.3944574818015,
+      "n_boxes": 10,
+      "source_methods": [
+        "water_U_c030",
+        "flood_water_U_c030"
+      ]
+    },
+    "Full_c030_empty_water_c010": {
+      "pipeline_ms": 571.3944574818015,
+      "n_boxes": 10,
+      "fallback_triggered": false,
+      "fallback_recovered": false
+    }
+  },
+  "fallback": {
+    "triggered": false,
+    "recovered_nonempty": false,
+    "trigger_rule": "dual_prompt_seed_keep_union_is_empty",
+    "forward_ms": 0.0,
+    "gt_used_for_trigger": false
+  },
+  "branch_timings": {
+    "water": {
+      "text": 224.15202599950135,
+      "keep": 283.08605682104826,
+      "n_boxes": 5,
+      "text_calls": {
+        "image_encode_ms": 171.3084049988538,
+        "text_forward_ms": 52.311131032183766,
+        "snapshot_ms": 0.5324899684637785,
+        "total_ms": 224.15202599950135,
+        "image_encode_calls": 1,
+        "text_forward_calls": 1,
+        "joint_forward_calls": 0
+      },
+      "joint_calls": {
+        "joint_forward_ms": 53.823021007701755,
+        "snapshot_ms": 0.5388930439949036,
+        "total_ms": 54.36191405169666,
+        "joint_forward_calls": 1
+      }
+    },
+    "flood_water": {
+      "text": 229.20154873281717,
+      "keep": 288.2476777303964,
+      "n_boxes": 5,
+      "text_calls": {
+        "image_encode_ms": 175.43179797939956,
+        "text_forward_ms": 53.2415178604424,
+        "snapshot_ms": 0.5282328929752111,
+        "total_ms": 229.20154873281717,
+        "image_encode_calls": 1,
+        "text_forward_calls": 1,
+        "joint_forward_calls": 0
+      },
+      "joint_calls": {
+        "joint_forward_ms": 53.917271085083485,
+        "snapshot_ms": 0.5253639537841082,
+        "total_ms": 54.44263503886759,
+        "joint_forward_calls": 1
+      }
+    }
+  },
+  "real_model_prediction": true,
+  "all_methods_wall_ms": 797.6033978629857,
+  "execution_stage": "official_test",
+  "sample_id": "aiflood_211",
+  "split": "test",
+  "finished_at": "2026-11-19T11:28:22.831105+08:00",
+  "run_signature": "68c9335ba8ef54c05b1e7853b6b6e1dfc61124b190758b6cb7593ced602cf838",
+  "gt_used_only_after_inference": true,
+  "image_sha256": "f79b2b17ef26afb134f1d2d09ee7bf45c3a78fc56ce728b0ea736b1ffeb95ef4",
+  "gt_sha256": "9dbe61f7f971c35b06e806e32febd8b2a6f1b10ffcb6157b807b18f3cc14da7d"
+}

@@ -1,0 +1,4000 @@
+{
+  "encoder.conv1.weight": {
+    "shape": [
+      64,
+      3,
+      7,
+      7
+    ],
+    "stride": [
+      147,
+      49,
+      7,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.bn1.weight": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.bn1.bias": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.0.conv1.weight": {
+    "shape": [
+      64,
+      64,
+      1,
+      1
+    ],
+    "stride": [
+      64,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.0.bn1.weight": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.0.bn1.bias": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.0.conv2.weight": {
+    "shape": [
+      64,
+      64,
+      3,
+      3
+    ],
+    "stride": [
+      576,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.0.bn2.weight": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.0.bn2.bias": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.0.conv3.weight": {
+    "shape": [
+      256,
+      64,
+      1,
+      1
+    ],
+    "stride": [
+      64,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.0.bn3.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.0.bn3.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.0.downsample.0.weight": {
+    "shape": [
+      256,
+      64,
+      1,
+      1
+    ],
+    "stride": [
+      64,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.0.downsample.1.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.0.downsample.1.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.1.conv1.weight": {
+    "shape": [
+      64,
+      256,
+      1,
+      1
+    ],
+    "stride": [
+      256,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.1.bn1.weight": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.1.bn1.bias": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.1.conv2.weight": {
+    "shape": [
+      64,
+      64,
+      3,
+      3
+    ],
+    "stride": [
+      576,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.1.bn2.weight": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.1.bn2.bias": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.1.conv3.weight": {
+    "shape": [
+      256,
+      64,
+      1,
+      1
+    ],
+    "stride": [
+      64,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.1.bn3.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.1.bn3.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.2.conv1.weight": {
+    "shape": [
+      64,
+      256,
+      1,
+      1
+    ],
+    "stride": [
+      256,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.2.bn1.weight": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.2.bn1.bias": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.2.conv2.weight": {
+    "shape": [
+      64,
+      64,
+      3,
+      3
+    ],
+    "stride": [
+      576,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.2.bn2.weight": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.2.bn2.bias": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.2.conv3.weight": {
+    "shape": [
+      256,
+      64,
+      1,
+      1
+    ],
+    "stride": [
+      64,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.2.bn3.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer1.2.bn3.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.0.conv1.weight": {
+    "shape": [
+      128,
+      256,
+      1,
+      1
+    ],
+    "stride": [
+      256,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.0.bn1.weight": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.0.bn1.bias": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.0.conv2.weight": {
+    "shape": [
+      128,
+      128,
+      3,
+      3
+    ],
+    "stride": [
+      1152,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.0.bn2.weight": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.0.bn2.bias": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.0.conv3.weight": {
+    "shape": [
+      512,
+      128,
+      1,
+      1
+    ],
+    "stride": [
+      128,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.0.bn3.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.0.bn3.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.0.downsample.0.weight": {
+    "shape": [
+      512,
+      256,
+      1,
+      1
+    ],
+    "stride": [
+      256,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.0.downsample.1.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.0.downsample.1.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.1.conv1.weight": {
+    "shape": [
+      128,
+      512,
+      1,
+      1
+    ],
+    "stride": [
+      512,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.1.bn1.weight": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.1.bn1.bias": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.1.conv2.weight": {
+    "shape": [
+      128,
+      128,
+      3,
+      3
+    ],
+    "stride": [
+      1152,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.1.bn2.weight": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.1.bn2.bias": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.1.conv3.weight": {
+    "shape": [
+      512,
+      128,
+      1,
+      1
+    ],
+    "stride": [
+      128,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.1.bn3.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.1.bn3.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.2.conv1.weight": {
+    "shape": [
+      128,
+      512,
+      1,
+      1
+    ],
+    "stride": [
+      512,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.2.bn1.weight": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.2.bn1.bias": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.2.conv2.weight": {
+    "shape": [
+      128,
+      128,
+      3,
+      3
+    ],
+    "stride": [
+      1152,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.2.bn2.weight": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.2.bn2.bias": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.2.conv3.weight": {
+    "shape": [
+      512,
+      128,
+      1,
+      1
+    ],
+    "stride": [
+      128,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.2.bn3.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.2.bn3.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.3.conv1.weight": {
+    "shape": [
+      128,
+      512,
+      1,
+      1
+    ],
+    "stride": [
+      512,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.3.bn1.weight": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.3.bn1.bias": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.3.conv2.weight": {
+    "shape": [
+      128,
+      128,
+      3,
+      3
+    ],
+    "stride": [
+      1152,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.3.bn2.weight": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.3.bn2.bias": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.3.conv3.weight": {
+    "shape": [
+      512,
+      128,
+      1,
+      1
+    ],
+    "stride": [
+      128,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.3.bn3.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer2.3.bn3.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.0.conv1.weight": {
+    "shape": [
+      256,
+      512,
+      1,
+      1
+    ],
+    "stride": [
+      512,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.0.bn1.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.0.bn1.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.0.conv2.weight": {
+    "shape": [
+      256,
+      256,
+      3,
+      3
+    ],
+    "stride": [
+      2304,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.0.bn2.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.0.bn2.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.0.conv3.weight": {
+    "shape": [
+      1024,
+      256,
+      1,
+      1
+    ],
+    "stride": [
+      256,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.0.bn3.weight": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.0.bn3.bias": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.0.downsample.0.weight": {
+    "shape": [
+      1024,
+      512,
+      1,
+      1
+    ],
+    "stride": [
+      512,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.0.downsample.1.weight": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.0.downsample.1.bias": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.1.conv1.weight": {
+    "shape": [
+      256,
+      1024,
+      1,
+      1
+    ],
+    "stride": [
+      1024,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.1.bn1.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.1.bn1.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.1.conv2.weight": {
+    "shape": [
+      256,
+      256,
+      3,
+      3
+    ],
+    "stride": [
+      2304,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.1.bn2.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.1.bn2.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.1.conv3.weight": {
+    "shape": [
+      1024,
+      256,
+      1,
+      1
+    ],
+    "stride": [
+      256,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.1.bn3.weight": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.1.bn3.bias": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.2.conv1.weight": {
+    "shape": [
+      256,
+      1024,
+      1,
+      1
+    ],
+    "stride": [
+      1024,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.2.bn1.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.2.bn1.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.2.conv2.weight": {
+    "shape": [
+      256,
+      256,
+      3,
+      3
+    ],
+    "stride": [
+      2304,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.2.bn2.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.2.bn2.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.2.conv3.weight": {
+    "shape": [
+      1024,
+      256,
+      1,
+      1
+    ],
+    "stride": [
+      256,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.2.bn3.weight": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.2.bn3.bias": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.3.conv1.weight": {
+    "shape": [
+      256,
+      1024,
+      1,
+      1
+    ],
+    "stride": [
+      1024,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.3.bn1.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.3.bn1.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.3.conv2.weight": {
+    "shape": [
+      256,
+      256,
+      3,
+      3
+    ],
+    "stride": [
+      2304,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.3.bn2.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.3.bn2.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.3.conv3.weight": {
+    "shape": [
+      1024,
+      256,
+      1,
+      1
+    ],
+    "stride": [
+      256,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.3.bn3.weight": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.3.bn3.bias": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.4.conv1.weight": {
+    "shape": [
+      256,
+      1024,
+      1,
+      1
+    ],
+    "stride": [
+      1024,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.4.bn1.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.4.bn1.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.4.conv2.weight": {
+    "shape": [
+      256,
+      256,
+      3,
+      3
+    ],
+    "stride": [
+      2304,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.4.bn2.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.4.bn2.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.4.conv3.weight": {
+    "shape": [
+      1024,
+      256,
+      1,
+      1
+    ],
+    "stride": [
+      256,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.4.bn3.weight": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.4.bn3.bias": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.5.conv1.weight": {
+    "shape": [
+      256,
+      1024,
+      1,
+      1
+    ],
+    "stride": [
+      1024,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.5.bn1.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.5.bn1.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.5.conv2.weight": {
+    "shape": [
+      256,
+      256,
+      3,
+      3
+    ],
+    "stride": [
+      2304,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.5.bn2.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.5.bn2.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.5.conv3.weight": {
+    "shape": [
+      1024,
+      256,
+      1,
+      1
+    ],
+    "stride": [
+      256,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.5.bn3.weight": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer3.5.bn3.bias": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.0.conv1.weight": {
+    "shape": [
+      512,
+      1024,
+      1,
+      1
+    ],
+    "stride": [
+      1024,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.0.bn1.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.0.bn1.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.0.conv2.weight": {
+    "shape": [
+      512,
+      512,
+      3,
+      3
+    ],
+    "stride": [
+      4608,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.0.bn2.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.0.bn2.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.0.conv3.weight": {
+    "shape": [
+      2048,
+      512,
+      1,
+      1
+    ],
+    "stride": [
+      512,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.0.bn3.weight": {
+    "shape": [
+      2048
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.0.bn3.bias": {
+    "shape": [
+      2048
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.0.downsample.0.weight": {
+    "shape": [
+      2048,
+      1024,
+      1,
+      1
+    ],
+    "stride": [
+      1024,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.0.downsample.1.weight": {
+    "shape": [
+      2048
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.0.downsample.1.bias": {
+    "shape": [
+      2048
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.1.conv1.weight": {
+    "shape": [
+      512,
+      2048,
+      1,
+      1
+    ],
+    "stride": [
+      2048,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.1.bn1.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.1.bn1.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.1.conv2.weight": {
+    "shape": [
+      512,
+      512,
+      3,
+      3
+    ],
+    "stride": [
+      4608,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.1.bn2.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.1.bn2.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.1.conv3.weight": {
+    "shape": [
+      2048,
+      512,
+      1,
+      1
+    ],
+    "stride": [
+      512,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.1.bn3.weight": {
+    "shape": [
+      2048
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.1.bn3.bias": {
+    "shape": [
+      2048
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.2.conv1.weight": {
+    "shape": [
+      512,
+      2048,
+      1,
+      1
+    ],
+    "stride": [
+      2048,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.2.bn1.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.2.bn1.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.2.conv2.weight": {
+    "shape": [
+      512,
+      512,
+      3,
+      3
+    ],
+    "stride": [
+      4608,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.2.bn2.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.2.bn2.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.2.conv3.weight": {
+    "shape": [
+      2048,
+      512,
+      1,
+      1
+    ],
+    "stride": [
+      512,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.2.bn3.weight": {
+    "shape": [
+      2048
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.layer4.2.bn3.bias": {
+    "shape": [
+      2048
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.fc.weight": {
+    "shape": [
+      1000,
+      2048
+    ],
+    "stride": [
+      2048,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "encoder.fc.bias": {
+    "shape": [
+      1000
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "start.0.weight": {
+    "shape": [
+      64,
+      3,
+      7,
+      7
+    ],
+    "stride": [
+      147,
+      49,
+      7,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "start.1.weight": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "start.1.bias": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.0.conv1.weight": {
+    "shape": [
+      64,
+      64,
+      1,
+      1
+    ],
+    "stride": [
+      64,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.0.bn1.weight": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.0.bn1.bias": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.0.conv2.weight": {
+    "shape": [
+      64,
+      64,
+      3,
+      3
+    ],
+    "stride": [
+      576,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.0.bn2.weight": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.0.bn2.bias": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.0.conv3.weight": {
+    "shape": [
+      256,
+      64,
+      1,
+      1
+    ],
+    "stride": [
+      64,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.0.bn3.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.0.bn3.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.0.downsample.0.weight": {
+    "shape": [
+      256,
+      64,
+      1,
+      1
+    ],
+    "stride": [
+      64,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.0.downsample.1.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.0.downsample.1.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.1.conv1.weight": {
+    "shape": [
+      64,
+      256,
+      1,
+      1
+    ],
+    "stride": [
+      256,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.1.bn1.weight": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.1.bn1.bias": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.1.conv2.weight": {
+    "shape": [
+      64,
+      64,
+      3,
+      3
+    ],
+    "stride": [
+      576,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.1.bn2.weight": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.1.bn2.bias": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.1.conv3.weight": {
+    "shape": [
+      256,
+      64,
+      1,
+      1
+    ],
+    "stride": [
+      64,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.1.bn3.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.1.bn3.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.2.conv1.weight": {
+    "shape": [
+      64,
+      256,
+      1,
+      1
+    ],
+    "stride": [
+      256,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.2.bn1.weight": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.2.bn1.bias": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.2.conv2.weight": {
+    "shape": [
+      64,
+      64,
+      3,
+      3
+    ],
+    "stride": [
+      576,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.2.bn2.weight": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.2.bn2.bias": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.2.conv3.weight": {
+    "shape": [
+      256,
+      64,
+      1,
+      1
+    ],
+    "stride": [
+      64,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.2.bn3.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc1.2.bn3.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.0.conv1.weight": {
+    "shape": [
+      128,
+      256,
+      1,
+      1
+    ],
+    "stride": [
+      256,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.0.bn1.weight": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.0.bn1.bias": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.0.conv2.weight": {
+    "shape": [
+      128,
+      128,
+      3,
+      3
+    ],
+    "stride": [
+      1152,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.0.bn2.weight": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.0.bn2.bias": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.0.conv3.weight": {
+    "shape": [
+      512,
+      128,
+      1,
+      1
+    ],
+    "stride": [
+      128,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.0.bn3.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.0.bn3.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.0.downsample.0.weight": {
+    "shape": [
+      512,
+      256,
+      1,
+      1
+    ],
+    "stride": [
+      256,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.0.downsample.1.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.0.downsample.1.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.1.conv1.weight": {
+    "shape": [
+      128,
+      512,
+      1,
+      1
+    ],
+    "stride": [
+      512,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.1.bn1.weight": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.1.bn1.bias": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.1.conv2.weight": {
+    "shape": [
+      128,
+      128,
+      3,
+      3
+    ],
+    "stride": [
+      1152,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.1.bn2.weight": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.1.bn2.bias": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.1.conv3.weight": {
+    "shape": [
+      512,
+      128,
+      1,
+      1
+    ],
+    "stride": [
+      128,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.1.bn3.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.1.bn3.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.2.conv1.weight": {
+    "shape": [
+      128,
+      512,
+      1,
+      1
+    ],
+    "stride": [
+      512,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.2.bn1.weight": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.2.bn1.bias": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.2.conv2.weight": {
+    "shape": [
+      128,
+      128,
+      3,
+      3
+    ],
+    "stride": [
+      1152,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.2.bn2.weight": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.2.bn2.bias": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.2.conv3.weight": {
+    "shape": [
+      512,
+      128,
+      1,
+      1
+    ],
+    "stride": [
+      128,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.2.bn3.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.2.bn3.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.3.conv1.weight": {
+    "shape": [
+      128,
+      512,
+      1,
+      1
+    ],
+    "stride": [
+      512,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.3.bn1.weight": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.3.bn1.bias": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.3.conv2.weight": {
+    "shape": [
+      128,
+      128,
+      3,
+      3
+    ],
+    "stride": [
+      1152,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.3.bn2.weight": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.3.bn2.bias": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.3.conv3.weight": {
+    "shape": [
+      512,
+      128,
+      1,
+      1
+    ],
+    "stride": [
+      128,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.3.bn3.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc2.3.bn3.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.0.conv1.weight": {
+    "shape": [
+      256,
+      512,
+      1,
+      1
+    ],
+    "stride": [
+      512,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.0.bn1.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.0.bn1.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.0.conv2.weight": {
+    "shape": [
+      256,
+      256,
+      3,
+      3
+    ],
+    "stride": [
+      2304,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.0.bn2.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.0.bn2.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.0.conv3.weight": {
+    "shape": [
+      1024,
+      256,
+      1,
+      1
+    ],
+    "stride": [
+      256,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.0.bn3.weight": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.0.bn3.bias": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.0.downsample.0.weight": {
+    "shape": [
+      1024,
+      512,
+      1,
+      1
+    ],
+    "stride": [
+      512,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.0.downsample.1.weight": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.0.downsample.1.bias": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.1.conv1.weight": {
+    "shape": [
+      256,
+      1024,
+      1,
+      1
+    ],
+    "stride": [
+      1024,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.1.bn1.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.1.bn1.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.1.conv2.weight": {
+    "shape": [
+      256,
+      256,
+      3,
+      3
+    ],
+    "stride": [
+      2304,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.1.bn2.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.1.bn2.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.1.conv3.weight": {
+    "shape": [
+      1024,
+      256,
+      1,
+      1
+    ],
+    "stride": [
+      256,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.1.bn3.weight": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.1.bn3.bias": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.2.conv1.weight": {
+    "shape": [
+      256,
+      1024,
+      1,
+      1
+    ],
+    "stride": [
+      1024,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.2.bn1.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.2.bn1.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.2.conv2.weight": {
+    "shape": [
+      256,
+      256,
+      3,
+      3
+    ],
+    "stride": [
+      2304,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.2.bn2.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.2.bn2.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.2.conv3.weight": {
+    "shape": [
+      1024,
+      256,
+      1,
+      1
+    ],
+    "stride": [
+      256,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.2.bn3.weight": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.2.bn3.bias": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.3.conv1.weight": {
+    "shape": [
+      256,
+      1024,
+      1,
+      1
+    ],
+    "stride": [
+      1024,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.3.bn1.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.3.bn1.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.3.conv2.weight": {
+    "shape": [
+      256,
+      256,
+      3,
+      3
+    ],
+    "stride": [
+      2304,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.3.bn2.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.3.bn2.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.3.conv3.weight": {
+    "shape": [
+      1024,
+      256,
+      1,
+      1
+    ],
+    "stride": [
+      256,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.3.bn3.weight": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.3.bn3.bias": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.4.conv1.weight": {
+    "shape": [
+      256,
+      1024,
+      1,
+      1
+    ],
+    "stride": [
+      1024,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.4.bn1.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.4.bn1.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.4.conv2.weight": {
+    "shape": [
+      256,
+      256,
+      3,
+      3
+    ],
+    "stride": [
+      2304,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.4.bn2.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.4.bn2.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.4.conv3.weight": {
+    "shape": [
+      1024,
+      256,
+      1,
+      1
+    ],
+    "stride": [
+      256,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.4.bn3.weight": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.4.bn3.bias": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.5.conv1.weight": {
+    "shape": [
+      256,
+      1024,
+      1,
+      1
+    ],
+    "stride": [
+      1024,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.5.bn1.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.5.bn1.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.5.conv2.weight": {
+    "shape": [
+      256,
+      256,
+      3,
+      3
+    ],
+    "stride": [
+      2304,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.5.bn2.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.5.bn2.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.5.conv3.weight": {
+    "shape": [
+      1024,
+      256,
+      1,
+      1
+    ],
+    "stride": [
+      256,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.5.bn3.weight": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc3.5.bn3.bias": {
+    "shape": [
+      1024
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.0.conv1.weight": {
+    "shape": [
+      512,
+      1024,
+      1,
+      1
+    ],
+    "stride": [
+      1024,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.0.bn1.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.0.bn1.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.0.conv2.weight": {
+    "shape": [
+      512,
+      512,
+      3,
+      3
+    ],
+    "stride": [
+      4608,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.0.bn2.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.0.bn2.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.0.conv3.weight": {
+    "shape": [
+      2048,
+      512,
+      1,
+      1
+    ],
+    "stride": [
+      512,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.0.bn3.weight": {
+    "shape": [
+      2048
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.0.bn3.bias": {
+    "shape": [
+      2048
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.0.downsample.0.weight": {
+    "shape": [
+      2048,
+      1024,
+      1,
+      1
+    ],
+    "stride": [
+      1024,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.0.downsample.1.weight": {
+    "shape": [
+      2048
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.0.downsample.1.bias": {
+    "shape": [
+      2048
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.1.conv1.weight": {
+    "shape": [
+      512,
+      2048,
+      1,
+      1
+    ],
+    "stride": [
+      2048,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.1.bn1.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.1.bn1.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.1.conv2.weight": {
+    "shape": [
+      512,
+      512,
+      3,
+      3
+    ],
+    "stride": [
+      4608,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.1.bn2.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.1.bn2.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.1.conv3.weight": {
+    "shape": [
+      2048,
+      512,
+      1,
+      1
+    ],
+    "stride": [
+      512,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.1.bn3.weight": {
+    "shape": [
+      2048
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.1.bn3.bias": {
+    "shape": [
+      2048
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.2.conv1.weight": {
+    "shape": [
+      512,
+      2048,
+      1,
+      1
+    ],
+    "stride": [
+      2048,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.2.bn1.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.2.bn1.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.2.conv2.weight": {
+    "shape": [
+      512,
+      512,
+      3,
+      3
+    ],
+    "stride": [
+      4608,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.2.bn2.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.2.bn2.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.2.conv3.weight": {
+    "shape": [
+      2048,
+      512,
+      1,
+      1
+    ],
+    "stride": [
+      512,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.2.bn3.weight": {
+    "shape": [
+      2048
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "enc4.2.bn3.bias": {
+    "shape": [
+      2048
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "center.center.1.norm.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "center.center.1.norm.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "center.center.1.conv.weight": {
+    "shape": [
+      512,
+      2048,
+      3,
+      3
+    ],
+    "stride": [
+      18432,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "center.center.1.conv.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "center.center.2.norm.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "center.center.2.norm.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "center.center.2.conv.weight": {
+    "shape": [
+      256,
+      512,
+      3,
+      3
+    ],
+    "stride": [
+      4608,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "center.center.2.conv.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec4.block.0.norm.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec4.block.0.norm.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec4.block.0.conv.weight": {
+    "shape": [
+      512,
+      2304,
+      3,
+      3
+    ],
+    "stride": [
+      20736,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec4.block.0.conv.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec4.block.1.weight": {
+    "shape": [
+      512,
+      256,
+      4,
+      4
+    ],
+    "stride": [
+      4096,
+      16,
+      4,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec4.block.1.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec3.block.0.norm.weight": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec3.block.0.norm.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec3.block.0.conv.weight": {
+    "shape": [
+      512,
+      1280,
+      3,
+      3
+    ],
+    "stride": [
+      11520,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec3.block.0.conv.bias": {
+    "shape": [
+      512
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec3.block.1.weight": {
+    "shape": [
+      512,
+      256,
+      4,
+      4
+    ],
+    "stride": [
+      4096,
+      16,
+      4,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec3.block.1.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec2.block.0.norm.weight": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec2.block.0.norm.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec2.block.0.conv.weight": {
+    "shape": [
+      256,
+      768,
+      3,
+      3
+    ],
+    "stride": [
+      6912,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec2.block.0.conv.bias": {
+    "shape": [
+      256
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec2.block.1.weight": {
+    "shape": [
+      256,
+      64,
+      4,
+      4
+    ],
+    "stride": [
+      1024,
+      16,
+      4,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec2.block.1.bias": {
+    "shape": [
+      64
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec1.block.0.norm.weight": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec1.block.0.norm.bias": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec1.block.0.conv.weight": {
+    "shape": [
+      128,
+      320,
+      3,
+      3
+    ],
+    "stride": [
+      2880,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec1.block.0.conv.bias": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec1.block.1.weight": {
+    "shape": [
+      128,
+      128,
+      4,
+      4
+    ],
+    "stride": [
+      2048,
+      16,
+      4,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec1.block.1.bias": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec0.block.0.norm.weight": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec0.block.0.norm.bias": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec0.block.0.conv.weight": {
+    "shape": [
+      128,
+      128,
+      3,
+      3
+    ],
+    "stride": [
+      1152,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec0.block.0.conv.bias": {
+    "shape": [
+      128
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec0.block.1.weight": {
+    "shape": [
+      128,
+      32,
+      4,
+      4
+    ],
+    "stride": [
+      512,
+      16,
+      4,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "dec0.block.1.bias": {
+    "shape": [
+      32
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "conv_relu.norm.weight": {
+    "shape": [
+      32
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "conv_relu.norm.bias": {
+    "shape": [
+      32
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "conv_relu.conv.weight": {
+    "shape": [
+      32,
+      32,
+      3,
+      3
+    ],
+    "stride": [
+      288,
+      9,
+      3,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "conv_relu.conv.bias": {
+    "shape": [
+      32
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  },
+  "final.weight": {
+    "shape": [
+      1,
+      32,
+      1,
+      1
+    ],
+    "stride": [
+      32,
+      1,
+      1,
+      1
+    ],
+    "storage_offset": 0
+  },
+  "final.bias": {
+    "shape": [
+      1
+    ],
+    "stride": [
+      1
+    ],
+    "storage_offset": 0
+  }
+}

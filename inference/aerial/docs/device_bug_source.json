@@ -1,0 +1,22 @@
+{
+  "repository": "facebookresearch/sam3",
+  "commit": "f92a5efc4001ebfe9d050d43e61f6fb10e02d73c",
+  "path": "sam3/model_builder.py",
+  "source_url": "https://github.com/facebookresearch/sam3/blob/f92a5efc4001ebfe9d050d43e61f6fb10e02d73c/sam3/model_builder.py",
+  "sha256": "60cef72b1f7e4a2162d1c3f1ad2c0451bbbdc10e3484433a9aa2d016fed6b448",
+  "git_blob_sha": "64c63087686d48bc801be6d43f36f396d492cd17",
+  "fetched_at_utc": "2026-11-19T03:21:01.556Z",
+  "content_matches_user_runtime_sha256": true,
+  "helper_lines": [
+    564,
+    570
+  ],
+  "builder_helper_call_line": 652,
+  "root_cause": "_setup_device_and_mode migrates weights only when device equals the exact string cuda; cuda:0 leaves them on CPU.",
+  "cpu_branch_reproduction": {
+    "cuda": "cuda",
+    "cuda:0": "cpu",
+    "cuda:1": "cpu"
+  },
+  "runtime_reference": "upload/aifloodsense_e20_v1_feedback.zip::run/runtime.json"
+}

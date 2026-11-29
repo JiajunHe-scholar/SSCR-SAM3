@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-11-19T11:27:19.508759+08:00",
+  "real_model_loaded": true,
+  "sam3_commit": "f92a5efc4001ebfe9d050d43e61f6fb10e02d73c",
+  "tracked_source_dirty": false,
+  "checkpoint_sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e",
+  "checkpoint_path": "<PROJECT_ROOT>/checkpoints/sam3/sam3.pt",
+  "sam3_repo": "<PROJECT_ROOT>/third_party/sam3",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executable": "<PROJECT_ROOT>/.venv_sam3/bin/python",
+  "torch": "2.10.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "gpu_memory_bytes": 25260720128,
+  "model_load_ms": 10021.594810998067,
+  "builder_device_argument": "cuda",
+  "processor_device": "cuda:0",
+  "model_placement": {
+    "target_device": "cuda:0",
+    "parameters_checked": 1102,
+    "buffers_checked": 33,
+    "tensor_devices": {
+      "cuda:0": 1135
+    },
+    "tensor_dtypes": {
+      "torch.float32": 1103,
+      "torch.complex64": 32
+    },
+    "all_registered_tensors_on_target": true,
+    "weight_dtype_cast_requested": false
+  },
+  "processor_default_threshold": 0.5,
+  "source_file_sha256": {
+    "sam3/model/sam3_image_processor.py": "d8738a0efb6138b01c0dc5deceffd29de9e675860a9a1ed3822b08766373333b",
+    "sam3/model/geometry_encoders.py": "7deb3ea1323cd8377fe5017fe9d1767598d583e0a4c989111c89a30679d10ec4",
+    "sam3/model_builder.py": "60cef72b1f7e4a2162d1c3f1ad2c0451bbbdc10e3484433a9aa2d016fed6b448"
+  }
+}

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or archived results, please cite the associated SSCR-SAM3 manuscript and the original datasets and model."
+type: software
+title: "Water Extraction from Near-Ground and Aerial Flood Imagery through Semantic–Spatial Coordination with SAM3"
+authors:
+  - family-names: He
+    given-names: Jiajun
+    orcid: "https://orcid.org/0009-0004-3031-7305"
+  - family-names: Deng
+    given-names: Tianmin
+    orcid: "https://orcid.org/0000-0003-0511-0519"
+version: "1.0.0"
+date-released: "2026-11-29"
+repository-code: "https://github.com/JiajunHe-scholar/SSCR-SAM3"
+abstract: "Source code, fixed inference configurations, and selected archived evaluation materials for water extraction from near-ground and aerial RGB flood imagery using frozen SAM3 weights, complementary semantic prompts, automatic spatial prompts, foreground retention, and conditional recovery."
+keywords:
+  - floodwater segmentation
+  - SAM3
+  - semantic-spatial coordination
+  - zero-shot segmentation
+  - near-ground imagery
+  - aerial imagery

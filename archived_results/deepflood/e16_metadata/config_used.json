@@ -1,0 +1,149 @@
+{
+  "sam3_commit": "f92a5efc4001ebfe9d050d43e61f6fb10e02d73c",
+  "checkpoint": "checkpoints/sam3/sam3.pt",
+  "checkpoint_bytes": 3450062241,
+  "checkpoint_sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e",
+  "resolution": 1008,
+  "precision": "bfloat16",
+  "seed": 20261112,
+  "compile": false,
+  "pixel_threshold": 0.5,
+  "experiment_id": "P1_E16_FAIR_BASELINES_AND_PROMPT_SCREEN",
+  "phase": "retrospective_development_after_E14_E15",
+  "selection_seed": 20261115,
+  "development_count": 120,
+  "author_subset_count": 208,
+  "deepflood_count": 1040,
+  "baseline_confidence_threshold": 0.3,
+  "view_strategy": "full_image",
+  "evaluation_scope": "all_original_pixels_original_GT",
+  "automatic_winner_selection": false,
+  "low_variants": [
+    {
+      "id": "water_c010",
+      "prompt": "water",
+      "confidence_threshold": 0.1
+    },
+    {
+      "id": "flood_water_c010",
+      "prompt": "flood water",
+      "confidence_threshold": 0.1
+    }
+  ],
+  "dev_variants": [
+    {
+      "id": "water_c030",
+      "prompt": "water",
+      "confidence_threshold": 0.3,
+      "level": 1
+    },
+    {
+      "id": "flood_water_c030",
+      "prompt": "flood water",
+      "confidence_threshold": 0.3,
+      "level": 2
+    },
+    {
+      "id": "puddle_c030",
+      "prompt": "puddle",
+      "confidence_threshold": 0.3,
+      "level": 2
+    },
+    {
+      "id": "standing_water_c030",
+      "prompt": "standing water",
+      "confidence_threshold": 0.3,
+      "level": 2
+    },
+    {
+      "id": "road_puddle_c030",
+      "prompt": "road puddle",
+      "confidence_threshold": 0.3,
+      "level": 2
+    },
+    {
+      "id": "roadside_puddle_c030",
+      "prompt": "roadside puddle",
+      "confidence_threshold": 0.3,
+      "level": 2
+    },
+    {
+      "id": "indoor_flood_water_c030",
+      "prompt": "indoor flood water",
+      "confidence_threshold": 0.3,
+      "level": 2
+    },
+    {
+      "id": "water_surface_c030",
+      "prompt": "water surface",
+      "confidence_threshold": 0.3,
+      "level": 2
+    },
+    {
+      "id": "turbid_flood_water_c030",
+      "prompt": "turbid flood water",
+      "confidence_threshold": 0.3,
+      "level": 3
+    },
+    {
+      "id": "muddy_water_c030",
+      "prompt": "muddy water",
+      "confidence_threshold": 0.3,
+      "level": 3
+    },
+    {
+      "id": "clear_water_c030",
+      "prompt": "clear water",
+      "confidence_threshold": 0.3,
+      "level": 3
+    },
+    {
+      "id": "shallow_water_c030",
+      "prompt": "shallow water",
+      "confidence_threshold": 0.3,
+      "level": 3
+    },
+    {
+      "id": "reflective_puddle_c030",
+      "prompt": "reflective puddle",
+      "confidence_threshold": 0.3,
+      "level": 3
+    },
+    {
+      "id": "shallow_puddle_c030",
+      "prompt": "shallow puddle",
+      "confidence_threshold": 0.3,
+      "level": 3
+    },
+    {
+      "id": "water_filled_pothole_c030",
+      "prompt": "water-filled pothole",
+      "confidence_threshold": 0.3,
+      "level": 3
+    },
+    {
+      "id": "water_filled_depression_c030",
+      "prompt": "water-filled depression",
+      "confidence_threshold": 0.3,
+      "level": 3
+    },
+    {
+      "id": "curbside_puddle_c030",
+      "prompt": "curbside puddle",
+      "confidence_threshold": 0.3,
+      "level": 3
+    },
+    {
+      "id": "water_on_ground_c030",
+      "prompt": "water on ground",
+      "confidence_threshold": 0.3,
+      "level": 3
+    }
+  ],
+  "expected_new_text_calls": 3948,
+  "expected_e15_cache_masks": 52,
+  "expected_prediction_records": 4000,
+  "expected_e14_cache_masks": 4160,
+  "expected_development_prompt_scores": 2160,
+  "webcoos_new_inference": false
+}

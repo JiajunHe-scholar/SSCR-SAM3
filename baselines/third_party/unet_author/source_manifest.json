@@ -1,0 +1,78 @@
+{
+  "repository": "https://gitlab.com/fra-wa/pytorch_segmentation",
+  "commit": "cb8c337f2bd08767b9b19709e1283130a1550a65",
+  "license": "GPL-3.0-or-later",
+  "files": [
+    {
+      "source_path": "pytorch_segmentation/constants.py",
+      "local_path": "third_party/unet_author/pytorch_segmentation/constants.py",
+      "sha256": "66a7482d8c6ae31dc0bd16f9ea92fc75aacaa23931ed7fd694529995f0356db6",
+      "modified": false
+    },
+    {
+      "source_path": "pytorch_segmentation/dl_models/utils.py",
+      "local_path": "third_party/unet_author/pytorch_segmentation/dl_models/utils.py",
+      "sha256": "19b784d4fefc9f1a95f0ba815640fd287a08dc3c2bbbda8a221f24959b6ca7b5",
+      "modified": false
+    },
+    {
+      "source_path": "pytorch_segmentation/dl_models/model_constants.py",
+      "local_path": "third_party/unet_author/pytorch_segmentation/dl_models/model_constants.py",
+      "sha256": "83ca0c0a636a1912eaaaddeea84073c9d4cf37bb84a31054f81797595bb5bbf7",
+      "modified": false
+    },
+    {
+      "source_path": "pytorch_segmentation/dl_models/backward_compatibility/image/unet/unet_resnet.py",
+      "local_path": "third_party/unet_author/pytorch_segmentation/dl_models/backward_compatibility/image/unet/unet_resnet.py",
+      "sha256": "49bc21564e75f48384a5a363baab348cd9b74e2976710e9d55073e63d939c65a",
+      "modified": false
+    },
+    {
+      "source_path": "pytorch_segmentation/dl_models/backward_compatibility/image/unet/blocks/stateful_units.py",
+      "local_path": "third_party/unet_author/pytorch_segmentation/dl_models/backward_compatibility/image/unet/blocks/stateful_units.py",
+      "sha256": "4f4cc6325958ae39079315edb508f22ac2912936efa97e436481350c3c7f2ef7",
+      "modified": false
+    },
+    {
+      "source_path": "pytorch_segmentation/dl_models/backward_compatibility/image/unet/blocks/centers.py",
+      "local_path": "third_party/unet_author/pytorch_segmentation/dl_models/backward_compatibility/image/unet/blocks/centers.py",
+      "sha256": "d8ddd3b4430ab029c30ccc8b38da85765ccfe011eecd8e4bd524661e8d9daa02",
+      "modified": false
+    },
+    {
+      "source_path": "pytorch_segmentation/dl_models/backward_compatibility/image/unet/blocks/conv_relu_blocks.py",
+      "local_path": "third_party/unet_author/pytorch_segmentation/dl_models/backward_compatibility/image/unet/blocks/conv_relu_blocks.py",
+      "sha256": "ce8041fd718f1b100a470e24931320894dc984a8e7a002f5547ed9f4122149e6",
+      "modified": false
+    },
+    {
+      "source_path": "pytorch_segmentation/dl_models/backward_compatibility/image/unet/blocks/decoders.py",
+      "local_path": "third_party/unet_author/pytorch_segmentation/dl_models/backward_compatibility/image/unet/blocks/decoders.py",
+      "sha256": "ab3932dd0821d15f47a95d3f46067addb347849197f92a67a43d3c238fe627c0",
+      "modified": false
+    },
+    {
+      "source_path": "pytorch_segmentation/dl_models/backward_compatibility/image/unet/blocks/interpolation.py",
+      "local_path": "third_party/unet_author/pytorch_segmentation/dl_models/backward_compatibility/image/unet/blocks/interpolation.py",
+      "sha256": "a26220afe06cb123051ac2f523498b181ba9564fb9c8b02d9660e0af54725143",
+      "modified": false
+    },
+    {
+      "source_path": "pytorch_segmentation/dl_models/backward_compatibility/image/unet/blocks/rnn_cells.py",
+      "local_path": "third_party/unet_author/pytorch_segmentation/dl_models/backward_compatibility/image/unet/blocks/rnn_cells.py",
+      "sha256": "c84e0596071494cd74a873f4c8c6d9007a372a24a3cbf9e9dc821a9aa3e7d619",
+      "modified": false
+    },
+    {
+      "source_path": "pytorch_segmentation/dl_models/base_model.py",
+      "source_sha256": "e3b01d5460520808daa4aacc0efe595cab7dd47fd42e737c0e701673ce7b7b20",
+      "local_path": "third_party/unet_author/pytorch_segmentation/dl_models/base_model.py",
+      "sha256": "2a46b79928c796724f3f7d7f46f7554c9d7b3cf29885bfd1421cc89e6339e3e7",
+      "modified": true,
+      "modification": "Retain exact BaseModel.__init__ only; remove unused training/UI/filter methods and dependency imports."
+    }
+  ],
+  "namespace_initializers": "Empty __init__.py supplied instead of framework imports of all models.",
+  "forward_preserved": true,
+  "dropout_preserved": true
+}
